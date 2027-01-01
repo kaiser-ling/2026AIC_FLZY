@@ -1,0 +1,61 @@
+[Sat Sep 19 14:28:39 CST 2026] === fold 4 start (max_pixels=1605632) ===
+fold=4 cv_file=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset/queries/cv5_sequence_seed0.json val_groups=80
+records=808 train=640 val=168
+Traceback (most recent call last):
+  File "/root/autodl-tmp/AIC_QWENVL/p0/src/train_lora_qwen35.py", line 657, in <module>
+    main()
+  File "/root/autodl-tmp/AIC_QWENVL/p0/src/train_lora_qwen35.py", line 479, in main
+    model = AutoModelForImageTextToText.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/AIC_QWENVL/runtime35/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 402, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/AIC_QWENVL/runtime35/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4313, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/AIC_QWENVL/runtime35/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4393, in _load_pretrained_model
+    caching_allocator_warmup(model, expanded_device_map, load_config.hf_quantizer)
+  File "/root/autodl-tmp/AIC_QWENVL/runtime35/lib/python3.12/site-packages/transformers/modeling_utils.py", line 5024, in caching_allocator_warmup
+    free_device_memory, total_device_memory = accelerator_module.mem_get_info(index)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/AIC_QWENVL/runtime35/lib/python3.12/site-packages/torch/cuda/memory.py", line 838, in mem_get_info
+    return torch.cuda.cudart().cudaMemGetInfo(device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[Sat Sep 19 14:28:47 CST 2026] === fold 4 done rc=0 ===
+[Sat Sep 19 17:18:13 CST 2026] === fold 4 start (max_pixels=1605632) ===
+fold=4 cv_file=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset/queries/cv5_sequence_seed0.json val_groups=80
+records=808 train=640 val=168
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<05:15,  3.75it/s]Loading weights:   0%|          | 2/1184 [00:00<06:00,  3.28it/s]Loading weights:   1%|          | 10/1184 [00:00<01:01, 19.10it/s]Loading weights:   2%|▏         | 22/1184 [00:00<00:30, 38.58it/s]Loading weights:   4%|▎         | 43/1184 [00:00<00:15, 74.78it/s]Loading weights:   4%|▍         | 53/1184 [00:01<00:14, 80.63it/s]Loading weights:   5%|▌         | 63/1184 [00:01<00:14, 78.16it/s]Loading weights:   7%|▋         | 82/1184 [00:01<00:10, 101.95it/s]Loading weights:   8%|▊         | 94/1184 [00:01<00:10, 104.42it/s]Loading weights:   9%|▉         | 107/1184 [00:01<00:09, 109.51it/s]Loading weights:  10%|█         | 119/1184 [00:01<00:10, 105.59it/s]Loading weights:  11%|█         | 133/1184 [00:01<00:09, 106.69it/s]Loading weights:  12%|█▎        | 148/1184 [00:01<00:08, 117.12it/s]Loading weights:  14%|█▎        | 161/1184 [00:02<00:09, 102.65it/s]Loading weights:  15%|█▍        | 172/1184 [00:02<00:10, 98.69it/s] Loading weights:  15%|█▌        | 183/1184 [00:02<00:10, 97.12it/s]Loading weights:  17%|█▋        | 201/1184 [00:02<00:08, 114.07it/s]Loading weights:  18%|█▊        | 213/1184 [00:02<00:09, 102.61it/s]Loading weights:  19%|█▉        | 227/1184 [00:02<00:08, 107.79it/s]Loading weights:  20%|██        | 239/1184 [00:02<00:08, 109.10it/s]Loading weights:  21%|██        | 251/1184 [00:02<00:08, 109.96it/s]Loading weights:  22%|██▏       | 266/1184 [00:03<00:07, 117.73it/s]Loading weights:  23%|██▎       | 278/1184 [00:03<00:07, 115.74it/s]Loading weights:  25%|██▍       | 291/1184 [00:03<00:07, 116.52it/s]Loading weights:  26%|██▌       | 304/1184 [00:03<00:07, 117.21it/s]Loading weights:  27%|██▋       | 316/1184 [00:03<00:07, 114.99it/s]Loading weights:  28%|██▊       | 333/1184 [00:03<00:06, 127.91it/s]Loading weights:  29%|██▉       | 346/1184 [00:03<00:06, 126.21it/s]Loading weights:  30%|███       | 361/1184 [00:03<00:06, 130.36it/s]Loading weights:  32%|███▏      | 375/1184 [00:03<00:06, 122.65it/s]Loading weights:  33%|███▎      | 388/1184 [00:04<00:06, 114.97it/s]Loading weights:  34%|███▍      | 400/1184 [00:04<00:07, 107.44it/s]Loading weights:  35%|███▍      | 411/1184 [00:04<00:08, 95.12it/s] Loading weights:  37%|███▋      | 437/1184 [00:04<00:05, 129.81it/s]Loading weights:  38%|███▊      | 451/1184 [00:04<00:05, 131.92it/s]Loading weights:  39%|███▉      | 465/1184 [00:04<00:06, 104.54it/s]Loading weights:  41%|████      | 485/1184 [00:04<00:05, 118.56it/s]Loading weights:  43%|████▎     | 505/1184 [00:05<00:05, 125.19it/s]Loading weights:  44%|████▍     | 520/1184 [00:05<00:05, 127.09it/s]Loading weights:  45%|████▌     | 534/1184 [00:05<00:05, 127.88it/s]Loading weights:  46%|████▋     | 548/1184 [00:05<00:04, 128.52it/s]Loading weights:  48%|████▊     | 565/1184 [00:05<00:04, 139.38it/s]Loading weights:  49%|████▉     | 580/1184 [00:05<00:05, 113.54it/s]Loading weights:  50%|█████     | 593/1184 [00:05<00:05, 115.40it/s]Loading weights:  52%|█████▏    | 611/1184 [00:05<00:04, 126.10it/s]Loading weights:  53%|█████▎    | 625/1184 [00:05<00:04, 126.95it/s]Loading weights:  54%|█████▍    | 639/1184 [00:06<00:04, 122.05it/s]Loading weights:  55%|█████▌    | 652/1184 [00:06<00:04, 123.10it/s]Loading weights:  56%|█████▌    | 665/1184 [00:06<00:04, 122.93it/s]Loading weights:  57%|█████▋    | 679/1184 [00:06<00:04, 124.54it/s]Loading weights:  58%|█████▊    | 692/1184 [00:06<00:03, 125.02it/s]Loading weights:  60%|█████▉    | 705/1184 [00:06<00:04, 118.73it/s]Loading weights:  61%|██████    | 718/1184 [00:06<00:03, 120.64it/s]Loading weights:  62%|██████▏   | 731/1184 [00:06<00:03, 121.77it/s]Loading weights:  63%|██████▎   | 744/1184 [00:06<00:03, 123.29it/s]Loading weights:  64%|██████▍   | 757/1184 [00:07<00:03, 121.80it/s]Loading weights:  65%|██████▌   | 771/1184 [00:07<00:03, 126.50it/s]Loading weights:  66%|██████▌   | 784/1184 [00:07<00:03, 126.09it/s]Loading weights:  67%|██████▋   | 797/1184 [00:07<00:03, 125.60it/s]Loading weights:  68%|██████▊   | 810/1184 [00:07<00:03, 121.99it/s]Loading weights:  70%|██████▉   | 824/1184 [00:07<00:02, 124.23it/s]Loading weights:  71%|███████   | 837/1184 [00:07<00:02, 122.43it/s]Loading weights:  72%|███████▏  | 850/1184 [00:07<00:02, 121.76it/s]Loading weights:  97%|█████████▋| 1145/1184 [00:07<00:00, 922.12it/s]Loading weights: 100%|██████████| 1184/1184 [00:07<00:00, 149.41it/s]
+trainable params: 4,849,664 || all params: 27,361,578,224 || trainable%: 0.0177
+lora_targets=48 trainable_params=4849664 first_targets=['model.language_model.layers.32.linear_attn.in_proj_qkv', 'model.language_model.layers.33.linear_attn.in_proj_qkv', 'model.language_model.layers.34.linear_attn.in_proj_qkv', 'model.language_model.layers.35.self_attn.k_proj'] last_targets=['model.language_model.layers.62.linear_attn.in_proj_qkv', 'model.language_model.layers.63.self_attn.k_proj', 'model.language_model.layers.63.self_attn.q_proj', 'model.language_model.layers.63.self_attn.v_proj']
+examples_per_epoch=720 steps_per_epoch=90 total_steps=180 lr=2e-05 warmup=10 pack_prob=0.5 crop_prob=0.3 max_pixels=1605632
+epoch=1 sampled=720 area_counts=[334, 254, 132]
+first_gradient_max=4.517493e-03
+skip=OutOfMemoryError:CUDA out of memory. Tried to allocate 82.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 65.88 MiB is free. Including non-PyTorch memory, this process has 94.90 GiB memory in use. Of the allo
+step=10/180 loss=0.3120 lr=2.000e-05 examples=80 skipped=1 packed=30 cropped=7 ex_per_s=1.131 memory_gib=93.71
+step=20/180 loss=0.2859 lr=1.983e-05 examples=160 skipped=1 packed=54 cropped=11 ex_per_s=1.150 memory_gib=93.71
+step=30/180 loss=0.2721 lr=1.932e-05 examples=240 skipped=1 packed=75 cropped=14 ex_per_s=1.159 memory_gib=93.71
+step=40/180 loss=0.2609 lr=1.850e-05 examples=320 skipped=1 packed=98 cropped=25 ex_per_s=1.162 memory_gib=93.71
+step=50/180 loss=0.2532 lr=1.739e-05 examples=400 skipped=1 packed=115 cropped=31 ex_per_s=1.165 memory_gib=93.71
+step=60/180 loss=0.2441 lr=1.603e-05 examples=480 skipped=1 packed=132 cropped=39 ex_per_s=1.167 memory_gib=93.71
+step=70/180 loss=0.2368 lr=1.446e-05 examples=560 skipped=1 packed=153 cropped=44 ex_per_s=1.168 memory_gib=93.71
+step=80/180 loss=0.2313 lr=1.274e-05 examples=640 skipped=1 packed=177 cropped=49 ex_per_s=1.169 memory_gib=93.71
+epoch=2 sampled=720 area_counts=[327, 247, 146]
+step=90/180 loss=0.2261 lr=1.092e-05 examples=720 skipped=1 packed=198 cropped=56 ex_per_s=1.170 memory_gib=93.71
+val_pred path=val_pred_step90.jsonl n=168 ok=168 fail=0 elapsed=574s
+step=100/180 loss=0.2231 lr=9.077e-06 examples=800 skipped=1 packed=217 cropped=63 ex_per_s=0.625 memory_gib=93.71
+step=110/180 loss=0.2197 lr=7.263e-06 examples=880 skipped=1 packed=237 cropped=70 ex_per_s=0.643 memory_gib=93.71
+step=120/180 loss=0.2164 lr=5.543e-06 examples=960 skipped=1 packed=262 cropped=79 ex_per_s=0.657 memory_gib=93.71
+step=130/180 loss=0.2141 lr=3.974e-06 examples=1040 skipped=1 packed=279 cropped=85 ex_per_s=0.670 memory_gib=93.71
+step=140/180 loss=0.2126 lr=2.610e-06 examples=1120 skipped=1 packed=302 cropped=90 ex_per_s=0.682 memory_gib=93.71
+step=150/180 loss=0.2113 lr=1.498e-06 examples=1200 skipped=1 packed=323 cropped=99 ex_per_s=0.693 memory_gib=93.71
+step=160/180 loss=0.2102 lr=6.753e-07 examples=1280 skipped=1 packed=347 cropped=104 ex_per_s=0.703 memory_gib=93.71
+step=170/180 loss=0.2089 lr=1.703e-07 examples=1360 skipped=1 packed=367 cropped=107 ex_per_s=0.712 memory_gib=93.71
+val_pred path=val_pred_step179.jsonl n=168 ok=168 fail=0 elapsed=570s
+done steps=179 examples=1439 skipped=1 packed=392 cropped=112 elapsed=2571s peak_gib=93.71
+[Sat Sep 19 18:01:22 CST 2026] === fold 4 done rc=0 ===

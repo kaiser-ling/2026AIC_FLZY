@@ -1,0 +1,51 @@
+routed_v8 total=9555 done=0 pending=9555 pilot=3004 qid=6551 depth_threshold=0.833475
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.01s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.00it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.00it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[64/9555] route=pilot rate=0.642q/s eta=246.3min parse_fail=0 peak=31.3GiB
+[128/9555] route=pilot rate=0.644q/s eta=244.0min parse_fail=0 peak=31.3GiB
+[192/9555] route=pilot rate=0.644q/s eta=242.5min parse_fail=0 peak=31.3GiB
+[256/9555] route=pilot rate=0.644q/s eta=240.8min parse_fail=0 peak=31.3GiB
+[320/9555] route=pilot rate=0.644q/s eta=239.1min parse_fail=0 peak=31.3GiB
+[384/9555] route=pilot rate=0.644q/s eta=237.4min parse_fail=0 peak=31.3GiB
+[448/9555] route=pilot rate=0.644q/s eta=235.8min parse_fail=0 peak=31.3GiB
+[512/9555] route=pilot rate=0.643q/s eta=234.3min parse_fail=0 peak=31.3GiB
+[576/9555] route=pilot rate=0.643q/s eta=232.7min parse_fail=0 peak=31.3GiB
+[640/9555] route=pilot rate=0.643q/s eta=231.0min parse_fail=0 peak=31.3GiB
+[704/9555] route=pilot rate=0.643q/s eta=229.3min parse_fail=0 peak=31.3GiB
+[768/9555] route=pilot rate=0.643q/s eta=227.6min parse_fail=0 peak=31.3GiB
+[832/9555] route=pilot rate=0.643q/s eta=226.0min parse_fail=0 peak=31.3GiB
+[896/9555] route=pilot rate=0.643q/s eta=224.3min parse_fail=0 peak=31.3GiB
+[960/9555] route=pilot rate=0.643q/s eta=222.7min parse_fail=0 peak=31.3GiB
+[1024/9555] route=pilot rate=0.644q/s eta=220.8min parse_fail=0 peak=31.3GiB
+[1088/9555] route=pilot rate=0.678q/s eta=208.0min parse_fail=0 peak=31.3GiB
+[1152/9555] route=pilot rate=0.677q/s eta=207.0min parse_fail=0 peak=31.3GiB
+[1216/9555] route=pilot rate=0.675q/s eta=206.0min parse_fail=0 peak=31.3GiB
+[1280/9555] route=pilot rate=0.673q/s eta=205.0min parse_fail=0 peak=31.3GiB
+[1344/9555] route=pilot rate=0.671q/s eta=203.8min parse_fail=0 peak=31.3GiB
+[1408/9555] route=pilot rate=0.670q/s eta=202.6min parse_fail=0 peak=31.3GiB
+[1472/9555] route=pilot rate=0.669q/s eta=201.4min parse_fail=0 peak=31.3GiB
+[1536/9555] route=pilot rate=0.668q/s eta=200.1min parse_fail=0 peak=31.3GiB
+[1600/9555] route=pilot rate=0.667q/s eta=198.9min parse_fail=0 peak=31.3GiB
+[1664/9555] route=pilot rate=0.666q/s eta=197.6min parse_fail=0 peak=31.3GiB
+[1728/9555] route=pilot rate=0.665q/s eta=196.3min parse_fail=0 peak=31.3GiB
+[1792/9555] route=pilot rate=0.663q/s eta=195.0min parse_fail=0 peak=31.3GiB
+[1856/9555] route=pilot rate=0.663q/s eta=193.7min parse_fail=0 peak=31.3GiB
+[1920/9555] route=pilot rate=0.662q/s eta=192.3min parse_fail=0 peak=31.3GiB
+[1984/9555] route=pilot rate=0.661q/s eta=190.9min parse_fail=0 peak=31.3GiB
+[2048/9555] route=pilot rate=0.661q/s eta=189.4min parse_fail=0 peak=31.3GiB
+[2112/9555] route=pilot rate=0.660q/s eta=188.0min parse_fail=0 peak=31.3GiB
+[2176/9555] route=pilot rate=0.659q/s eta=186.6min parse_fail=0 peak=31.3GiB
+[2240/9555] route=pilot rate=0.659q/s eta=185.1min parse_fail=0 peak=31.3GiB
+[2304/9555] route=pilot rate=0.658q/s eta=183.6min parse_fail=0 peak=31.3GiB
+[2368/9555] route=pilot rate=0.658q/s eta=182.1min parse_fail=0 peak=31.3GiB
+[2432/9555] route=pilot rate=0.657q/s eta=180.6min parse_fail=0 peak=31.3GiB
+[2496/9555] route=pilot rate=0.657q/s eta=179.0min parse_fail=0 peak=31.3GiB
+[2560/9555] route=pilot rate=0.657q/s eta=177.5min parse_fail=0 peak=31.3GiB
+[2624/9555] route=pilot rate=0.656q/s eta=176.0min parse_fail=0 peak=31.3GiB
+[2688/9555] route=pilot rate=0.656q/s eta=174.5min parse_fail=0 peak=31.3GiB
+[2752/9555] route=pilot rate=0.656q/s eta=172.9min parse_fail=0 peak=31.3GiB
+[2816/9555] route=pilot rate=0.656q/s eta=171.3min parse_fail=0 peak=31.3GiB
+[2880/9555] route=pilot rate=0.655q/s eta=169.7min parse_fail=0 peak=31.3GiB
+[2944/9555] route=pilot rate=0.655q/s eta=168.1min parse_fail=0 peak=31.3GiB
+[9555/9555] route=qid rate=0.638q/s eta=0.0min parse_fail=0 peak=31.3GiB
+DONE processed=9555 parse_failures=0

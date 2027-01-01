@@ -1,0 +1,108 @@
+=== STAGE 1: Query LoRA + Mosaic ===
+dataset_root=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset
+query_path=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset/queries/queries.json query_sha256=19f87c1ff3d643ba0c0b797575316873a9c6a6f4d12ff7639bb9544ca6148a87
+split_path=/root/autodl-tmp/AIC_QWENVL/models/eval395_q_only/sequence_split.json
+records=3903 train=3508 val=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:13,  1.07s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.01s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:11,  1.01s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:09,  1.01it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:08,  1.02it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:07,  1.02it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:06,  1.01it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:07<00:05,  1.01it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:08<00:04,  1.02it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:09<00:03,  1.02it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:10<00:02,  1.01it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:11<00:01,  1.01it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:12<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:13<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:13<00:00,  1.03it/s]
+trainable params: 1,634,304 || all params: 33,359,024,368 || trainable%: 0.0049
+trainable_params=1634304 total_steps=439 init_adapter=None init_mode=load projections=['q_proj', 'v_proj'] layers=43-63 hard_mosaic_ratio=0.0 small_object_threshold=0.01 small_object_weight=1.0 bbox_l1_weight=0.0 bbox_giou_weight=0.0 bbox_temperature=1.0
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.7166666666666667, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6297799937388493, "real_acc_05": 0.845, "real_mean_iou": 0.7257410947854664, "real_valid_rate": 1.0, "selection_score": 0.8064999999999999}
+epoch=1 blocks=2280 hard_mosaic=0 sampled_small=1646/3508
+/root/miniconda3/lib/python3.12/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+first_gradient_max=1.099472e-02
+step=10/439 loss=1.0457 token=1.0457 l1=0.0000 giou=0.0000 lr=2.273e-05 examples=80 skipped=0 examples_per_second=0.415 memory_gib=68.95
+step=20/439 loss=1.0316 token=1.0316 l1=0.0000 giou=0.0000 lr=4.545e-05 examples=160 skipped=0 examples_per_second=0.417 memory_gib=68.98
+step=30/439 loss=0.9526 token=0.9526 l1=0.0000 giou=0.0000 lr=4.995e-05 examples=240 skipped=0 examples_per_second=0.421 memory_gib=68.98
+step=40/439 loss=0.8644 token=0.8644 l1=0.0000 giou=0.0000 lr=4.977e-05 examples=320 skipped=0 examples_per_second=0.423 memory_gib=68.98
+step=50/439 loss=0.8021 token=0.8021 l1=0.0000 giou=0.0000 lr=4.945e-05 examples=400 skipped=0 examples_per_second=0.425 memory_gib=68.98
+step=60/439 loss=0.7573 token=0.7573 l1=0.0000 giou=0.0000 lr=4.898e-05 examples=480 skipped=0 examples_per_second=0.426 memory_gib=68.98
+step=70/439 loss=0.7250 token=0.7250 l1=0.0000 giou=0.0000 lr=4.838e-05 examples=560 skipped=0 examples_per_second=0.427 memory_gib=68.98
+step=80/439 loss=0.6961 token=0.6961 l1=0.0000 giou=0.0000 lr=4.765e-05 examples=640 skipped=0 examples_per_second=0.428 memory_gib=68.98
+step=90/439 loss=0.6691 token=0.6691 l1=0.0000 giou=0.0000 lr=4.679e-05 examples=720 skipped=0 examples_per_second=0.429 memory_gib=68.98
+step=100/439 loss=0.6497 token=0.6497 l1=0.0000 giou=0.0000 lr=4.581e-05 examples=800 skipped=0 examples_per_second=0.430 memory_gib=69.00
+metrics={"mosaic_acc_05": 0.7833333333333333, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7277791466423745, "real_acc_05": 0.87, "real_mean_iou": 0.7888485391707202, "real_valid_rate": 0.995, "selection_score": 0.844}
+best_score=0.844000 saved=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-32b-query-lora-v1/best
+step=110/439 loss=0.6345 token=0.6345 l1=0.0000 giou=0.0000 lr=4.470e-05 examples=880 skipped=0 examples_per_second=0.344 memory_gib=69.00
+step=120/439 loss=0.6207 token=0.6207 l1=0.0000 giou=0.0000 lr=4.349e-05 examples=960 skipped=0 examples_per_second=0.351 memory_gib=69.00
+step=130/439 loss=0.6079 token=0.6079 l1=0.0000 giou=0.0000 lr=4.217e-05 examples=1040 skipped=0 examples_per_second=0.357 memory_gib=69.00
+step=140/439 loss=0.5959 token=0.5959 l1=0.0000 giou=0.0000 lr=4.075e-05 examples=1120 skipped=0 examples_per_second=0.362 memory_gib=69.00
+step=150/439 loss=0.5871 token=0.5871 l1=0.0000 giou=0.0000 lr=3.925e-05 examples=1200 skipped=0 examples_per_second=0.367 memory_gib=69.00
+step=160/439 loss=0.5796 token=0.5796 l1=0.0000 giou=0.0000 lr=3.766e-05 examples=1280 skipped=0 examples_per_second=0.371 memory_gib=69.00
+step=170/439 loss=0.5711 token=0.5711 l1=0.0000 giou=0.0000 lr=3.600e-05 examples=1360 skipped=0 examples_per_second=0.375 memory_gib=69.00
+step=180/439 loss=0.5654 token=0.5654 l1=0.0000 giou=0.0000 lr=3.428e-05 examples=1440 skipped=0 examples_per_second=0.378 memory_gib=69.01
+step=190/439 loss=0.5589 token=0.5589 l1=0.0000 giou=0.0000 lr=3.251e-05 examples=1520 skipped=0 examples_per_second=0.381 memory_gib=69.01
+step=200/439 loss=0.5519 token=0.5519 l1=0.0000 giou=0.0000 lr=3.069e-05 examples=1600 skipped=0 examples_per_second=0.384 memory_gib=69.01
+metrics={"mosaic_acc_05": 0.8, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7371541709255538, "real_acc_05": 0.865, "real_mean_iou": 0.7948290895253425, "real_valid_rate": 0.995, "selection_score": 0.8454999999999999}
+early_stop_wait=1/3 score=0.845500 best=0.844000
+step=210/439 loss=0.5453 token=0.5453 l1=0.0000 giou=0.0000 lr=2.885e-05 examples=1680 skipped=0 examples_per_second=0.346 memory_gib=69.01
+step=220/439 loss=0.5403 token=0.5403 l1=0.0000 giou=0.0000 lr=2.698e-05 examples=1760 skipped=0 examples_per_second=0.349 memory_gib=69.01
+step=230/439 loss=0.5352 token=0.5352 l1=0.0000 giou=0.0000 lr=2.509e-05 examples=1840 skipped=0 examples_per_second=0.353 memory_gib=69.01
+step=240/439 loss=0.5322 token=0.5322 l1=0.0000 giou=0.0000 lr=2.321e-05 examples=1920 skipped=0 examples_per_second=0.356 memory_gib=69.01
+step=250/439 loss=0.5284 token=0.5284 l1=0.0000 giou=0.0000 lr=2.134e-05 examples=2000 skipped=0 examples_per_second=0.359 memory_gib=69.01
+step=260/439 loss=0.5244 token=0.5244 l1=0.0000 giou=0.0000 lr=1.949e-05 examples=2080 skipped=0 examples_per_second=0.361 memory_gib=69.01
+step=270/439 loss=0.5206 token=0.5206 l1=0.0000 giou=0.0000 lr=1.767e-05 examples=2160 skipped=0 examples_per_second=0.364 memory_gib=69.01
+step=280/439 loss=0.5186 token=0.5186 l1=0.0000 giou=0.0000 lr=1.589e-05 examples=2240 skipped=0 examples_per_second=0.367 memory_gib=69.01
+step=290/439 loss=0.5161 token=0.5161 l1=0.0000 giou=0.0000 lr=1.417e-05 examples=2320 skipped=0 examples_per_second=0.369 memory_gib=69.01
+step=300/439 loss=0.5133 token=0.5133 l1=0.0000 giou=0.0000 lr=1.250e-05 examples=2400 skipped=0 examples_per_second=0.371 memory_gib=69.01
+metrics={"mosaic_acc_05": 0.8, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7469893547562266, "real_acc_05": 0.865, "real_mean_iou": 0.7941196700750522, "real_valid_rate": 0.995, "selection_score": 0.8454999999999999}
+early_stop_wait=2/3 score=0.845500 best=0.844000
+step=310/439 loss=0.5112 token=0.5112 l1=0.0000 giou=0.0000 lr=1.091e-05 examples=2480 skipped=0 examples_per_second=0.347 memory_gib=69.01
+step=320/439 loss=0.5091 token=0.5091 l1=0.0000 giou=0.0000 lr=9.392e-06 examples=2560 skipped=0 examples_per_second=0.349 memory_gib=69.01
+step=330/439 loss=0.5068 token=0.5068 l1=0.0000 giou=0.0000 lr=7.966e-06 examples=2640 skipped=0 examples_per_second=0.352 memory_gib=69.01
+step=340/439 loss=0.5047 token=0.5047 l1=0.0000 giou=0.0000 lr=6.637e-06 examples=2720 skipped=0 examples_per_second=0.354 memory_gib=69.01
+step=350/439 loss=0.5030 token=0.5030 l1=0.0000 giou=0.0000 lr=5.412e-06 examples=2800 skipped=0 examples_per_second=0.356 memory_gib=69.01
+step=360/439 loss=0.5014 token=0.5014 l1=0.0000 giou=0.0000 lr=4.299e-06 examples=2880 skipped=0 examples_per_second=0.359 memory_gib=69.01
+step=370/439 loss=0.5002 token=0.5002 l1=0.0000 giou=0.0000 lr=3.302e-06 examples=2960 skipped=0 examples_per_second=0.361 memory_gib=69.01
+step=380/439 loss=0.4977 token=0.4977 l1=0.0000 giou=0.0000 lr=2.429e-06 examples=3040 skipped=0 examples_per_second=0.363 memory_gib=69.01
+step=390/439 loss=0.4964 token=0.4964 l1=0.0000 giou=0.0000 lr=1.684e-06 examples=3120 skipped=0 examples_per_second=0.365 memory_gib=69.01
+step=400/439 loss=0.4941 token=0.4941 l1=0.0000 giou=0.0000 lr=1.071e-06 examples=3200 skipped=0 examples_per_second=0.367 memory_gib=69.02
+metrics={"mosaic_acc_05": 0.8166666666666667, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7523187105286973, "real_acc_05": 0.865, "real_mean_iou": 0.7956827187817622, "real_valid_rate": 0.995, "selection_score": 0.8504999999999999}
+best_score=0.850500 saved=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-32b-query-lora-v1/best
+step=410/439 loss=0.4926 token=0.4926 l1=0.0000 giou=0.0000 lr=5.943e-07 examples=3280 skipped=0 examples_per_second=0.348 memory_gib=69.02
+step=420/439 loss=0.4906 token=0.4906 l1=0.0000 giou=0.0000 lr=2.557e-07 examples=3360 skipped=0 examples_per_second=0.350 memory_gib=69.02
+step=430/439 loss=0.4894 token=0.4894 l1=0.0000 giou=0.0000 lr=5.745e-08 examples=3440 skipped=0 examples_per_second=0.352 memory_gib=69.02
+done steps=438 examples=3508 skipped=0 final=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-32b-query-lora-v1/final
+=== STAGE 1: Native-resolution 395 evaluation ===
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:12,  1.00it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:14,  1.19s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:13,  1.26s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:05<00:13,  1.31s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:06<00:11,  1.33s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:10,  1.35s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:09<00:09,  1.35s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:10<00:08,  1.36s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:11<00:06,  1.36s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:13<00:05,  1.37s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:14<00:04,  1.37s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:16<00:02,  1.37s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:17<00:01,  1.37s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:18<00:00,  1.24s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:18<00:00,  1.31s/it]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=1634304 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7502058122981511, "real_acc_05": 0.8784810126582279, "real_mean_iou": 0.8137551797090784, "real_valid_rate": 1.0, "selection_score": 0.8699367088607595}
+done stage=eval adapters=['query'] best_score=0.869937
+=== STAGE 2: L1 + GIoU refinement ===
+dataset_root=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset
+query_path=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset/queries/queries.json query_sha256=19f87c1ff3d643ba0c0b797575316873a9c6a6f4d12ff7639bb9544ca6148a87
+split_path=/root/autodl-tmp/AIC_QWENVL/models/eval395_q_only/sequence_split.json
+records=3903 train=3508 val=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:17,  1.33s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:15,  1.29s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:14,  1.28s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:05<00:12,  1.29s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:06<00:11,  1.29s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:10,  1.28s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:08<00:08,  1.28s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:10<00:07,  1.27s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:11<00:06,  1.28s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:12<00:05,  1.27s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:14<00:03,  1.27s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:15<00:02,  1.27s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:16<00:01,  1.27s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.16s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.25s/it]
+trainable params: 1,634,304 || all params: 33,359,024,368 || trainable%: 0.0049
+trainable_params=1634304 total_steps=100 init_adapter=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-32b-query-lora-v1/best init_mode=load projections=['q_proj', 'v_proj'] layers=43-63 hard_mosaic_ratio=0.0 small_object_threshold=0.01 small_object_weight=1.0 bbox_l1_weight=0.1 bbox_giou_weight=0.1 bbox_temperature=2.0
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.8166666666666667, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7523187105286973, "real_acc_05": 0.865, "real_mean_iou": 0.7956827187817622, "real_valid_rate": 0.995, "selection_score": 0.8504999999999999}
+epoch=1 blocks=680 hard_mosaic=0 sampled_small=375/800
+/root/miniconda3/lib/python3.12/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+first_bbox_aux token=0.450974 l1=0.007967 giou=0.272108 prediction=[0.3291321396827698, 0.4544163942337036, 0.3979530930519104, 0.6704321503639221] target=[0.3148435, 0.458333, 0.3934895, 0.67963]
+first_gradient_max=1.464444e-02
+step=10/100 loss=0.5061 token=0.4379 l1=0.0218 giou=0.6596 lr=9.932e-06 examples=80 skipped=0 examples_per_second=0.420 memory_gib=69.69
+step=20/100 loss=0.4957 token=0.4306 l1=0.0203 giou=0.6308 lr=9.397e-06 examples=160 skipped=0 examples_per_second=0.418 memory_gib=69.69
+step=30/100 loss=0.4929 token=0.4292 l1=0.0207 giou=0.6163 lr=8.386e-06 examples=240 skipped=0 examples_per_second=0.420 memory_gib=69.72
+step=40/100 loss=0.4934 token=0.4297 l1=0.0207 giou=0.6162 lr=7.008e-06 examples=320 skipped=0 examples_per_second=0.422 memory_gib=69.72
+step=50/100 loss=0.4904 token=0.4263 l1=0.0204 giou=0.6207 lr=5.413e-06 examples=400 skipped=0 examples_per_second=0.422 memory_gib=69.72
+step=60/100 loss=0.4866 token=0.4235 l1=0.0201 giou=0.6108 lr=3.773e-06 examples=480 skipped=0 examples_per_second=0.423 memory_gib=69.73
+step=70/100 loss=0.4864 token=0.4239 l1=0.0199 giou=0.6051 lr=2.265e-06 examples=560 skipped=0 examples_per_second=0.423 memory_gib=69.73
+step=80/100 loss=0.4856 token=0.4234 l1=0.0197 giou=0.6027 lr=1.054e-06 examples=640 skipped=0 examples_per_second=0.424 memory_gib=69.73
+step=90/100 loss=0.4846 token=0.4230 l1=0.0193 giou=0.5963 lr=2.709e-07 examples=720 skipped=0 examples_per_second=0.424 memory_gib=69.73
+step=100/100 loss=0.4838 token=0.4227 l1=0.0191 giou=0.5922 lr=0.000e+00 examples=800 skipped=0 examples_per_second=0.425 memory_gib=69.74
+metrics={"mosaic_acc_05": 0.8, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.747436923658372, "real_acc_05": 0.865, "real_mean_iou": 0.7984936075251216, "real_valid_rate": 1.0, "selection_score": 0.8454999999999999}
+early_stop_wait=1/1 score=0.845500 best=0.850500
+early_stop step=100 best_score=0.850500
+done steps=100 examples=800 skipped=0 final=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-32b-bbox-loss-v1/final
+=== STAGE 2: Native-resolution 395 evaluation ===
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:16,  1.24s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:14,  1.20s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:13,  1.20s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:11,  1.20s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:06<00:10,  1.20s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:09,  1.20s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:08<00:08,  1.20s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:09<00:07,  1.20s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:10<00:05,  1.20s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:12<00:04,  1.20s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:13<00:03,  1.20s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:14<00:02,  1.20s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:15<00:01,  1.20s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:16<00:00,  1.09s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:16<00:00,  1.17s/it]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=1634304 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.87, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.7561305351504217, "real_acc_05": 0.8810126582278481, "real_mean_iou": 0.8143213239826078, "real_valid_rate": 1.0, "selection_score": 0.8777088607594936}
+done stage=eval adapters=['query'] best_score=0.877709
+ALL_32B_STAGES_DONE

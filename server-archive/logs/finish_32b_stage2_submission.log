@@ -1,0 +1,16 @@
+=== LOW-RESOLUTION UPSAMPLED PATCH ===
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:17,  1.34s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:15,  1.30s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:14,  1.29s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:05<00:12,  1.29s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:06<00:11,  1.29s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:10,  1.29s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:09<00:09,  1.29s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:10<00:07,  1.29s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:11<00:06,  1.29s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:12<00:05,  1.29s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:14<00:03,  1.29s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:15<00:02,  1.30s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:16<00:01,  1.30s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.18s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.27s/it]
+lowres_patch pending=177 routes={'single': 177} unique_images=97 size=(1920, 1080)
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[32/177] route=single rate=0.292q/s parse_fail=0 peak=65.2GiB
+[64/177] route=single rate=0.281q/s parse_fail=0 peak=65.2GiB
+[96/177] route=single rate=0.277q/s parse_fail=2 peak=65.2GiB
+[128/177] route=single rate=0.277q/s parse_fail=2 peak=65.2GiB
+[160/177] route=single rate=0.276q/s parse_fail=2 peak=65.2GiB
+[177/177] route=single rate=0.276q/s parse_fail=2 peak=65.2GiB
+DONE processed=177 parse_failures=2
+Wrote 9555 entries to output/submission_32b_stage2_upsampled_v1.json
+  adding: submission_32b_stage2_upsampled_v1.json (deflated 89%)
+-rw-r--r-- 1 root root 2.7M Aug 25 01:56 output/submission_32b_stage2_upsampled_v1.json
+-rw-r--r-- 1 root root 313K Aug 25 01:56 output/submission_32b_stage2_upsampled_v1.zip
+ALL_32B_STAGE2_SUBMISSION_DONE

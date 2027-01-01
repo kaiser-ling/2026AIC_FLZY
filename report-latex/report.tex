@@ -1,0 +1,484 @@
+% 半决赛技术方案报告（正式版）——XeLaTeX 编译：xelatex report.tex（两遍）
+\documentclass[UTF8,a4paper,zihao=5,fontset=none]{ctexart}
+
+% ---------- 是否在标题区显示队伍信息（匿名评审时保持 false） ----------
+\newif\ifshowteam
+\showteamfalse
+\newcommand{\teamname}{没能让榜一大人尽兴真的很抱歉}
+\newcommand{\teamid}{AIC-2026-96544500}
+
+% ---------- 版式 ----------
+\usepackage[a4paper,top=2.5cm,bottom=2.3cm,left=2.5cm,right=2.5cm,headheight=15pt,headsep=0.55cm,footskip=0.9cm]{geometry}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}[Scale=0.9]
+\setCJKmainfont{SimSun}[BoldFont=SimHei,ItalicFont=KaiTi]
+\setCJKsansfont{Microsoft YaHei}
+\setCJKmonofont{SimSun}
+\xeCJKDeclareCharClass{CJK}{"2460 -> "24FF}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
+\linespread{1.32}
+\setlength{\parskip}{2pt plus 1pt}
+\setlength{\emergencystretch}{4em}
+\renewcommand{\topfraction}{0.92}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.06}\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}\setcounter{totalnumber}{5}
+
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{1B64BE}
+\definecolor{accentlight}{HTML}{EEF4FC}
+\definecolor{ink}{HTML}{191919}
+\definecolor{muted}{HTML}{666666}
+\definecolor{rulegray}{HTML}{C8C8C8}
+\definecolor{headbg}{HTML}{EDF2F9}
+\definecolor{notebg}{HTML}{F6F6F6}
+\color{ink}
+
+\usepackage[section]{placeins}
+\usepackage{needspace}
+\makeatletter
+\setlength{\@fptop}{0pt}\setlength{\@fpbot}{0pt plus 1fil}\setlength{\@fpsep}{14pt plus 0pt}
+\makeatother
+\usepackage{graphicx,float,booktabs,tabularx,array,colortbl,enumitem,lastpage,fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+
+\ctexset{
+  section = {format=\sffamily\bfseries\Large\color{accent}\raggedright,
+             number=\arabic{section}, name={,}, aftername=\hspace{0.7em},
+             beforeskip=2.2ex plus .6ex minus .3ex, afterskip=1.4ex,
+             aftertitle={\par\vspace{-0.6ex}{\color{accent}\rule{\linewidth}{0.6pt}}}},
+  subsection = {format=\sffamily\bfseries\large\color{ink}\raggedright,
+                aftername=\hspace{0.6em}, beforeskip=1.8ex plus .4ex, afterskip=0.9ex},
+}
+\newcommand{\lead}[1]{{\sffamily\bfseries #1}}   % 小节内的加粗引导语
+
+\captionsetup{font={small,sf}, labelfont={bf,color=accent}, labelsep=quad, justification=centering, skip=6pt}
+\captionsetup[table]{position=top, skip=4pt}
+
+\setlist{itemsep=1.5pt, topsep=3pt, parsep=0pt, leftmargin=1.7em}
+\setlist[itemize]{label={\color{accent}\small\textbullet}}
+\setlist[enumerate]{label={\sffamily\bfseries\color{accent}\arabic*.}}
+
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{5pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash\hsize=#1\hsize}X}
+\newcommand{\hd}[1]{\sffamily\bfseries #1}
+\newcommand{\headrow}{\rowcolor{headbg}}
+\newenvironment{tbl}{\par\small\noindent}{\par}
+
+\newtcolorbox{abstractbox}{enhanced, colback=accentlight, colframe=accentlight, boxrule=0pt, arc=2pt,
+  left=11pt, right=11pt, top=8pt, bottom=8pt, borderline west={2.5pt}{0pt}{accent},
+  before upper={\setlength{\parindent}{2em}}}
+\newtcolorbox{keynote}{enhanced, colback=notebg, colframe=notebg, boxrule=0pt, arc=1.5pt,
+  left=10pt, right=10pt, top=5pt, bottom=5pt, borderline west={2pt}{0pt}{accent}, before skip=6pt, after skip=6pt}
+\newtcolorbox{stat}{colback=white, colframe=rulegray, boxrule=0.5pt, arc=2pt, halign=center,
+  left=3pt, right=3pt, top=6pt, bottom=5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted} 基于大模型的多模态视觉理解与推理 · 半决赛技术方案报告}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}\nouppercase{\leftmark}}
+\fancyfoot[C]{\footnotesize\sffamily\color{muted}\thepage\ / \pageref{LastPage}}
+\renewcommand{\headrule}{{\color{rulegray}\hrule height 0.4pt}}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{}}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrule}{}\fancyfoot[C]{\footnotesize\sffamily\color{muted}\thepage\ / \pageref{LastPage}}}
+
+\begin{document}
+\thispagestyle{first}
+
+% ====================== 标题区 ======================
+\begin{center}
+{\sffamily\small\color{muted} 基于大模型的多模态视觉理解与推理 \quad·\quad 半决赛技术方案报告}\par
+\vspace{10pt}
+{\sffamily\bfseries\LARGE\color{ink} 基于迭代自蒸馏与云边协同的\\[4pt]多模态指代定位}\par
+\vspace{8pt}
+\ifshowteam
+{\sffamily\small\color{muted} 参赛队伍：\teamname \quad·\quad 队伍编号：\teamid \quad·\quad 2026 年 11 月}\par
+\else
+{\sffamily\small\color{muted} 2026 年 11 月}\par
+\fi
+\vspace{2pt}
+\end{center}
+
+\begin{abstractbox}
+\noindent{\sffamily\bfseries\color{accent} 摘要}\par\vspace{3pt}
+本赛题要求在空间对齐的可见光（RGB）、热红外（IR）与深度（Depth）三模态图像上，根据英文指代表达定位唯一目标，评测指标为 ACC@0.5。半决赛初期，我们沿用初赛与复赛沉淀的基线策略，以 Qwen3.5-27B 为基座、RGB 为主干模态，结合跨视角共识伪标签训练 LoRA 学生模型，并叠加结构化后处理补丁。该配置下，第一代学生模型 $r_1$ 单模型官方得分为 0.8310，接入补丁管线 V7 后提升至 0.8484。
+
+后续实验表明，在同一批图像上反复使用同源伪标签微调，边际收益迅速收窄，模型难以获得超出自身能力的新监督。为此，我们将半决赛的核心转为向自蒸馏闭环持续引入异质且可靠的外部纠偏信号。首先，借鉴具身智能中“高层规划与底层执行解耦”的大小模型分工（云端大脑与本地小脑），针对云端大模型直接坐标回归偏弱、但错误分布与本地模型互补的特点，设计了“云端双图初审与自然语言纠偏、本地重画、云端二次复审”的双重门控协同模块（V 补丁），在不依赖云端直接输出坐标的前提下，替换了 5,691 题中 471 题的答案。其次，将协同模块、按需触发的慢思考模型以及多源规则选派的综合输出整理为 3.06 万条伪标签，回灌训练第三代学生模型 $r_5$（最终提交中由规则选派采纳的占比为 22.6\%），并在第四代试训确认无新增收益后及时早停，以抑制无标注自蒸馏的确认偏置。最终系统由 13 路解耦候选与基于 22 维推理期特征的有序规则选派构成，半决赛最终得分 0.8742，位列榜单第三。
+
+\vspace{3pt}\noindent{\sffamily\small\textbf{关键词}：多模态指代定位；自蒸馏；云边协同；LoRA；SFT}
+\end{abstractbox}
+
+\vspace{6pt}
+\noindent
+\begin{minipage}[t]{0.488\linewidth}\begin{stat}{\sffamily\bfseries\huge\color{accent} 0.8742}\\[2pt]{\small\sffamily\color{muted} 半决赛最终得分}\end{stat}\end{minipage}\hfill
+\begin{minipage}[t]{0.488\linewidth}\begin{stat}{\sffamily\bfseries\huge\color{accent} 第 3 名}\\[2pt]{\small\sffamily\color{muted} 半决赛榜单排名}\end{stat}\end{minipage}
+
+% ====================== 术语 ======================
+\newpage
+\section*{术语与代号}
+\markboth{术语与代号}{}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.32}L{1.68}@{}}
+\toprule\headrow
+\hd{代号} & \hd{含义} \\\midrule
+808 集 & 由开源数据集 RGBDT500 处理得到的 808 条有标注样本，是唯一使用的外部标注数据；按视频序列分组划 5 折。$r_1$ 训练时全部留作验证；$r_2$ 起取 fold0 的 162 条作留出验证，其余 646 条并入训练 \\
+基座 & 未经微调的 Qwen3.5-27B \\
+$r_1$ / $r_3$ / $r_5$ & 三代 LoRA 学生，依次为第一、二、三代。下标是实验轮次编号而非代数：$r_2$ 是复赛阶段的过渡版，$r_4$ 是一轮效果不及预期而放弃的尝试，$r_{6k}$ 是试训后未采用的第四代 \\
+cs1 & 由 $r_3$ 续训得到的慢思考（输出思考链）模型 \\
+e / A / Bv / M & 四个专项补丁：两路融合与同图软互斥 / 序数枚举 / 小目标放大 / 红外介入（4.2 节） \\
+V 补丁 & “云端初审 → 文字指路 → 本地重画 → 云端复审”的协同纠错模块（4.1 节） \\
+V7 / V3 / V2 & 三份完整答案的版本号，与“V 补丁”含义不同：V7 = $r_1$ + e/A/Bv/M；V3 = $r_3$ + e/A/Bv/M + V 补丁（最终主干）；V2 = V3 再加第二轮 V 补丁 \\
+lf / lr & 基座 + 3 条示范（few-shot）/ 基座零样本 \\
+st\_vote & $r_1$ 学生 8 次随机采样 + 1 次贪心，共 9 个框投票 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+
+% ====================== 1 ======================
+\needspace{9\baselineskip}
+\section{赛题分析与主要错误类型}
+每个样本由空间对齐的 RGB、IR、Depth 三幅图像和一条英文指代表达组成，模型需输出 RGB 坐标系下的归一化框 $[x_1, y_1, x_2, y_2]$，与真值的 IoU ≥ 0.5 记为正确。数据以同图多问为主，平均每图 4 条以上，最多 14 条；约 5\% 的图像分辨率低于 640×360。赛题图像没有可用于训练的人工标注，唯一使用的外部有标注数据是由开源数据集 RGBDT500\footnote{\url{https://xuefeng-zhu5.github.io/RGBDT500/}}处理得到的 808 条 RGB-D-T 指代定位样本（下称“808 集”）。
+
+在 808 集上复盘零样本错误，78 条错误中有 42 条（54\%）与真值的 IoU < 0.1，说明过半失分源于目标识别错误。按成因可归为五类，如表~\ref{tab:fail} 所示。
+
+\begin{table}[htbp]
+\caption{零样本基线的五类主要错误与对应策略}\label{tab:fail}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.82}L{1.28}L{0.9}@{}}
+\toprule\headrow
+\hd{错误类型} & \hd{典型表现} & \hd{应对策略} \\\midrule
+① 微小目标定位偏差 & 面积 < 0.3\% 的远距行人、孔洞，回归轻微抖动即判错 & 升采样、Bv 补丁、采样投票 \\
+② 序数指代计数错误 & “从右往左第五个孔”一类表达，端到端推理缺少显式计数过程 & A 补丁、按需触发的慢思考 \\
+③ 空间关系受显著同类干扰 & 题面含 \emph{behind / leftmost}，模型仍框选最显著的同类目标 & V 补丁（云端审视纠偏） \\
+④ 暗光与热属性指代缺失 & 夜间眩光，或直接询问 \emph{the warmest pipe} & M 补丁（RGB+IR 门控） \\
+⑤ 同图多查询预测坍缩 & 同图不同查询的预测坍缩到同一显著目标 & 同图打包训练、e 软互斥 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+综上，长尾失分主要源于高层语义消歧与像素级坐标回归之间的能力错位，单一模型单次前向难以兼顾。
+
+% ====================== 2 ======================
+\needspace{9\baselineskip}
+\section{前期基线分析与关键设计约束}
+初赛与复赛的试验形成了五项在半决赛中直接沿用的结论，见表~\ref{tab:prior}。
+
+\begin{table}[htbp]
+\caption{前期沉淀的五条结论}\label{tab:prior}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.62}L{1.62}L{0.76}@{}}
+\toprule\headrow
+\hd{结论} & \hd{关键证据} & \hd{半决赛中的体现} \\\midrule
+\textbf{① 基座选型以原生定位能力为准} & 808 集横评中，本地 Qwen3.5-27B 零样本为 0.9046，高于 Qwen3.5-397B-A17B（0.8883）、Qwen3.5-122B-A10B（0.8775）与 Qwen3-VL-32B（0.8463）。初赛精调过的 Qwen3-VL-32B 官方分为 0.7839，换用未经训练的 27B 基座并融合零样本与 few-shot 两路后，官方分达到 0.8332（图~\ref{fig:base}） & 全部学生以 Qwen3.5-27B 为基座 \\
+\textbf{② RGB 为主干，辅助模态按需介入} & API 版 Qwen3.5-27B 同时输入三模态时 808 集为 0.8812，低于仅输入 RGB 的 0.8996；单独输入 IR 严重变差，RGB+IR 加门控为正收益，RGB+Depth 为负收益 & 学生仅以 RGB 训练；IR 在触发热词时经门控介入（4.2 节） \\
+\textbf{③ 输入与格式存在饱和点，训练与推理须保持一致} & \texttt{max\_pixels} 取 2,088,960（可容纳 1080p）后趋于饱和，2560×1440 降至 0.8985；few-shot 取同图连续 3 条示范时最优（0.9121），继续增加示范反而下降（图~\ref{fig:sat}）；初赛 32B 仅在推理时更换提示词，官方分由 0.7839 降至 0.7807 & 训练与推理统一为 2.09M 像素、同一提示词与模型原生 JSON 输出格式 \\
+\textbf{④ 小数据微调不如跨视角共识伪标签} & 808 条样本直接 LoRA 微调的 5 折结果为 0.8762，低于基座。零样本与 few-shot 两路框的 IoU ≥ 0.7 时，均值框正确率为 93.8\%（图~\ref{fig:cons}）。由此训得的学生在两路结果矛盾的样本上精度更高（学生 45.2\%，few-shot 40.5\%，零样本 33.3\%） & 在赛题图像上开展三代自蒸馏（第 3 节） \\
+\textbf{⑤ 错误驱动的结构化补丁} & 复赛阶段 e/A/Bv/M 补丁将官方分由 0.8051 提升至 0.8232。同图强制互斥为负收益（同图多问常指向同一物体），互斥只能作为软约束 & 补丁管线 V7 直接沿用（4.2 节） \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+各赛段官方得分如下，各赛段测试集不同，分数不能直接横向比较：初赛 0.8332，复赛 0.8232，半决赛 $r_1$ 单模型 0.8310，V7 管线 0.8484，最终提交 0.8742（榜单第三）。
+
+图~\ref{fig:base} 显示，在仅输入 RGB 的条件下，本地 27B 的零样本精度高于参数量更大的同族模型，参数量与定位能力并不对应。图~\ref{fig:sat} 显示，输入像素上限取 2.09M 时精度最高，继续增大反而下降，few-shot 也以同图 3 条示范为最优。图~\ref{fig:cons} 显示，共识阈值取 0.7 时正确率已接近上限，进一步提高阈值会使保留比例快速下降，因此将 IoU ≥ 0.7 作为共识筛选条件。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig1.png}
+\caption{808 集零样本横评（仅输入 RGB）}\label{fig:base}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig2.png}
+\caption{输入设置的饱和点（808 集，基座）：（a）像素上限；（b）few-shot 示范条数}\label{fig:sat}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig3.png}
+\caption{两路共识阈值的取舍（808 集）}\label{fig:cons}
+\end{figure}
+
+% ====================== 3 ======================
+\needspace{9\baselineskip}
+\section{基于异质外部信号的迭代自蒸馏训练}
+\subsection{动机：同源伪标签的边际收益饱和}
+半决赛开局时，第一代学生 $r_1$ 的伪标签来自零样本与 few-shot 两路共识。这类样本大多是模型原本就能答对的题，真正需要消歧的题因两路不一致而被过滤。复赛阶段的过渡版 $r_2$ 以补丁管线输出为伪标签，学生单模型精度有所提升，但叠加补丁后增益几乎被抵消，说明学生内化的主要是补丁已经修正的部分。因此，半决赛的训练重点由调整超参、增加轮次转为逐代更换误差分布与前代互补、且更可靠的伪标签来源（表~\ref{tab:teacher}）。
+
+\begin{table}[htbp]
+\caption{三代学生的伪标签来源与新增的外部信号}\label{tab:teacher}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.42}L{1.13}L{1.45}@{}}
+\toprule\headrow
+\hd{代际} & \hd{伪标签来源（教师侧）} & \hd{新增的外部信号} \\\midrule
+$r_1$（前期） & 零样本与 few-shot 两路共识 & 提示词视角差异 \\
+$r_3$ & V7 补丁管线 & 序数枚举、小目标放大、红外门控、同图软互斥等\textbf{程序化结构先验} \\
+$r_5$ & V 补丁、慢思考与多路规则选派（不含 $r_5$ 本身） & \textbf{跨模型家族的审视纠偏}（GLM 复审、Kimi 异质候选）与\textbf{多源仲裁} \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+需要说明的是，$r_3$ 的伪标签来源仍为补丁管线，与 $r_2$ 同源。这一代的目标是将补丁能力内化进单个模型，使学生单独作答更强，并在 V 补丁中承担本地重画。与 $r_2$ 相比，$r_3$ 只保留 9 次采样全部一致的高置信样本，并首次纳入半决赛图像（3.2 节）。真正突破同源饱和的新信号，来自下一代 $r_5$ 引入的跨模型审视。
+
+整体由云端审视模型与本地定位模型两部分组成（图~\ref{fig:arch}）。本地学生①给出主干候选②，云端审视模型完成初审并给出文字指路③，本地定位模型据此重画④，再经云端复审放行⑤，③至⑤构成 V 补丁；13 路候选汇入规则选派⑥得到最终答案。推理输出经筛选成为下一代伪标签，构成代际自蒸馏的外环。规则选派位于环路之内，$r_5$ 即由规则选派后的答案训练得到。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig4.png}
+\caption{总体架构：云端审视模型负责审视与指路，本地定位模型负责落框，推理输出经筛选回流为下一代伪标签。示例为半决赛 002152\_002 题，红框为主干原框，绿框为重画框，反馈文字为原文节选}\label{fig:arch}
+\end{figure}
+
+\subsection{三代伪标签的构建}
+三代伪标签的来源、筛选方式与规模见表~\ref{tab:pl}。
+
+\begin{table}[htbp]
+\caption{三代伪标签的构建}\label{tab:pl}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.42}L{1.25}L{1.2}L{1.2}L{0.93}@{}}
+\toprule\headrow
+\hd{代际} & \hd{来源} & \hd{筛选} & \hd{规模} & \hd{808 集用法} \\\midrule
+$r_1$ & 初赛 + 复赛图上的零样本 / few-shot 输出 & 两路 IoU ≥ 0.7，取均值框 & 13,641 条 / 3,261 图 & 全部留作验证 \\
+$r_3$ & 初赛、复赛、半决赛三批图上的 V7 管线最终框 & \textbf{$r_1$ 学生 9 次采样全部一致}，且与 few-shot 路 IoU ≥ 0.5 & 18,172 条（半决赛 4,912 / 复赛 4,927 / 初赛 8,333），过采样后 27,578 条 & 按视频序列分组划 5 折，取 fold0：646 条进训练、162 条留出 \\
+$r_5$ & 半决赛：规则选派结果；复赛：V3 结果；初赛：$r_3$ 管线结果 & 经 V 补丁复审与规则选派综合后的输出 & 30,554 条 & 同 $r_3$ \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+三代伪标签的构建遵循三项原则。其一，样本纯度优先于数量。在 $r_3$ 阶段，通过严格的 9 次采样一致与跨提示词验证，过滤掉约 14\% 的半决赛题，使高不确定样本不进入训练。其二，V 补丁的替换框不直接作为标签。该补丁只作用于初审判错的题，替换框整体优于原框但并非全部正确，因此仅将其经规则选派综合后的结果用于 $r_5$，避免将协同模块的噪声直接写入权重。其三，以 808 集真标签作为监督锚点。自 $r_2$ 起将 646 条真标签并入训练，其余 162 条作为留出验证，以可靠的人工标注约束伪标签的系统性偏差，并保留独立的验证集。
+
+\subsection{训练样本的组织方式}
+训练样本以图像为单位组织。同一张图的全部题目拼接为一段多轮对话，每个 epoch 每张图访问一次，既避免同图重复编码，也使模型在训练中直接接触同图不同查询对应不同目标的样本，对应主要错误类型⑤。过采样同样在图像层面实现：直接复制样本会使重复样本落入同一段多轮对话，导致跨轮答案泄漏，失去加权作用，因此为半决赛图像与补丁修正过的样本建立软链别名目录（\texttt{*\_os}），使其成为独立的图像分组，实现 2× 图像级过采样。
+
+随机增强仅采用保目标随机裁剪：裁剪概率 0.3，裁剪窗口完整包含目标并保留不低于 5\% 的边距，含方位词的题不裁剪，以保持相对位置。左右翻转会使 \emph{left/right} 类题目的答案方向颠倒，合成拼图在前期实验中没有收益，二者均未采用。≤ 640×360 的低清图双三次升采样至 1920×1080，使训练与推理分辨率一致。损失仅对 Assistant 段计算，监督目标沿用模型零样本时的原生 \texttt{bbox\_2d} JSON 格式（0–1000 整数坐标），以避免格式漂移。完整训练流程见图~\ref{fig:flow}。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig5.png}
+\caption{本地 27B 模型的自蒸馏训练流程}\label{fig:flow}
+\end{figure}
+
+\subsection{LoRA 与 SFT 超参数消融及选择}
+参数选取每次只改动一个变量。162 条留出集上 1 题对应 0.6 个百分点，差异未超出噪声时不调整配置。参数选取是前期投入算力最多的环节：初赛阶段在 Qwen3-VL-32B 上先后进行了十余组 LoRA 训练对照，小数据下增大容量未带来进一步收益，且更早过拟合；改用 27B 基座与上万条伪标签后，全层 LoRA 表现为正收益（图~\ref{fig:lora}）。沿用与新定的参数见表~\ref{tab:keep}、表~\ref{tab:new}。
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{fig_lora.png}
+\caption{LoRA 容量与数据规模：（a）Qwen3-VL-32B，715 条真标签，93 条验证中 1 题约 1.1 个百分点，各配置相差 1–2 题；（b）Qwen3.5-27B，1.36 万条伪标签，$r_1$ 训练未使用 808 集，2 epoch 较基座多对 7 题。两图的模型与数据均不同，不构成单变量对照}\label{fig:lora}
+\end{figure}
+
+\begin{table}[H]
+\caption{沿用自前期、半决赛不再变动的参数}\label{tab:keep}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.5}L{1.15}L{1.35}@{}}
+\toprule\headrow
+\hd{参数} & \hd{取值} & \hd{前期依据} \\\midrule
+LoRA 作用范围 & \textbf{all-linear}：标准注意力 q/k/v/o、线性注意力 in\_proj\_qkv / in\_proj\_z / out\_proj、MLP gate/up/down，共 400 个模块、约 1.09 亿参数 & 初赛只有 808 集按序列划出的 715 条训练数据，仅调整后 32 层 q/k/v（rank=8）已是上限，增加 MLP 或提高 rank 均更快过拟合；换用上万条伪标签后，瓶颈由过拟合转为容量。Qwen3.5 为标准注意力与线性注意力的混合架构，只调标准注意力会漏掉大半层 \\
+rank / $\alpha$ & rank=16，$\alpha$=32（缩放 2），dropout 0.05 & 与 all-linear 配合。第一代由 1 epoch 训至 2 epoch，808 集验证未下降（0.9084→0.9121，多对 3 题），说明该容量下没有明显过拟合伪标签噪声 \\
+学习率 & $1\times10^{-4}$，cosine，warmup 20，AdamW，梯度累积 8 & 小数据时期使用的 $2\times10^{-5}$ 在大数据下步长偏保守 \\
+精度与显存 & bf16 + 梯度检查点，峰值 56–58 GB & 前期发现模型加载后处于 eval 模式，梯度检查点未生效，峰值达 93.7 GB 并因 OOM 跳过大量样本；显式切换训练模式后修复 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+\begin{table}[H]
+\caption{半决赛新做的参数决策（808 集留出验证）}\label{tab:new}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.58}L{1.37}L{1.05}@{}}
+\toprule\headrow
+\hd{决策项} & \hd{尝试与证据} & \hd{选择与依据} \\\midrule
+\textbf{训练轮数（$r_3$/$r_5$）} & 伪标签扩大后图像分组由 3.3 千增至 8.4–8.6 千，\textbf{1 epoch 即有 1,045–1,070 步}，已超过 $r_1$ 两个 epoch 的总步数（815）以及复赛 $r_2$ 两个 epoch 的总步数（902，验证最好点出现在 900 步附近） & \textbf{1 epoch}：总步数已不低于 $r_1$、$r_2$ 训满 2 epoch 的步数，继续增加会使每张图被重复访问，增加记忆伪标签噪声的风险 \\
+\textbf{检查点选择} & $r_3$：600 步 0.9198、末轮 1045 步 0.9136；$r_5$：600 步 0.9198、末轮 1070 步 0.9136，两者均只差 1 题 & \textbf{取末轮}：差异在噪声内，且末轮已遍历全部伪标签（包括靠后的半决赛过采样组） \\
+\textbf{LoRA 秩消融（rank 16 与 32）} & $r_5$ 用同一份数据对比 rank=16 与 rank=32（LoRA 参数翻倍至 2.18 亿）：末轮 0.9136 对 0.9198，最好点 0.9198 对 0.9321，最多相差 2 题 & \textbf{保持 rank=16}：增益处于噪声范围内，参数翻倍缺乏性价比 \\
+\textbf{慢思考模型 cs1 训练配置} & 从 $r_3$ 续训，采用单轮样本，关闭多轮打包与裁剪，以便思考链训练与推理提示逐题对齐；学习率降至 $5\times10^{-5}$；1 epoch 共 151 步，存档 50/100/150 & 降低学习率以保留 $r_3$ 已有的定位能力 \\
+\textbf{cs1 步数选择} & 808 留出 162 条开启思考：step 50 与 step 100 均为 \textbf{0.8765}，思考闭合率 98.8\% / 97.5\%；step 150 降至 0.8333（图~\ref{fig:think}） & 取 step 100。\textbf{开启思考的单次精度（0.8765）低于不开思考的 $r_3$（0.9136）}，因此慢思考仅用于按需触发（4.3 节） \\
+\textbf{第四代迭代验证（$r_{6k}$）} & 同配方，伪标签额外纳入 Kimi 修正结果；162 条验证与 $r_5$ 完全相同（600 步 0.9198、末轮 0.9136），进入候选池后也没有新增量 & 不采用，早停判据见 3.5 节 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+综合上述消融，可以得到三点结论。第一，LoRA 容量应与数据规模匹配：小数据下增大容量会加速过拟合，上万条伪标签下全层 LoRA 才有收益，继续提高到 rank=32 没有带来超出噪声的提升。第二，162 条留出集上 1–3 题的差异不足以支撑配置调整，差异未超出噪声时取末轮检查点，并使总步数与前代相当。第三，提示词、分辨率与输出格式在训练与推理之间须保持一致，任一错配都会降低精度，这是在两个模型、三个赛段中最稳定的结论。
+
+\subsection{迭代早停判据}
+结合表~\ref{tab:new} 的对照结果，我们在第三代学生 $r_5$ 处主动终止自蒸馏迭代。一方面，在 $r_5$ 基础上进一步纳入 Kimi 修正标签试训第四代 $r_{6k}$ 后，808 留出集验证精度与 $r_5$ 完全持平，接入候选池亦未产生增量，说明当前配方下的外部信息增益已趋于耗尽。另一方面，无标注目标域上的多轮自蒸馏本质上是自我强化过程，过度迭代容易将管线的系统性偏差固化进模型权重，引发确认偏置。停在第三代既能够保留模型对未见场景的泛化余量，也有助于维持 $r_1$、$r_3$、$r_5$ 三代学生之间的分布差异，从而在下游多路选派中形成互补。从机制上看，该闭环仍具可扩展性，若后续引入真正异质的新信号（例如对齐的多模态伪标签），可在此基础上重启下一代迭代。
+
+% ====================== 4 ======================
+\needspace{9\baselineskip}
+\section{半决赛推理架构：云边协同与多路选派}
+\subsection{云端审视与本地重画协同（V 补丁）}
+云端大模型直接坐标回归偏弱，但错误分布与本地模型互补，适合承担审视与纠偏。借鉴具身智能中“高层规划与底层执行解耦”的大小模型分工（云端大脑负责审视、本地小脑负责落框），我们以 GLM-5.3-Flash、DeepSeek-V4.1-Flash、Kimi-K2.6 对云端模型的五种用法做了对照实验（表~\ref{tab:api}）。下文将两侧分别称为云端审视模型与本地定位模型。
+
+\begin{table}[htbp]
+\caption{云端大模型的五种用法对照}\label{tab:api}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{1.12}L{0.62}L{1.26}@{}}
+\toprule\headrow
+\hd{方案} & \hd{结果} & \hd{原因} \\\midrule
+① API 直接画框 & 明显弱于本地学生 & 未对齐赛题坐标空间，框松散且偏移；即使只判断目标是否正确也不如本地学生，其价值在于错误分布与本地模型存在明显差异 \\
+② Set-of-Mark：将多个候选框绘制在图上由 API 选择 & 纠偏与误改相抵 & 候选框相互遮挡，易受显著框干扰 \\
+③ API 先写目标描述，本地模型带描述重画 & 对零样本基座有益，对微调后的学生有害 & 额外文字分散了微调学生的注意力 \\
+④ API 判错后本地重画，直接替换 & 纠偏与误改相抵 & API 判“错”的题中约一半原框正确 \\
+\textbf{⑤ API 判错、文字指路、本地重画、API 复审通过后替换} & \textbf{稳定正收益} & 双重门控滤除了单次判断的误报 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+\begin{keynote}
+已有研究指出，大模型在缺乏可靠外部反馈时难以有效自我纠错（Huang et al., \emph{Large Language Models Cannot Self-Correct Reasoning Yet}, ICLR 2024）。本文属于跨模型审视场景，同样观察到跨模型审视存在较高的单次误报率，因此必须引入二次复审门控。
+\end{keynote}
+
+\noindent V 补丁的执行流程如下（\texttt{code/vpatch.py}）：
+\begin{enumerate}
+\item 双图初审：输入带红框的全图与红框周边 3× 外扩的放大图，分别用于判断空间关系与细节。GLM 首行输出 YES/NO；判 NO 时用英文短句描述正确目标相对红框的方位与外观，\textbf{禁止输出坐标}。5691 题中判错 1,083 题（19.0\%）。
+\item 自然语言指路与本地重画：将反馈拼接为 \texttt{\{query\} (Note: a previous answer was wrong. Correction: \{feedback\})}，交由本地 $r_3$ 学生重画。
+\item 复审门控：将新框重新渲染成双图送 GLM 复审，\textbf{仅“初审 NO 且复审 YES”的 471 题执行替换}；其余 612 题保留原框、标记低置信，交由慢思考与规则层处理。
+\end{enumerate}
+整套 API 调用（GLM 两轮约 6,800 次与 Kimi 5,691 次）费用为数美元，本地 GPU 仅在重画阶段占用约 10 分钟。
+
+\subsection{沿用的四个专项补丁}
+\begin{itemize}
+\item \textbf{e 融合与同图软互斥}：以学生结果为主、few-shot 为辅，两路 IoU ≥ 0.3 时取均值；同图两题框 IoU ≥ 0.7 视为重叠冲突，并在候选簇中重新分配。
+\item \textbf{A 序数枚举}：解析序数与方向，让模型一次输出该类别全部实例框，按方向排序取第 $k$ 个，候选不足时回退。
+\item \textbf{Bv 小目标放大}：一阶段框面积 < 0.3\% 时，围绕该框裁剪放大，由学生与基座分别重定位，两路结果 IoU ≥ 0.5 时取均值作为新框。前期实验表明，新旧框之间的 IoU 下限放宽后效果更好，说明该模块的收益主要来自重新定位到正确目标实体，对原框的局部微调贡献有限。
+\item \textbf{M 红外介入}：以 RGB 尺寸为基准同步重采样，IR 转换为越亮越热的 8-bit 图；仅在触发热词时成对输入，并在提示词中说明对齐关系；新框须与 RGB 候选 IoU ≥ 0.3 互证后采纳。深度图按相同方式试验为负收益，未接入。
+\end{itemize}
+半决赛 V7 管线在 e 融合之上，由 A/Bv/M 共改写约 2,300 题（Bv 1,136、A 986、M 168），官方分由 $r_1$ 单模型的 0.8310 提升至 0.8484（+1.74 个百分点）。
+
+\subsection{按需触发的慢思考机制与强化学习止损}
+开启思考后，多路采样的潜在覆盖上限明显提高，但约 11\% 的题因思考过长被截断而无法给出框，且冷启动后的单次精度（808 留出集 0.8765，图~\ref{fig:think}）仍低于不开思考的 $r_3$（0.9136）。为此，对基座与 $r_3$ 各做 9 次带思考采样，仅保留与高共识框 IoU ≥ 0.7 且在 1024–1536 token 内正常闭合 \texttt{</think>} 的 1,202 条轨迹（格式为先列出候选、再逐个判断），用于 cs1 冷启动训练。推理阶段仅在 1,892 道困难题上运行慢思考（1,105 道序数题与 GLM 初审判错的 1,083 题之并集，其中 1,708 题正常闭合），由规则层在“GLM 两轮均判错”或“中等尺寸序数题”时采纳，未闭合时回退，最终采纳 727 题（12.8\%）。
+
+在常规不开启思考的设定下，$r_1$ 学生 9 次采样中至少答对一次的比例仅比贪心高约 1.5 个百分点（808 集 92.6\% 对 91.1\%，9 框投票亦为 91.1\%，图~\ref{fig:passk}），单模型内部采样的探索空间很小。开启思考虽使采样上限更高，但单次稳定性较差，GRPO 还需投入数天单卡算力，预期收益有限，因此终止该路线，将算力转向跨模型协同。
+
+\begin{figure}[htbp]
+\begin{minipage}[t]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth]{fig6.png}
+\caption{$r_1$ 学生多次采样的上限（808 集；$r_1$ 训练未使用 808 集）}\label{fig:passk}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth]{fig7.png}
+\caption{慢思考冷启动（162 条留出集）}\label{fig:think}
+\end{minipage}
+\end{figure}
+
+\subsection{13 路解耦候选与有序规则选派}
+每路候选独立推理、独立存为 \texttt{\{id, bbox\}} JSONL，可随时增删（表~\ref{tab:cand}）。
+
+\begin{table}[htbp]
+\caption{13 路候选的构成与适用场景}\label{tab:cand}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.5}L{1.5}L{1.0}@{}}
+\toprule\headrow
+\hd{候选源} & \hd{构成} & \hd{适用场景} \\\midrule
+\texttt{V3}（主干） & $r_3$ + e + A/Bv/M + V 补丁 & 绝大多数常规题 \\
+\texttt{r5} & 第三代学生 & 大目标且慢思考未产出、高共识红外题 \\
+\texttt{V2} & V3 再加第二轮 V 补丁（复审未过的题由基座带反馈再画、再审） & 对一轮复审未过样本的二轮补救；与 V3 仅 153 题不同，规则中用于 Bv 补丁题 \\
+\texttt{think} & 慢思考模型 cs1 & 两轮均判错的难题、中等尺寸序数题 \\
+\texttt{st\_vote} & $r_1$ 学生 8 次采样 + 贪心共 9 框投票 & 多路高共识的极小目标 \\
+\texttt{lf} & 基座 + 3-shot & 重画后经复审通过的大目标 \\
+\texttt{q36} / \texttt{q35} & Qwen3.6-27B-FP8 / Qwen3.5-27B 零样本 & \texttt{q36} 在暗光红外题上更准 \\
+\texttt{vote6} & V3 / r3 / lf / q36 / q35 / V7 六路多数投票 & 初审通过但支持数居中的分歧题 \\
+\texttt{redraw} & GLM 初审判错的 1,083 题上，$r_3$ 带反馈重画的原始结果（未经复审筛选） & 普通题型的小目标 \\
+\texttt{kimi} & Kimi-K2.6 独立画框 & 跨模型家族的异质候选 \\
+\texttt{V7} / \texttt{r3} & $r_1$ 管线 / $r_3$ 直出 & 特定共识组合下的回退锚点 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+选派使用 22 维推理期特征（题型、框尺寸档位、补丁来源、GLM 两轮判定、慢思考是否闭合、6 路支持数、Kimi 相对支持差、各源背书位），不含任何框坐标或题号。规则按顺序执行，后者覆盖前者：前 12 条粗粒度规则直接对应表~\ref{tab:cand} 的适用场景（如 GLM 两轮均判错时取 think，小目标补丁题取 V2，极小目标且 5–6 路支持时取 st\_vote），其后的 158 条细粒度合取规则仅处理多路背书分裂的长尾题（最终仅 200 题由其改判）。
+
+\subsection{基于 vLLM 的推理加速与显存控制}
+vLLM 0.32 可直接挂载含线性注意力层的 all-linear LoRA，无需合并 54 GB 权重。808 集上与 HF（HuggingFace Transformers）推理相差不超过 2 题（基座：vLLM 0.9059 / HF 0.9035；学生：vLLM 0.9109 / HF 0.9121）。Qwen3.5 混合架构中线性注意力层的递归状态缓存（vLLM 中称 Mamba 缓存）限制了并发，默认 \texttt{max\_num\_seqs=1024} 会直接报错，调整为 256（\texttt{max\_model\_len=12288}、\texttt{gpu\_memory\_utilization=0.85}）。
+
+3-shot 全分辨率示例若一次性提交 5691 条，会导致前端内存溢出并留下占用 82 GB 显存的孤儿进程，因此改为每 256 题分块提交、逐块落盘、断点续跑，并在每路结束后清理残留进程。吞吐由 HF 的 0.23 题/秒提升至 \textbf{3.0–3.3 题/秒（约 13×）}，$n=8$ 采样为 0.69 题/秒，使 9 次采样筛选、慢思考冷启动与 13 路候选池可以在单卡上完成。
+
+% ====================== 5 ======================
+\needspace{14\baselineskip}
+\section{实验设置}
+\begin{table}[H]
+\caption{实验设置}\label{tab:setup}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{0.36}L{1.64}@{}}
+\toprule\headrow
+\hd{项目} & \hd{配置} \\\midrule
+硬件 & 单卡 NVIDIA RTX PRO 6000（96 GB），AutoDL \\
+训练环境 & PyTorch 2.8 + Transformers 5.17 + PEFT 0.21 + flash-linear-attention 0.5.2 \\
+推理环境 & vLLM 0.32（独立虚拟环境） \\
+本地模型 & Qwen3.5-27B（全部学生基座）、Qwen3.6-27B-FP8（\texttt{q36} 候选） \\
+云端模型 & GLM-5.3-Flash（\texttt{thinking\_budget=2048}，6 并发）、Kimi-K2.6（8 并发），经 SiliconFlow OpenAI 兼容接口；DeepSeek-V4.1-Flash 仅用于 4.1 节的对照实验 \\
+视觉输入 & 低清图双三次升采样至 1920×1080，\texttt{max\_pixels=2,088,960}；few-shot 示例保持全分辨率 \\
+训练耗时 & $r_1$ 815 步约 6.3 小时；$r_3$ 1,045 步约 5.7 小时；$r_5$ 1,070 步约 5.9 小时（均含训练中的两次验证推理：$r_1$ 每次验证全部 808 条，合计约 2.0 小时；$r_3$/$r_5$ 每次验证 162 条，合计约 0.4 小时）；峰值显存约 58 GB \\
+外部标注数据 & 仅 RGBDT500 处理得到的 808 条 \\
+复现 & \texttt{python reproduce.py} 一键复现提交结果，输出与提交版逐字节一致 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+% ====================== 6 ======================
+\needspace{9\baselineskip}
+\section{结果与分析}
+\subsection{最终提交的贡献拆解（5691 题）}
+表~\ref{tab:adopt} 与图~\ref{fig:adopt} 给出最终提交中各候选源被规则采纳的题数，并按其与主干 V3 的差异细分。
+
+\begin{table}[htbp]
+\caption{最终采纳拆解（5691 题）}\label{tab:adopt}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}X r r r r@{}}
+\toprule\headrow
+\hd{候选源} & \hd{采纳题数} & \hd{占比} & \hd{其中框与 V3 不同} & \hd{其中目标实体变更（与 V3 IoU < 0.5）} \\\midrule
+\texttt{V3} 主干 & 2,122 & 37.3\% & — & — \\
+\texttt{r5} 第三代学生 & 1,284 & 22.6\% & 1,212 & 31 \\
+\texttt{V2} 二轮 V 补丁 & 933 & 16.4\% & 16 & 8 \\
+\texttt{think} 慢思考 & 727 & 12.8\% & 721 & 118 \\
+\texttt{st\_vote} 采样投票 & 232 & 4.1\% & 228 & 6 \\
+\texttt{lf} / \texttt{vote6} / \texttt{kimi} / \texttt{redraw} & 119 / 100 / 93 / 33 & 6.0\% & 115 / 15 / 93 / 14 & 20 / 2 / 72 / 5 \\
+\texttt{q36} / \texttt{V7} / \texttt{q35} / \texttt{r3} & 20 / 18 / 6 / 4 & 0.8\% & 20 / 18 / 6 / 4 & 16 / 17 / 6 / 3 \\\midrule
+\textbf{合计} & \textbf{5,691} & \textbf{100\%} & \textbf{2,462} & \textbf{304} \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+前五路合计覆盖 93.1\%，三代学生及其衍生路（V3 主干、$r_5$、$r_1$ 采样投票）合计约 64\%，最终答案主要来自自蒸馏学生。采纳数反映规则将题目分配给各候选的结果，并不等同于各路的独立增益。许多候选在大部分题上与 V3 给出相同的框，例如 V2 被采纳的 933 题中只有 16 题与 V3 不同，这与 6.2 节中 V 补丁第二轮增量有限的结论一致。最终答案与 V3 不同的 2,462 题中，绝大多数为同一目标的边界框微调，与 V3 的 IoU < 0.5、可视为目标实体变更的为 304 题。$r_5$ 改动了 1,212 题的框，其中目标实体变更仅 31 题，主要作用是提升同一目标的边界框紧致度；目标实体变更主要来自慢思考（118 题）与 Kimi 异质候选（72 题）。
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig8.png}
+\caption{最终采纳拆解：多数采纳与 V3 的框一致或为同一目标的框微调，目标实体变更以慢思考与 Kimi 两路为主}\label{fig:adopt}
+\end{figure}
+
+\subsection{负向实验与未采纳路线总结}
+表~\ref{tab:neg} 汇总半决赛中尝试但未采纳的路线，以及由此得到的启示。
+
+\begin{table}[htbp]
+\caption{半决赛未采纳的路线}\label{tab:neg}
+\begin{tbl}
+\begin{tabularx}{\dimexpr\linewidth-2pt\relax}{@{}L{1.25}L{0.65}L{1.1}@{}}
+\toprule\headrow
+\hd{尝试} & \hd{结论} & \hd{启示} \\\midrule
+同源伪标签上继续增加训练轮次 & 收益收窄 & 各代需引入误差分布互补的新伪标签来源 \\
+LoRA rank 16 → 32 & 噪声范围内 & 当前数据规模下容量已饱和，增秩性价比低 \\
+第四代纳入 Kimi 修正标签（$r_{6k}$） & 无增量 & 采用 3.5 节早停判据 \\
+API 直接画框 / SoM 裁判 / 文字描述 / 判错直接替换 & 无净收益 & 云端大模型需配合双重门控方能产生稳定正收益 \\
+V 补丁第二轮（对复审未过题再画再审） & 几乎无增量 & 同一审视模型的第二轮信息量有限 \\
+全量开启慢思考 & 截断与误改 & 需按需触发并保留回退 \\
+GRPO 强化学习 & 及时止损 & 跨模型协同的收益高于单模型内部采样 \\
+以 Qwen3.6-27B 整体替换基座 & 任何类别整体替换均为负收益 & 仅在暗光红外题上作为候选源 \\\bottomrule
+\end{tabularx}
+\end{tbl}
+\end{table}
+
+% ====================== 7 ======================
+\needspace{9\baselineskip}
+\section{方法创新点}
+第一，提出异质信号驱动的迭代自蒸馏框架。该框架以误差分布互补的教师信号逐代推进（提示词视角差异、程序化结构先验、跨模型审视与多源仲裁），将外部修补能力内化到学生权重，并以候选池增量与留出集验证共同构成可量化的早停判据。
+
+第二，设计双重门控的云边非对称协同机制。云端大模型不承担坐标回归，而作为视觉审视与自然语言纠偏者；由双图输入、文字指路与两次审核共同构成门控，既利用其错误分布与本地模型互补的特点，又规避其坐标回归偏弱的短板。
+
+第三，构建适配混合注意力架构与同图多问特性的训练与推理工程。图像级打包的多轮训练、软链形式的图像级过采样、覆盖线性注意力层的 LoRA，与 vLLM 免合并挂载、分块推理相互配合，使 27B 模型的多代自蒸馏可以在单卡上完成。
+
+第四，提出生成与选派解耦的模块化多源推理架构。各候选源可独立替换与演进，末端选派仅依赖推理期语义与共识特征作出决策，使系统具备较好的可扩展性。
+
+% ====================== 8 ======================
+\needspace{9\baselineskip}
+\section{不足与展望}
+多模态融合目前停留在推理后处理层。由表~\ref{tab:adopt} 可见，规则层实现目标实体变更的 304 题主要来自慢思考与跨家族 API，同源 RGB 学生带来的目标实体变更已十分有限（$r_5$ 仅 31 题）。因此，将对齐的 IR/Depth 构造为多模态伪标签并引入主干训练，是突破当前上限的直接方向，也是重启下一代迭代最合适的新信号。
+
+小目标裁剪依赖一阶段定位。若一阶段框选了错误的目标，围绕该框裁剪无法找回真实目标。后续可以结合注意力热图或开放词汇检测器，为裁剪提供多个候选区域。
+
+多路推理的线上开销仍可压缩。由表~\ref{tab:adopt} 可见，前五路合计覆盖 93.1\%，$r_5$ 单模型在 vLLM 下约 0.3 秒/题，线上部署可按时延预算在“单模型 $r_5$”与“核心五路”之间裁剪。
+
+\end{document}

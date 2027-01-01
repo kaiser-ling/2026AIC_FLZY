@@ -1,0 +1,23 @@
+[2026-10-26T00:32:09+08:00] STEP0 resume semi sampling
+[2026-10-26T02:44:53+08:00]   sampling attempt 1 rows=5691
+[2026-10-26T02:44:53+08:00] STEP1 lf fewshot vLLM
+[2026-10-26T02:52:41+08:00]   vllm lf failed/absent -> HF fallback
+[2026-10-26T04:35:06+08:00] STEP2 fuse e
+[2026-10-26T04:35:06+08:00]   EFILE=output/semi/fused_semi_sd_r1_e.jsonl
+[2026-10-26T04:35:06+08:00] STEP3 A/Bv/M
+[2026-10-26T07:44:08+08:00] ABORTED by lead: orphan vLLM EngineCore held 82GB, lf HF fallback all-OOM
+[2026-10-26T07:45:07+08:00] === RESTART s1-5 (lf chunked vLLM) ===
+[2026-10-26T07:45:12+08:00]   gpu_clean used=0MiB
+[2026-10-26T07:45:12+08:00] STEP1 lf fewshot vLLM (chunked, resumable)
+[2026-10-26T08:14:06+08:00]   gpu_clean used=0MiB
+[2026-10-26T08:14:06+08:00]   lf attempt 1 rows=5691
+[2026-10-26T08:14:06+08:00] STEP2 fuse e
+[2026-10-26T08:14:06+08:00]   EFILE=output/semi/fused_semi_sd_r1_e.jsonl
+[2026-10-26T08:14:06+08:00] STEP3 A/Bv/M
+[2026-10-26T08:14:11+08:00]   gpu_clean used=0MiB
+[2026-10-26T12:25:03+08:00] STEP4 apply_ab + apply_modality + zip
+[2026-10-26T12:25:03+08:00]   submission/validate FAILED
+[2026-10-26T12:25:03+08:00] STEP5 build r3_semi
+[2026-10-26T12:25:03+08:00]   FINAL=output/semi/fused_semi_sd_r1_e_ABvM.jsonl
+ids=5691 conf9/9=5259 pair_ok=4912 kept=4912 (0.8631) records=9824
+[2026-10-26T12:25:04+08:00] STOP after STEP5 (by request)

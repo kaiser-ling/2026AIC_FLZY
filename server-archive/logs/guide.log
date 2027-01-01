@@ -1,0 +1,18 @@
+[2026-10-27T21:59:57+08:00]   gpu_clean used=0MiB
+[2026-10-27T21:59:57+08:00] run hint_glm base
+[2026-10-27T22:05:55+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:05:55+08:00] run hint_glm r3
+[2026-10-27T22:13:14+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:13:14+08:00] run hint_ds base
+[2026-10-27T22:18:51+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:18:51+08:00] run hint_ds r3
+[2026-10-27T22:25:42+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:25:42+08:00] run fb_glm base
+[2026-10-27T22:28:21+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:28:21+08:00] run fb_glm r3
+[2026-10-27T22:31:45+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:31:45+08:00] run fb_ds base
+[2026-10-27T22:34:08+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:34:08+08:00] run fb_ds r3
+[2026-10-27T22:37:16+08:00]   gpu_clean used=0MiB
+[2026-10-27T22:37:16+08:00] GUIDE DONE

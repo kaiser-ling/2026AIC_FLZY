@@ -1,0 +1,22 @@
+# 复现路由层（reproduce.py）只需 Python 3.10+ 标准库，无需安装本文件。
+# 以下依赖仅用于上游管线 code/：数据预处理、LoRA 训练、本地 VLM 推理、API 候选生成。
+# 版本为实际运行环境的版本。
+
+# --- 训练 / HF 推理环境（train_lora_qwen35.py、run_local_qwen35.py、two_stage.py、run_modality.py）---
+torch==2.8.0
+transformers==5.17.0
+peft==0.21.0
+accelerate==1.15.0
+torchvision==0.23.0
+flash-linear-attention==0.5.2
+causal-conv1d==1.7.0
+pillow>=10.0
+numpy>=1.26
+requests>=2.31
+modelscope>=1.20
+
+# --- API 候选（run_api_grounding.py 额外需要）---
+opencv-python>=4.9
+
+# --- vLLM 批量推理环境（vllm_probe.py；建议独立虚拟环境，vllm 自带 torch 2.13+cu130）---
+# vllm==0.32.0

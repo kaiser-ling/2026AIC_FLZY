@@ -1,0 +1,22 @@
+[2026-10-29T13:01:04+08:00] FINAL=models/qwen35-27b-think-cs1/fold0/checkpoint-150 targets=models/qwen35-27b-think-cs1/fold0/checkpoint-100 models/qwen35-27b-think-cs1/fold0/checkpoint-150
+[2026-10-29T13:01:09+08:00]   gpu_clean used=0MiB
+[2026-10-29T13:01:09+08:00] EVAL s100 fold0 think (greedy, 2048 tok, full raws)
+SCORE output/coldstart_eval/cs1_s100_fold0_think.jsonl n=162 acc50=0.8765 hit=142 parse_fail=4 trunc=4 direct=0
+[2026-10-29T13:06:51+08:00]   gpu_clean used=0MiB
+[2026-10-29T13:06:51+08:00] EVAL s100 fold0 nothink (greedy, 96 tok)
+SCORE output/coldstart_eval/cs1_s100_fold0_nothink.jsonl n=162 acc50=0.9136 hit=148 parse_fail=0 trunc=0 direct=162
+[2026-10-29T13:10:31+08:00]   gpu_clean used=0MiB
+[2026-10-29T13:10:31+08:00] EVAL s150 fold0 think (greedy, 2048 tok, full raws)
+SCORE output/coldstart_eval/cs1_s150_fold0_think.jsonl n=162 acc50=0.8333 hit=135 parse_fail=7 trunc=7 direct=0
+[2026-10-29T13:16:07+08:00]   gpu_clean used=0MiB
+[2026-10-29T13:16:07+08:00] EVAL s150 fold0 nothink (greedy, 96 tok)
+SCORE output/coldstart_eval/cs1_s150_fold0_nothink.jsonl n=162 acc50=0.9136 hit=148 parse_fail=0 trunc=0 direct=162
+[2026-10-29T13:19:42+08:00] STATS think traces vs r3 (s50=cs1_fold0_think)
+r3_think reference: n=162 acc50=0.8580
+s50 cs1_fold0_think.jsonl: n=162 acc50=0.8765 avg_reason_chars=1192 n_reason=160 trunc=2 direct=0 vs_r3_think fixed=7 broken=4
+s100 cs1_s100_fold0_think.jsonl: n=162 acc50=0.8765 avg_reason_chars=1161 n_reason=158 trunc=4 direct=0 vs_r3_think fixed=6 broken=3
+s150 cs1_s150_fold0_think.jsonl: n=162 acc50=0.8333 avg_reason_chars=1092 n_reason=155 trunc=7 direct=0 vs_r3_think fixed=3 broken=7
+BEST step=100 acc50=0.8765
+[2026-10-29T13:19:42+08:00] best ckpt step=100 acc=0.8765
+[2026-10-29T13:19:42+08:00] best think < 0.90 -> skip finals/semifinal
+[2026-10-29T13:19:42+08:00] ALL DONE

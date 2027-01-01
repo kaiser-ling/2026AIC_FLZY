@@ -1,0 +1,7 @@
+[2026-10-29T21:46:22+08:00]   gpu_clean used=0MiB
+[2026-10-29T21:46:22+08:00] EVAL semifinal q36 base (greedy, 96 tok) -> semi_q36_base.jsonl
+[2026-10-29T22:07:16+08:00]   semifinal rows=5691
+[2026-10-29T22:07:22+08:00]   gpu_clean used=0MiB
+[2026-10-29T22:07:22+08:00] EVAL finals q36 base (greedy, 96 tok) -> finals_q36_base.jsonl
+[2026-10-29T22:28:12+08:00]   finals rows=5690
+[2026-10-29T22:28:12+08:00] ALL DONE

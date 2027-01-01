@@ -1,0 +1,19 @@
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:17,  1.33s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:15,  1.30s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:14,  1.29s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:05<00:12,  1.29s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:06<00:11,  1.29s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:10,  1.29s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:08<00:08,  1.26s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:10<00:07,  1.25s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:11<00:06,  1.24s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:12<00:04,  1.25s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:13<00:03,  1.26s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:15<00:02,  1.28s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:16<00:01,  1.28s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.18s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.25s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+domain_robust [25/395] rate=0.292q/s acc_05=0.9200 valid=1.0000
+domain_robust [50/395] rate=0.291q/s acc_05=0.8200 valid=1.0000
+domain_robust [75/395] rate=0.291q/s acc_05=0.8800 valid=1.0000
+domain_robust [100/395] rate=0.290q/s acc_05=0.9000 valid=1.0000
+domain_robust [125/395] rate=0.290q/s acc_05=0.9200 valid=1.0000
+domain_robust [150/395] rate=0.290q/s acc_05=0.9333 valid=1.0000
+domain_robust [175/395] rate=0.290q/s acc_05=0.9429 valid=1.0000
+domain_robust [200/395] rate=0.291q/s acc_05=0.9250 valid=1.0000
+domain_robust [225/395] rate=0.291q/s acc_05=0.9244 valid=1.0000
+domain_robust [250/395] rate=0.291q/s acc_05=0.9280 valid=1.0000
+domain_robust [275/395] rate=0.291q/s acc_05=0.8982 valid=1.0000
+domain_robust [300/395] rate=0.291q/s acc_05=0.8867 valid=1.0000
+domain_robust [325/395] rate=0.291q/s acc_05=0.8738 valid=1.0000
+domain_robust [350/395] rate=0.291q/s acc_05=0.8829 valid=1.0000
+domain_robust [375/395] rate=0.292q/s acc_05=0.8907 valid=1.0000
+domain_robust [395/395] rate=0.292q/s acc_05=0.8810 valid=1.0000
+DONE name=domain_robust total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample_32b/domain_robust_v1.jsonl

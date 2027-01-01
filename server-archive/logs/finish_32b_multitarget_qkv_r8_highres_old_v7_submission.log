@@ -1,0 +1,18 @@
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:12,  1.02it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:11,  1.06it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.11it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.21it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:06,  1.32it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:05,  1.40it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:04,  1.40it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.42it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:06<00:03,  1.40it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:07<00:02,  1.36it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:08<00:02,  1.33it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.32it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:09<00:00,  1.33it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.46it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.34it/s]
+lowres_patch pending=177 routes={'single': 177} unique_images=97 size=(1920, 1080)
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[32/177] route=single rate=0.285q/s parse_fail=0 peak=65.2GiB
+[64/177] route=single rate=0.285q/s parse_fail=0 peak=65.2GiB
+[96/177] route=single rate=0.286q/s parse_fail=1 peak=65.2GiB
+[128/177] route=single rate=0.287q/s parse_fail=1 peak=65.2GiB
+[160/177] route=single rate=0.287q/s parse_fail=2 peak=65.2GiB
+[177/177] route=single rate=0.287q/s parse_fail=2 peak=65.2GiB
+DONE processed=177 parse_failures=2
+Wrote 9555 entries to output/submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.json; sources={'patch': 175, 'base': 9374, 'fallback': 6}
+  adding: submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.json (deflated 89%)
+Archive:  output/submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.zip
+    testing: submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.json   OK
+No errors detected in compressed data of output/submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.zip.
+-rw-r--r-- 1 root root 2.7M Sep  2 23:01 output/submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.json
+-rw-r--r-- 1 root root 311K Sep  2 23:01 output/submission_32b_multitarget_qkv_r8_highres_old_v7_upsampled.zip
+ALL_32B_MULTITARGET_QKV_R8_HIGHRES_OLD_V7_SUBMISSION_DONE

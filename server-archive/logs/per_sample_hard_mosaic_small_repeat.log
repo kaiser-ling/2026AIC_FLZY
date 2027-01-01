@@ -1,0 +1,19 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.03it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.04it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.02it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.14it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+hard_mosaic_small_repeat [25/395] rate=0.476q/s acc_05=0.7600 valid=1.0000
+hard_mosaic_small_repeat [50/395] rate=0.468q/s acc_05=0.6000 valid=1.0000
+hard_mosaic_small_repeat [75/395] rate=0.469q/s acc_05=0.7333 valid=1.0000
+hard_mosaic_small_repeat [100/395] rate=0.470q/s acc_05=0.7900 valid=1.0000
+hard_mosaic_small_repeat [125/395] rate=0.468q/s acc_05=0.8320 valid=1.0000
+hard_mosaic_small_repeat [150/395] rate=0.469q/s acc_05=0.8600 valid=1.0000
+hard_mosaic_small_repeat [175/395] rate=0.469q/s acc_05=0.8800 valid=1.0000
+hard_mosaic_small_repeat [200/395] rate=0.469q/s acc_05=0.8600 valid=1.0000
+hard_mosaic_small_repeat [225/395] rate=0.468q/s acc_05=0.8756 valid=1.0000
+hard_mosaic_small_repeat [250/395] rate=0.469q/s acc_05=0.8880 valid=1.0000
+hard_mosaic_small_repeat [275/395] rate=0.470q/s acc_05=0.8545 valid=1.0000
+hard_mosaic_small_repeat [300/395] rate=0.470q/s acc_05=0.8433 valid=1.0000
+hard_mosaic_small_repeat [325/395] rate=0.471q/s acc_05=0.8462 valid=1.0000
+hard_mosaic_small_repeat [350/395] rate=0.471q/s acc_05=0.8543 valid=1.0000
+hard_mosaic_small_repeat [375/395] rate=0.471q/s acc_05=0.8640 valid=1.0000
+hard_mosaic_small_repeat [395/395] rate=0.470q/s acc_05=0.8532 valid=1.0000
+DONE name=hard_mosaic_small_repeat total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample/hard_mosaic_small_v1_repeat.jsonl

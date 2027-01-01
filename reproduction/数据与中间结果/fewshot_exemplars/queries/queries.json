@@ -1,0 +1,32 @@
+{
+  "001_001": {
+    "visible": "Images/visible/001_00000001.png",
+    "query": "The white patio umbrella canopy further back near the outdoor staircase",
+    "bbox": [
+      0.296875,
+      0.535185,
+      0.455729,
+      0.602778
+    ]
+  },
+  "001_001_a": {
+    "visible": "Images/visible/001_00000001.png",
+    "query": "The streetlight on the lamp post beside the stairs",
+    "bbox": [
+      0.597925,
+      0.182028,
+      0.658885,
+      0.308756
+    ]
+  },
+  "001_001_b": {
+    "visible": "Images/visible/001_00000001.png",
+    "query": "The person crouching behind the lamp post beside the stairs",
+    "bbox": [
+      0.623865,
+      0.711982,
+      0.674449,
+      0.829493
+    ]
+  }
+}

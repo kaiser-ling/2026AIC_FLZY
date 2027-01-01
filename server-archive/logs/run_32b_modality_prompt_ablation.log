@@ -1,0 +1,85 @@
+name=new93_modality prompt_variant=modality total=93 completed=0 pending=93
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:14,  1.15s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.05s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:10,  1.03it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.13it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.19it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.22it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:05,  1.22it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:07<00:05,  1.19it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.16it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.10it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.05it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.04it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.04it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.11it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+new93_modality [25/93] rate=0.268q/s acc_05=0.7600 valid=1.0000
+new93_modality [50/93] rate=0.269q/s acc_05=0.8600 valid=1.0000
+new93_modality [75/93] rate=0.269q/s acc_05=0.7867 valid=1.0000
+new93_modality [93/93] rate=0.269q/s acc_05=0.8172 valid=1.0000
+DONE name=new93_modality total=93 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/new93_modality.jsonl
+name=old395_modality prompt_variant=modality total=395 completed=0 pending=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:14,  1.13s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.04s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:10,  1.04it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.14it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.20it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.21it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:05,  1.22it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:05,  1.19it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.16it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.10it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.06it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.04it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.04it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.12it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+old395_modality [25/395] rate=0.264q/s acc_05=0.8800 valid=1.0000
+old395_modality [50/395] rate=0.264q/s acc_05=0.7400 valid=1.0000
+old395_modality [75/395] rate=0.264q/s acc_05=0.8267 valid=1.0000
+old395_modality [100/395] rate=0.265q/s acc_05=0.8700 valid=1.0000
+old395_modality [125/395] rate=0.264q/s acc_05=0.8960 valid=1.0000
+old395_modality [150/395] rate=0.265q/s acc_05=0.9133 valid=1.0000
+old395_modality [175/395] rate=0.265q/s acc_05=0.9257 valid=1.0000
+old395_modality [200/395] rate=0.265q/s acc_05=0.9050 valid=1.0000
+old395_modality [225/395] rate=0.265q/s acc_05=0.9111 valid=1.0000
+old395_modality [250/395] rate=0.265q/s acc_05=0.9200 valid=1.0000
+old395_modality [275/395] rate=0.265q/s acc_05=0.8909 valid=1.0000
+old395_modality [300/395] rate=0.265q/s acc_05=0.8767 valid=1.0000
+old395_modality [325/395] rate=0.265q/s acc_05=0.8338 valid=1.0000
+old395_modality [350/395] rate=0.265q/s acc_05=0.8429 valid=1.0000
+old395_modality [375/395] rate=0.265q/s acc_05=0.8533 valid=1.0000
+old395_modality [395/395] rate=0.265q/s acc_05=0.8405 valid=1.0000
+DONE name=old395_modality total=395 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/old395_modality.jsonl
+{
+  "old": {
+    "count": 93,
+    "acc_05": 0.8172043010752689,
+    "mean_iou": 0.6987491564672731,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8410416666666667,
+    "image_macro_acc_05": 0.8434108527131783
+  },
+  "full": {
+    "count": 93,
+    "acc_05": 0.8387096774193549,
+    "mean_iou": 0.7165212072078163,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8525,
+    "image_macro_acc_05": 0.8569767441860465
+  },
+  "modality": {
+    "count": 93,
+    "acc_05": 0.8172043010752689,
+    "mean_iou": 0.6925638293802373,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8379166666666666,
+    "image_macro_acc_05": 0.8434108527131783
+  }
+}
+full: mean_delta=0.017772 rescued=2 harmed=0 improved_005=4 worsened_005=2
+modality: mean_delta=-0.006185 rescued=1 harmed=1 improved_005=3 worsened_005=6
+{
+  "old": {
+    "count": 395,
+    "acc_05": 0.8405063291139241,
+    "mean_iou": 0.7412514414930663,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8402777777777779,
+    "image_macro_acc_05": 0.8405063291139241
+  },
+  "full": {
+    "count": 395,
+    "acc_05": 0.8531645569620253,
+    "mean_iou": 0.7549734426921916,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8530555555555555,
+    "image_macro_acc_05": 0.8531645569620253
+  },
+  "modality": {
+    "count": 395,
+    "acc_05": 0.8405063291139241,
+    "mean_iou": 0.744023576211709,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8405555555555555,
+    "image_macro_acc_05": 0.8405063291139241
+  }
+}
+full: mean_delta=0.013722 rescued=6 harmed=1 improved_005=17 worsened_005=2
+modality: mean_delta=0.002772 rescued=5 harmed=5 improved_005=13 worsened_005=7
+ALL_32B_MODALITY_PROMPT_ABLATION_DONE

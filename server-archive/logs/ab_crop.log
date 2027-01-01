@@ -1,0 +1,155 @@
+mode=crop done=0 todo=1510
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<07:16,  2.71it/s]Loading weights:   0%|          | 2/1184 [00:00<08:11,  2.40it/s]Loading weights:   1%|          | 11/1184 [00:00<01:10, 16.60it/s]Loading weights:   2%|▏         | 26/1184 [00:01<00:31, 36.42it/s]Loading weights:   3%|▎         | 38/1184 [00:01<00:24, 47.01it/s]Loading weights:   4%|▍         | 45/1184 [00:01<00:23, 49.18it/s]Loading weights:   5%|▌         | 63/1184 [00:01<00:16, 66.24it/s]Loading weights:   7%|▋         | 81/1184 [00:01<00:12, 87.66it/s]Loading weights:   8%|▊         | 92/1184 [00:01<00:11, 91.58it/s]Loading weights:   9%|▊         | 103/1184 [00:02<00:15, 70.90it/s]Loading weights:  10%|█         | 120/1184 [00:02<00:12, 88.45it/s]Loading weights:  11%|█         | 132/1184 [00:02<00:11, 91.50it/s]Loading weights:  12%|█▏        | 145/1184 [00:02<00:10, 97.57it/s]Loading weights:  13%|█▎        | 156/1184 [00:02<00:12, 81.43it/s]Loading weights:  14%|█▍        | 167/1184 [00:02<00:13, 73.69it/s]Loading weights:  15%|█▌        | 183/1184 [00:02<00:11, 89.46it/s]Loading weights:  17%|█▋        | 199/1184 [00:03<00:10, 95.93it/s]Loading weights:  18%|█▊        | 210/1184 [00:03<00:14, 67.79it/s]Loading weights:  20%|██        | 240/1184 [00:03<00:08, 106.42it/s]Loading weights:  21%|██▏       | 254/1184 [00:03<00:11, 83.83it/s] Loading weights:  23%|██▎       | 274/1184 [00:03<00:09, 94.08it/s]Loading weights:  24%|██▍       | 289/1184 [00:04<00:09, 96.73it/s]Loading weights:  26%|██▌       | 303/1184 [00:04<00:11, 76.96it/s]Loading weights:  28%|██▊       | 328/1184 [00:04<00:08, 103.52it/s]Loading weights:  29%|██▉       | 341/1184 [00:04<00:08, 95.52it/s] Loading weights:  30%|███       | 360/1184 [00:04<00:07, 111.54it/s]Loading weights:  32%|███▏      | 374/1184 [00:04<00:08, 101.23it/s]Loading weights:  33%|███▎      | 386/1184 [00:05<00:08, 98.09it/s] Loading weights:  34%|███▎      | 397/1184 [00:05<00:08, 92.99it/s]Loading weights:  34%|███▍      | 408/1184 [00:05<00:08, 91.52it/s]Loading weights:  35%|███▌      | 419/1184 [00:05<00:08, 93.46it/s]Loading weights:  37%|███▋      | 433/1184 [00:05<00:08, 86.97it/s]Loading weights:  38%|███▊      | 448/1184 [00:05<00:07, 94.32it/s]Loading weights:  39%|███▉      | 464/1184 [00:05<00:06, 102.89it/s]Loading weights:  40%|████      | 475/1184 [00:06<00:07, 89.51it/s] Loading weights:  41%|████      | 485/1184 [00:06<00:08, 84.96it/s]Loading weights:  42%|████▏     | 500/1184 [00:06<00:07, 91.25it/s]Loading weights:  44%|████▍     | 519/1184 [00:06<00:06, 109.30it/s]Loading weights:  45%|████▍     | 531/1184 [00:06<00:06, 96.13it/s] Loading weights:  46%|████▌     | 542/1184 [00:06<00:06, 97.36it/s]Loading weights:  47%|████▋     | 554/1184 [00:06<00:06, 95.12it/s]Loading weights:  48%|████▊     | 571/1184 [00:07<00:07, 78.53it/s]Loading weights:  50%|█████     | 596/1184 [00:07<00:05, 100.41it/s]Loading weights:  51%|█████▏    | 609/1184 [00:07<00:05, 97.14it/s] Loading weights:  52%|█████▏    | 620/1184 [00:07<00:06, 87.85it/s]Loading weights:  54%|█████▎    | 634/1184 [00:07<00:05, 98.43it/s]Loading weights:  54%|█████▍    | 645/1184 [00:07<00:06, 86.74it/s]Loading weights:  56%|█████▌    | 663/1184 [00:07<00:05, 95.65it/s]Loading weights:  57%|█████▋    | 678/1184 [00:08<00:04, 105.81it/s]Loading weights:  58%|█████▊    | 690/1184 [00:08<00:05, 94.83it/s] Loading weights:  59%|█████▉    | 701/1184 [00:08<00:05, 92.07it/s]Loading weights:  60%|██████    | 711/1184 [00:08<00:05, 87.05it/s]Loading weights:  61%|██████▏   | 726/1184 [00:08<00:04, 94.30it/s]Loading weights:  62%|██████▏   | 737/1184 [00:08<00:04, 96.70it/s]Loading weights:  63%|██████▎   | 751/1184 [00:08<00:04, 90.69it/s]Loading weights:  65%|██████▍   | 764/1184 [00:09<00:04, 89.97it/s]Loading weights:  66%|██████▌   | 784/1184 [00:09<00:03, 112.23it/s]Loading weights:  67%|██████▋   | 796/1184 [00:09<00:03, 99.03it/s] Loading weights:  68%|██████▊   | 807/1184 [00:09<00:04, 93.81it/s]Loading weights:  70%|██████▉   | 823/1184 [00:09<00:03, 107.42it/s]Loading weights:  71%|███████   | 835/1184 [00:09<00:03, 94.41it/s] Loading weights:  71%|███████▏  | 846/1184 [00:09<00:03, 95.08it/s]Loading weights:  82%|████████▏ | 973/1184 [00:09<00:00, 379.76it/s]Loading weights:  99%|█████████▉| 1177/1184 [00:10<00:00, 797.02it/s]Loading weights: 100%|██████████| 1184/1184 [00:10<00:00, 117.10it/s]
+adapter=models/qwen35-27b-sd-r1-all-r16/fold0/checkpoint-815 merged
+progress 10/1510 rate=0.327/s
+progress 20/1510 rate=0.337/s
+progress 30/1510 rate=0.337/s
+progress 40/1510 rate=0.336/s
+progress 50/1510 rate=0.336/s
+progress 60/1510 rate=0.339/s
+progress 70/1510 rate=0.338/s
+progress 80/1510 rate=0.340/s
+progress 90/1510 rate=0.341/s
+progress 100/1510 rate=0.342/s
+progress 110/1510 rate=0.343/s
+progress 120/1510 rate=0.342/s
+progress 130/1510 rate=0.343/s
+progress 140/1510 rate=0.342/s
+progress 150/1510 rate=0.339/s
+progress 160/1510 rate=0.336/s
+progress 170/1510 rate=0.333/s
+progress 180/1510 rate=0.333/s
+progress 190/1510 rate=0.332/s
+progress 200/1510 rate=0.331/s
+progress 210/1510 rate=0.331/s
+progress 220/1510 rate=0.329/s
+progress 230/1510 rate=0.328/s
+progress 240/1510 rate=0.326/s
+progress 250/1510 rate=0.326/s
+progress 260/1510 rate=0.325/s
+progress 270/1510 rate=0.323/s
+progress 280/1510 rate=0.323/s
+progress 290/1510 rate=0.322/s
+progress 300/1510 rate=0.321/s
+progress 310/1510 rate=0.321/s
+progress 320/1510 rate=0.320/s
+progress 330/1510 rate=0.320/s
+progress 340/1510 rate=0.319/s
+progress 350/1510 rate=0.317/s
+progress 360/1510 rate=0.317/s
+progress 370/1510 rate=0.317/s
+progress 380/1510 rate=0.317/s
+progress 390/1510 rate=0.317/s
+progress 400/1510 rate=0.317/s
+progress 410/1510 rate=0.318/s
+progress 420/1510 rate=0.318/s
+progress 430/1510 rate=0.318/s
+progress 440/1510 rate=0.318/s
+progress 450/1510 rate=0.318/s
+progress 460/1510 rate=0.318/s
+progress 470/1510 rate=0.319/s
+progress 480/1510 rate=0.320/s
+progress 490/1510 rate=0.320/s
+progress 500/1510 rate=0.321/s
+progress 510/1510 rate=0.321/s
+progress 520/1510 rate=0.322/s
+progress 530/1510 rate=0.322/s
+progress 540/1510 rate=0.323/s
+progress 550/1510 rate=0.323/s
+progress 560/1510 rate=0.323/s
+progress 570/1510 rate=0.324/s
+progress 580/1510 rate=0.324/s
+progress 590/1510 rate=0.325/s
+progress 600/1510 rate=0.325/s
+progress 610/1510 rate=0.326/s
+progress 620/1510 rate=0.326/s
+progress 630/1510 rate=0.326/s
+progress 640/1510 rate=0.326/s
+progress 650/1510 rate=0.326/s
+progress 660/1510 rate=0.326/s
+progress 670/1510 rate=0.326/s
+progress 680/1510 rate=0.326/s
+progress 690/1510 rate=0.327/s
+progress 700/1510 rate=0.327/s
+progress 710/1510 rate=0.327/s
+progress 720/1510 rate=0.327/s
+progress 730/1510 rate=0.327/s
+progress 740/1510 rate=0.328/s
+progress 750/1510 rate=0.328/s
+progress 760/1510 rate=0.328/s
+progress 770/1510 rate=0.328/s
+progress 780/1510 rate=0.329/s
+progress 790/1510 rate=0.329/s
+progress 800/1510 rate=0.329/s
+progress 810/1510 rate=0.330/s
+progress 820/1510 rate=0.330/s
+progress 830/1510 rate=0.330/s
+progress 840/1510 rate=0.330/s
+progress 850/1510 rate=0.331/s
+progress 860/1510 rate=0.331/s
+progress 870/1510 rate=0.331/s
+progress 880/1510 rate=0.332/s
+progress 890/1510 rate=0.332/s
+progress 900/1510 rate=0.332/s
+progress 910/1510 rate=0.332/s
+progress 920/1510 rate=0.332/s
+progress 930/1510 rate=0.332/s
+progress 940/1510 rate=0.333/s
+progress 950/1510 rate=0.332/s
+progress 960/1510 rate=0.332/s
+progress 970/1510 rate=0.332/s
+progress 980/1510 rate=0.332/s
+progress 990/1510 rate=0.332/s
+progress 1000/1510 rate=0.333/s
+progress 1010/1510 rate=0.333/s
+progress 1020/1510 rate=0.333/s
+progress 1030/1510 rate=0.333/s
+progress 1040/1510 rate=0.333/s
+progress 1050/1510 rate=0.333/s
+progress 1060/1510 rate=0.333/s
+progress 1070/1510 rate=0.332/s
+progress 1080/1510 rate=0.332/s
+progress 1090/1510 rate=0.332/s
+progress 1100/1510 rate=0.333/s
+progress 1110/1510 rate=0.333/s
+progress 1120/1510 rate=0.333/s
+progress 1130/1510 rate=0.333/s
+progress 1140/1510 rate=0.333/s
+progress 1150/1510 rate=0.333/s
+progress 1160/1510 rate=0.333/s
+progress 1170/1510 rate=0.333/s
+progress 1180/1510 rate=0.333/s
+progress 1190/1510 rate=0.334/s
+progress 1200/1510 rate=0.334/s
+progress 1210/1510 rate=0.334/s
+progress 1220/1510 rate=0.334/s
+progress 1230/1510 rate=0.334/s
+progress 1240/1510 rate=0.334/s
+progress 1250/1510 rate=0.334/s
+progress 1260/1510 rate=0.335/s
+progress 1270/1510 rate=0.335/s
+progress 1280/1510 rate=0.335/s
+progress 1290/1510 rate=0.335/s
+progress 1300/1510 rate=0.335/s
+progress 1310/1510 rate=0.335/s
+progress 1320/1510 rate=0.335/s
+progress 1330/1510 rate=0.335/s
+progress 1340/1510 rate=0.335/s
+progress 1350/1510 rate=0.335/s
+progress 1360/1510 rate=0.335/s
+progress 1370/1510 rate=0.336/s
+progress 1380/1510 rate=0.336/s
+progress 1390/1510 rate=0.336/s
+progress 1400/1510 rate=0.336/s
+progress 1410/1510 rate=0.336/s
+progress 1420/1510 rate=0.336/s
+progress 1430/1510 rate=0.336/s
+progress 1440/1510 rate=0.336/s
+progress 1450/1510 rate=0.336/s
+progress 1460/1510 rate=0.337/s
+progress 1470/1510 rate=0.337/s
+progress 1480/1510 rate=0.337/s
+progress 1490/1510 rate=0.337/s
+progress 1500/1510 rate=0.337/s
+progress 1510/1510 rate=0.337/s
+DONE n=1510 elapsed=4482s

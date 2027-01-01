@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/AIC_QWENVL/p0/src/depth_rank.py", line 14, in <module>
+    d = cache[dp]; H, W = d.shape; meds = []
+                   ^^^^
+ValueError: too many values to unpack (expected 2)

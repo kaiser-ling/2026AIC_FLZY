@@ -1,0 +1,26 @@
+{
+  "adapters": [
+    "query"
+  ],
+  "candidates": 8,
+  "attempted": 8,
+  "accepted": 8,
+  "rejected_low_overlap": 0,
+  "parse_failed": 0,
+  "baseline_overall": {
+    "acc_05": 0.8379746835443038,
+    "mean_iou": 0.766783719594995
+  },
+  "refined_overall": {
+    "acc_05": 0.8379746835443038,
+    "mean_iou": 0.7673844602853949
+  },
+  "candidate_subset": {
+    "baseline_acc": 1.0,
+    "refined_acc": 1.0,
+    "baseline_mean_iou": 0.9411946403677308,
+    "refined_mean_iou": 0.9708562119562205
+  },
+  "rescued": 0,
+  "broken": 0
+}

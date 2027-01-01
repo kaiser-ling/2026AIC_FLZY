@@ -1,0 +1,95 @@
+[Wed Sep 30 23:23:58 CST 2026] === sd r1 start ===
+fold=0 cv_file=None holdout_all=True val_groups=400 train_files=[r1_iou70.json=13641]
+records=14449 train=13641 train_images=3261 val=808
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<06:57,  2.84it/s]Loading weights:   0%|          | 2/1184 [00:00<07:47,  2.53it/s]Loading weights:   1%|          | 11/1184 [00:00<01:06, 17.69it/s]Loading weights:   2%|▏         | 27/1184 [00:00<00:25, 45.52it/s]Loading weights:   3%|▎         | 39/1184 [00:01<00:22, 50.62it/s]Loading weights:   4%|▍         | 52/1184 [00:01<00:17, 65.67it/s]Loading weights:   5%|▌         | 62/1184 [00:01<00:15, 73.12it/s]Loading weights:   6%|▋         | 75/1184 [00:01<00:15, 72.25it/s]Loading weights:   8%|▊         | 93/1184 [00:01<00:12, 85.81it/s]Loading weights:   9%|▊         | 103/1184 [00:01<00:12, 83.29it/s]Loading weights:  10%|▉         | 116/1184 [00:01<00:11, 89.55it/s]Loading weights:  11%|█         | 129/1184 [00:02<00:11, 88.82it/s]Loading weights:  12%|█▏        | 146/1184 [00:02<00:12, 82.64it/s]Loading weights:  14%|█▍        | 171/1184 [00:02<00:09, 106.50it/s]Loading weights:  15%|█▌        | 183/1184 [00:02<00:10, 96.00it/s] Loading weights:  17%|█▋        | 201/1184 [00:02<00:08, 111.29it/s]Loading weights:  18%|█▊        | 213/1184 [00:02<00:09, 98.55it/s] Loading weights:  19%|█▉        | 224/1184 [00:03<00:09, 99.31it/s]Loading weights:  20%|█▉        | 235/1184 [00:03<00:10, 90.44it/s]Loading weights:  21%|██▏       | 252/1184 [00:03<00:08, 105.03it/s]Loading weights:  22%|██▏       | 264/1184 [00:03<00:09, 99.16it/s] Loading weights:  23%|██▎       | 275/1184 [00:03<00:10, 90.72it/s]Loading weights:  25%|██▍       | 293/1184 [00:03<00:09, 97.94it/s]Loading weights:  26%|██▌       | 306/1184 [00:04<00:11, 76.03it/s]Loading weights:  28%|██▊       | 326/1184 [00:04<00:08, 97.16it/s]Loading weights:  29%|██▊       | 340/1184 [00:04<00:08, 99.98it/s]Loading weights:  30%|███       | 356/1184 [00:04<00:08, 100.49it/s]Loading weights:  31%|███▏      | 370/1184 [00:04<00:07, 106.59it/s]Loading weights:  32%|███▏      | 382/1184 [00:04<00:08, 97.81it/s] Loading weights:  33%|███▎      | 395/1184 [00:04<00:08, 96.53it/s]Loading weights:  34%|███▍      | 407/1184 [00:05<00:09, 81.00it/s]Loading weights:  37%|███▋      | 433/1184 [00:05<00:06, 116.76it/s]Loading weights:  38%|███▊      | 447/1184 [00:05<00:06, 114.99it/s]Loading weights:  39%|███▉      | 460/1184 [00:05<00:06, 112.78it/s]Loading weights:  40%|███▉      | 473/1184 [00:05<00:07, 89.30it/s] Loading weights:  41%|████      | 488/1184 [00:05<00:06, 101.87it/s]Loading weights:  42%|████▏     | 501/1184 [00:05<00:07, 88.42it/s] Loading weights:  44%|████▎     | 517/1184 [00:06<00:08, 76.22it/s]Loading weights:  46%|████▌     | 544/1184 [00:06<00:05, 109.82it/s]Loading weights:  47%|████▋     | 558/1184 [00:06<00:05, 107.39it/s]Loading weights:  48%|████▊     | 571/1184 [00:06<00:06, 99.06it/s] Loading weights:  49%|████▉     | 583/1184 [00:06<00:06, 97.57it/s]Loading weights:  50%|█████     | 594/1184 [00:06<00:06, 95.79it/s]Loading weights:  51%|█████▏    | 607/1184 [00:06<00:05, 100.16it/s]Loading weights:  52%|█████▏    | 620/1184 [00:07<00:05, 94.66it/s] Loading weights:  53%|█████▎    | 631/1184 [00:07<00:05, 96.88it/s]Loading weights:  55%|█████▍    | 646/1184 [00:07<00:05, 101.93it/s]Loading weights:  56%|█████▌    | 662/1184 [00:07<00:05, 103.74it/s]Loading weights:  57%|█████▋    | 676/1184 [00:07<00:04, 102.69it/s]Loading weights:  58%|█████▊    | 687/1184 [00:07<00:05, 95.24it/s] Loading weights:  59%|█████▉    | 699/1184 [00:07<00:05, 94.27it/s]Loading weights:  60%|██████    | 711/1184 [00:08<00:05, 89.46it/s]Loading weights:  61%|██████    | 725/1184 [00:08<00:04, 94.18it/s]Loading weights:  62%|██████▏   | 737/1184 [00:08<00:04, 91.74it/s]Loading weights:  64%|██████▍   | 756/1184 [00:08<00:03, 111.47it/s]Loading weights:  65%|██████▍   | 768/1184 [00:08<00:04, 97.53it/s] Loading weights:  66%|██████▌   | 784/1184 [00:08<00:03, 110.87it/s]Loading weights:  67%|██████▋   | 796/1184 [00:08<00:03, 97.94it/s] Loading weights:  68%|██████▊   | 807/1184 [00:09<00:04, 93.60it/s]Loading weights:  69%|██████▉   | 819/1184 [00:09<00:03, 93.04it/s]Loading weights:  70%|███████   | 834/1184 [00:09<00:03, 102.01it/s]Loading weights:  71%|███████▏  | 845/1184 [00:09<00:03, 97.03it/s] Loading weights:  82%|████████▏ | 967/1184 [00:09<00:00, 373.37it/s]Loading weights:  99%|█████████▊| 1168/1184 [00:09<00:00, 795.94it/s]Loading weights: 100%|██████████| 1184/1184 [00:09<00:00, 122.66it/s]
+trainable params: 108,789,760 || all params: 27,465,518,320 || trainable%: 0.3961
+lora_scope=all_linear lora_r=16 lora_alpha=32 lora_targets=400 trainable_params=108789760 first_targets=['model.language_model.layers.0.linear_attn.in_proj_qkv', 'model.language_model.layers.0.linear_attn.in_proj_z', 'model.language_model.layers.0.linear_attn.out_proj', 'model.language_model.layers.0.mlp.down_proj'] last_targets=['model.language_model.layers.9.linear_attn.out_proj', 'model.language_model.layers.9.mlp.down_proj', 'model.language_model.layers.9.mlp.gate_proj', 'model.language_model.layers.9.mlp.up_proj']
+examples_per_epoch=3261 steps_per_epoch=408 total_steps=816 lr=0.0001 warmup=20 pack_prob=1.0 crop_prob=0.3 max_pixels=2088960 sample_mode=images epochs=2 grad_accum=8
+epoch=1 sampled=3261 area_counts=[1427, 1022, 812]
+first_gradient_max=4.073787e-03
+step=10/816 loss=0.2311 lr=5.000e-05 examples=80 skipped=0 packed=71 cropped=1 ex_per_s=0.424 memory_gib=57.20
+step=20/816 loss=0.1768 lr=1.000e-04 examples=160 skipped=0 packed=146 cropped=2 ex_per_s=0.418 memory_gib=57.20
+step=30/816 loss=0.1527 lr=9.996e-05 examples=240 skipped=0 packed=223 cropped=2 ex_per_s=0.416 memory_gib=57.52
+step=40/816 loss=0.1384 lr=9.984e-05 examples=320 skipped=0 packed=300 cropped=5 ex_per_s=0.418 memory_gib=57.52
+step=50/816 loss=0.1285 lr=9.965e-05 examples=400 skipped=0 packed=375 cropped=6 ex_per_s=0.418 memory_gib=57.52
+step=60/816 loss=0.1217 lr=9.938e-05 examples=480 skipped=0 packed=450 cropped=8 ex_per_s=0.419 memory_gib=57.52
+step=70/816 loss=0.1168 lr=9.903e-05 examples=560 skipped=0 packed=528 cropped=10 ex_per_s=0.419 memory_gib=57.52
+step=80/816 loss=0.1121 lr=9.860e-05 examples=640 skipped=0 packed=603 cropped=11 ex_per_s=0.420 memory_gib=57.52
+step=90/816 loss=0.1091 lr=9.810e-05 examples=720 skipped=0 packed=676 cropped=12 ex_per_s=0.420 memory_gib=57.52
+step=100/816 loss=0.1062 lr=9.753e-05 examples=800 skipped=0 packed=749 cropped=13 ex_per_s=0.420 memory_gib=57.52
+step=110/816 loss=0.1036 lr=9.688e-05 examples=880 skipped=0 packed=823 cropped=14 ex_per_s=0.420 memory_gib=57.52
+step=120/816 loss=0.1017 lr=9.616e-05 examples=960 skipped=0 packed=898 cropped=14 ex_per_s=0.420 memory_gib=57.52
+step=130/816 loss=0.1005 lr=9.536e-05 examples=1040 skipped=0 packed=973 cropped=15 ex_per_s=0.420 memory_gib=57.52
+step=140/816 loss=0.0998 lr=9.450e-05 examples=1120 skipped=0 packed=1044 cropped=16 ex_per_s=0.420 memory_gib=57.52
+step=150/816 loss=0.0983 lr=9.356e-05 examples=1200 skipped=0 packed=1118 cropped=17 ex_per_s=0.420 memory_gib=57.52
+step=160/816 loss=0.0972 lr=9.256e-05 examples=1280 skipped=0 packed=1192 cropped=17 ex_per_s=0.420 memory_gib=57.59
+step=170/816 loss=0.0955 lr=9.149e-05 examples=1360 skipped=0 packed=1270 cropped=17 ex_per_s=0.420 memory_gib=57.59
+step=180/816 loss=0.0947 lr=9.036e-05 examples=1440 skipped=0 packed=1346 cropped=18 ex_per_s=0.419 memory_gib=57.62
+step=190/816 loss=0.0940 lr=8.916e-05 examples=1520 skipped=0 packed=1416 cropped=18 ex_per_s=0.420 memory_gib=57.62
+step=200/816 loss=0.0934 lr=8.790e-05 examples=1600 skipped=0 packed=1492 cropped=18 ex_per_s=0.420 memory_gib=57.62
+step=210/816 loss=0.0929 lr=8.659e-05 examples=1680 skipped=0 packed=1566 cropped=21 ex_per_s=0.420 memory_gib=57.62
+step=220/816 loss=0.0923 lr=8.522e-05 examples=1760 skipped=0 packed=1642 cropped=21 ex_per_s=0.421 memory_gib=57.62
+step=230/816 loss=0.0919 lr=8.379e-05 examples=1840 skipped=0 packed=1717 cropped=22 ex_per_s=0.421 memory_gib=57.84
+step=240/816 loss=0.0913 lr=8.231e-05 examples=1920 skipped=0 packed=1789 cropped=25 ex_per_s=0.421 memory_gib=57.84
+step=250/816 loss=0.0907 lr=8.078e-05 examples=2000 skipped=0 packed=1863 cropped=27 ex_per_s=0.421 memory_gib=57.84
+step=260/816 loss=0.0904 lr=7.920e-05 examples=2080 skipped=0 packed=1937 cropped=27 ex_per_s=0.421 memory_gib=57.84
+step=270/816 loss=0.0900 lr=7.757e-05 examples=2160 skipped=0 packed=2012 cropped=28 ex_per_s=0.421 memory_gib=57.84
+step=280/816 loss=0.0896 lr=7.591e-05 examples=2240 skipped=0 packed=2087 cropped=29 ex_per_s=0.421 memory_gib=57.89
+step=290/816 loss=0.0889 lr=7.420e-05 examples=2320 skipped=0 packed=2164 cropped=29 ex_per_s=0.420 memory_gib=57.89
+step=300/816 loss=0.0885 lr=7.245e-05 examples=2400 skipped=0 packed=2234 cropped=30 ex_per_s=0.420 memory_gib=57.89
+step=310/816 loss=0.0882 lr=7.067e-05 examples=2480 skipped=0 packed=2310 cropped=31 ex_per_s=0.421 memory_gib=57.89
+step=320/816 loss=0.0879 lr=6.886e-05 examples=2560 skipped=0 packed=2385 cropped=31 ex_per_s=0.421 memory_gib=57.89
+step=330/816 loss=0.0875 lr=6.702e-05 examples=2640 skipped=0 packed=2460 cropped=32 ex_per_s=0.421 memory_gib=57.89
+step=340/816 loss=0.0870 lr=6.515e-05 examples=2720 skipped=0 packed=2537 cropped=32 ex_per_s=0.420 memory_gib=57.89
+step=350/816 loss=0.0867 lr=6.326e-05 examples=2800 skipped=0 packed=2615 cropped=33 ex_per_s=0.420 memory_gib=57.89
+step=360/816 loss=0.0863 lr=6.135e-05 examples=2880 skipped=0 packed=2691 cropped=33 ex_per_s=0.420 memory_gib=57.89
+step=370/816 loss=0.0861 lr=5.942e-05 examples=2960 skipped=0 packed=2764 cropped=35 ex_per_s=0.420 memory_gib=57.89
+step=380/816 loss=0.0858 lr=5.747e-05 examples=3040 skipped=0 packed=2837 cropped=35 ex_per_s=0.420 memory_gib=57.89
+step=390/816 loss=0.0855 lr=5.551e-05 examples=3120 skipped=0 packed=2913 cropped=35 ex_per_s=0.420 memory_gib=57.89
+step=400/816 loss=0.0851 lr=5.355e-05 examples=3200 skipped=0 packed=2989 cropped=35 ex_per_s=0.420 memory_gib=57.89
+epoch=2 sampled=3261 area_counts=[1427, 1022, 812]
+val_pred path=val_pred_step408.jsonl n=808 ok=808 fail=0 acc50=0.9084 elapsed=3533s
+step=410/816 loss=0.0848 lr=5.158e-05 examples=3280 skipped=0 packed=3057 cropped=35 ex_per_s=0.289 memory_gib=57.89
+step=420/816 loss=0.0842 lr=4.961e-05 examples=3360 skipped=0 packed=3129 cropped=35 ex_per_s=0.292 memory_gib=57.89
+step=430/816 loss=0.0839 lr=4.763e-05 examples=3440 skipped=0 packed=3203 cropped=38 ex_per_s=0.294 memory_gib=57.89
+step=440/816 loss=0.0834 lr=4.566e-05 examples=3520 skipped=0 packed=3278 cropped=39 ex_per_s=0.296 memory_gib=57.89
+step=450/816 loss=0.0829 lr=4.370e-05 examples=3600 skipped=0 packed=3352 cropped=39 ex_per_s=0.298 memory_gib=57.90
+step=460/816 loss=0.0824 lr=4.175e-05 examples=3680 skipped=0 packed=3427 cropped=40 ex_per_s=0.300 memory_gib=57.90
+step=470/816 loss=0.0819 lr=3.981e-05 examples=3760 skipped=0 packed=3504 cropped=40 ex_per_s=0.301 memory_gib=57.90
+step=480/816 loss=0.0814 lr=3.789e-05 examples=3840 skipped=0 packed=3578 cropped=41 ex_per_s=0.303 memory_gib=57.90
+step=490/816 loss=0.0810 lr=3.598e-05 examples=3920 skipped=0 packed=3654 cropped=41 ex_per_s=0.305 memory_gib=57.90
+step=500/816 loss=0.0806 lr=3.410e-05 examples=4000 skipped=0 packed=3731 cropped=41 ex_per_s=0.307 memory_gib=57.90
+step=510/816 loss=0.0802 lr=3.224e-05 examples=4080 skipped=0 packed=3802 cropped=43 ex_per_s=0.308 memory_gib=57.90
+step=520/816 loss=0.0798 lr=3.041e-05 examples=4160 skipped=0 packed=3875 cropped=43 ex_per_s=0.310 memory_gib=57.90
+step=530/816 loss=0.0795 lr=2.861e-05 examples=4240 skipped=0 packed=3950 cropped=47 ex_per_s=0.312 memory_gib=57.90
+step=540/816 loss=0.0792 lr=2.684e-05 examples=4320 skipped=0 packed=4019 cropped=49 ex_per_s=0.313 memory_gib=57.90
+step=550/816 loss=0.0788 lr=2.511e-05 examples=4400 skipped=0 packed=4094 cropped=49 ex_per_s=0.315 memory_gib=57.90
+step=560/816 loss=0.0785 lr=2.342e-05 examples=4480 skipped=0 packed=4170 cropped=50 ex_per_s=0.316 memory_gib=57.90
+step=570/816 loss=0.0783 lr=2.177e-05 examples=4560 skipped=0 packed=4244 cropped=53 ex_per_s=0.317 memory_gib=57.90
+step=580/816 loss=0.0781 lr=2.017e-05 examples=4640 skipped=0 packed=4317 cropped=55 ex_per_s=0.319 memory_gib=57.90
+step=590/816 loss=0.0778 lr=1.861e-05 examples=4720 skipped=0 packed=4394 cropped=57 ex_per_s=0.320 memory_gib=57.90
+step=600/816 loss=0.0775 lr=1.709e-05 examples=4800 skipped=0 packed=4465 cropped=57 ex_per_s=0.322 memory_gib=57.90
+step=610/816 loss=0.0771 lr=1.563e-05 examples=4880 skipped=0 packed=4539 cropped=57 ex_per_s=0.323 memory_gib=57.90
+step=620/816 loss=0.0769 lr=1.423e-05 examples=4960 skipped=0 packed=4613 cropped=59 ex_per_s=0.324 memory_gib=57.90
+step=630/816 loss=0.0766 lr=1.288e-05 examples=5040 skipped=0 packed=4690 cropped=59 ex_per_s=0.325 memory_gib=57.90
+step=640/816 loss=0.0765 lr=1.159e-05 examples=5120 skipped=0 packed=4764 cropped=61 ex_per_s=0.326 memory_gib=57.90
+step=650/816 loss=0.0762 lr=1.035e-05 examples=5200 skipped=0 packed=4837 cropped=62 ex_per_s=0.327 memory_gib=57.90
+step=660/816 loss=0.0760 lr=9.181e-06 examples=5280 skipped=0 packed=4907 cropped=63 ex_per_s=0.329 memory_gib=57.90
+step=670/816 loss=0.0757 lr=8.074e-06 examples=5360 skipped=0 packed=4984 cropped=65 ex_per_s=0.330 memory_gib=57.90
+step=680/816 loss=0.0755 lr=7.031e-06 examples=5440 skipped=0 packed=5059 cropped=66 ex_per_s=0.331 memory_gib=57.90
+step=690/816 loss=0.0753 lr=6.056e-06 examples=5520 skipped=0 packed=5135 cropped=67 ex_per_s=0.332 memory_gib=57.90
+step=700/816 loss=0.0750 lr=5.149e-06 examples=5600 skipped=0 packed=5211 cropped=69 ex_per_s=0.333 memory_gib=57.90
+step=710/816 loss=0.0748 lr=4.312e-06 examples=5680 skipped=0 packed=5287 cropped=69 ex_per_s=0.334 memory_gib=57.90
+step=720/816 loss=0.0745 lr=3.546e-06 examples=5760 skipped=0 packed=5361 cropped=70 ex_per_s=0.335 memory_gib=57.90
+step=730/816 loss=0.0743 lr=2.853e-06 examples=5840 skipped=0 packed=5437 cropped=71 ex_per_s=0.335 memory_gib=57.90
+step=740/816 loss=0.0740 lr=2.232e-06 examples=5920 skipped=0 packed=5511 cropped=73 ex_per_s=0.336 memory_gib=57.90
+step=750/816 loss=0.0738 lr=1.687e-06 examples=6000 skipped=0 packed=5582 cropped=73 ex_per_s=0.337 memory_gib=57.90
+step=760/816 loss=0.0736 lr=1.216e-06 examples=6080 skipped=0 packed=5658 cropped=73 ex_per_s=0.338 memory_gib=57.90
+step=770/816 loss=0.0734 lr=8.217e-07 examples=6160 skipped=0 packed=5734 cropped=73 ex_per_s=0.339 memory_gib=57.90
+step=780/816 loss=0.0732 lr=5.038e-07 examples=6240 skipped=0 packed=5806 cropped=74 ex_per_s=0.340 memory_gib=57.90
+step=790/816 loss=0.0730 lr=2.630e-07 examples=6320 skipped=0 packed=5885 cropped=74 ex_per_s=0.341 memory_gib=57.90
+step=800/816 loss=0.0728 lr=9.966e-08 examples=6400 skipped=0 packed=5959 cropped=74 ex_per_s=0.341 memory_gib=57.90
+step=810/816 loss=0.0726 lr=1.402e-08 examples=6480 skipped=0 packed=6038 cropped=77 ex_per_s=0.342 memory_gib=57.90
+val_pred path=val_pred_step815.jsonl n=808 ok=808 fail=0 acc50=0.9121 elapsed=3582s
+done steps=815 examples=6522 skipped=0 packed=6078 cropped=77 elapsed=22619s peak_gib=57.90
+[Thu Oct  1 05:41:21 CST 2026] === sd r1 done rc=0 ===

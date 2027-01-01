@@ -1,0 +1,8 @@
+collision groups=470 boxes changed=65
+wrote output/semi_v2/fused_semi_sd_r3_e.jsonl (5691)
+A: 621 items -> 994 queries replaced
+B: 1157 queries replaced
+M: 165 queries replaced
+wrote output/semi_v2/submission_semi_sd_r3_e_ABvM.json: 5691 entries, primary=5691 secondary=0 fallback=0
+wrote output/semi_v2/submission_semi_sd_r3_e_ABvM.zip
+VALID queries=5691

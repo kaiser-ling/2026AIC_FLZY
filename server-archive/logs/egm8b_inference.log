@@ -1,0 +1,122 @@
+EGM-8B mode=tri total=9555 done=9366 pending=189
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:08<00:25,  8.51s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:31<00:34, 17.14s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:43<00:14, 14.54s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:47<00:00, 10.39s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:47<00:00, 11.80s/it]
+batch_error batch_idx=0 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[2/189] batch=3.7s 0.53 q/s eta=5.8min parse_fail=2 peak=16.5GiB
+batch_error batch_idx=1 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[4/189] batch=2.8s 0.61 q/s eta=5.0min parse_fail=4 peak=16.5GiB
+batch_error batch_idx=2 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[6/189] batch=2.9s 0.63 q/s eta=4.8min parse_fail=6 peak=16.5GiB
+batch_error batch_idx=3 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[8/189] batch=4.0s 0.59 q/s eta=5.1min parse_fail=8 peak=16.5GiB
+batch_error batch_idx=4 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[10/189] batch=7.9s 0.46 q/s eta=6.4min parse_fail=10 peak=16.5GiB
+batch_error batch_idx=5 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[12/189] batch=9.7s 0.38 q/s eta=7.7min parse_fail=12 peak=16.5GiB
+batch_error batch_idx=6 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[14/189] batch=2.8s 0.41 q/s eta=7.1min parse_fail=14 peak=16.5GiB
+batch_error batch_idx=7 OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  item_error OutOfMemoryError: CUDA out of memory. Tried to allocate 72.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 7.19 MiB is free. Process 1437 has 41.63 GiB memory in use. Including non-PyTorch memory, this process has 17.12 GiB memory in use. Process 1439 has 36.19 GiB memory in use. Of the allocated memory 16.47 GiB is allocated by PyTorch, and 23.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[16/189] batch=3.2s 0.43 q/s eta=6.7min parse_fail=16 peak=16.5GiB
+[18/189] batch=12.7s 0.36 q/s eta=8.0min parse_fail=16 peak=18.1GiB
+[20/189] batch=15.1s 0.30 q/s eta=9.2min parse_fail=16 peak=18.2GiB
+[22/189] batch=16.9s 0.27 q/s eta=10.4min parse_fail=16 peak=18.2GiB
+[24/189] batch=11.0s 0.26 q/s eta=10.7min parse_fail=16 peak=18.2GiB
+[26/189] batch=8.6s 0.25 q/s eta=10.7min parse_fail=16 peak=18.2GiB
+[28/189] batch=14.4s 0.24 q/s eta=11.2min parse_fail=16 peak=18.2GiB
+[30/189] batch=17.8s 0.22 q/s eta=11.9min parse_fail=16 peak=18.2GiB
+[32/189] batch=13.0s 0.22 q/s eta=12.1min parse_fail=16 peak=18.2GiB
+[34/189] batch=10.7s 0.21 q/s eta=12.1min parse_fail=16 peak=18.2GiB
+[36/189] batch=11.6s 0.21 q/s eta=12.1min parse_fail=16 peak=18.2GiB
+[38/189] batch=15.4s 0.20 q/s eta=12.3min parse_fail=16 peak=18.2GiB
+[40/189] batch=15.6s 0.20 q/s eta=12.5min parse_fail=16 peak=18.2GiB
+[42/189] batch=17.1s 0.19 q/s eta=12.8min parse_fail=16 peak=18.2GiB
+[44/189] batch=14.9s 0.19 q/s eta=12.8min parse_fail=16 peak=18.2GiB
+[46/189] batch=9.5s 0.19 q/s eta=12.6min parse_fail=16 peak=18.2GiB
+[48/189] batch=11.6s 0.19 q/s eta=12.5min parse_fail=16 peak=18.2GiB
+[50/189] batch=10.4s 0.19 q/s eta=12.3min parse_fail=16 peak=18.2GiB
+[52/189] batch=10.0s 0.19 q/s eta=12.1min parse_fail=16 peak=18.2GiB
+[54/189] batch=9.7s 0.19 q/s eta=11.9min parse_fail=16 peak=18.2GiB
+[56/189] batch=8.8s 0.19 q/s eta=11.7min parse_fail=16 peak=18.2GiB
+[58/189] batch=7.9s 0.19 q/s eta=11.4min parse_fail=16 peak=18.2GiB
+[60/189] batch=10.5s 0.19 q/s eta=11.2min parse_fail=16 peak=18.2GiB
+[62/189] batch=9.0s 0.19 q/s eta=11.1min parse_fail=16 peak=18.2GiB
+[64/189] batch=9.2s 0.19 q/s eta=10.9min parse_fail=16 peak=18.2GiB
+[66/189] batch=8.6s 0.19 q/s eta=10.7min parse_fail=16 peak=18.2GiB
+[68/189] batch=7.7s 0.19 q/s eta=10.4min parse_fail=16 peak=18.2GiB
+[70/189] batch=9.9s 0.19 q/s eta=10.3min parse_fail=16 peak=18.2GiB
+[72/189] batch=9.5s 0.19 q/s eta=10.1min parse_fail=16 peak=18.2GiB
+[74/189] batch=10.6s 0.19 q/s eta=10.0min parse_fail=16 peak=18.2GiB
+[76/189] batch=11.2s 0.19 q/s eta=9.8min parse_fail=16 peak=18.2GiB
+[78/189] batch=7.0s 0.19 q/s eta=9.6min parse_fail=16 peak=18.2GiB
+[80/189] batch=10.4s 0.19 q/s eta=9.4min parse_fail=16 peak=18.2GiB
+[82/189] batch=7.1s 0.19 q/s eta=9.1min parse_fail=16 peak=18.2GiB
+[84/189] batch=7.3s 0.20 q/s eta=8.9min parse_fail=16 peak=18.2GiB
+[86/189] batch=9.2s 0.20 q/s eta=8.7min parse_fail=16 peak=18.2GiB
+[88/189] batch=10.7s 0.20 q/s eta=8.6min parse_fail=16 peak=18.2GiB
+[90/189] batch=9.5s 0.20 q/s eta=8.4min parse_fail=16 peak=18.2GiB
+[92/189] batch=9.4s 0.20 q/s eta=8.2min parse_fail=16 peak=18.2GiB
+[94/189] batch=7.5s 0.20 q/s eta=8.0min parse_fail=16 peak=18.2GiB
+[96/189] batch=9.1s 0.20 q/s eta=7.8min parse_fail=16 peak=18.2GiB
+[98/189] batch=9.0s 0.20 q/s eta=7.6min parse_fail=16 peak=18.2GiB
+[100/189] batch=9.3s 0.20 q/s eta=7.5min parse_fail=16 peak=18.2GiB
+[102/189] batch=9.2s 0.20 q/s eta=7.3min parse_fail=16 peak=18.2GiB
+[104/189] batch=9.0s 0.20 q/s eta=7.1min parse_fail=16 peak=18.2GiB
+[106/189] batch=9.5s 0.20 q/s eta=7.0min parse_fail=16 peak=18.2GiB
+[108/189] batch=8.5s 0.20 q/s eta=6.8min parse_fail=16 peak=18.2GiB
+[110/189] batch=6.8s 0.20 q/s eta=6.6min parse_fail=16 peak=18.2GiB
+[112/189] batch=9.7s 0.20 q/s eta=6.4min parse_fail=16 peak=18.2GiB
+[114/189] batch=10.6s 0.20 q/s eta=6.3min parse_fail=16 peak=18.2GiB
+[116/189] batch=10.5s 0.20 q/s eta=6.1min parse_fail=16 peak=18.2GiB
+[118/189] batch=10.0s 0.20 q/s eta=6.0min parse_fail=16 peak=18.2GiB
+[120/189] batch=6.5s 0.20 q/s eta=5.8min parse_fail=16 peak=18.2GiB
+[122/189] batch=6.6s 0.20 q/s eta=5.6min parse_fail=16 peak=18.2GiB
+[124/189] batch=9.1s 0.20 q/s eta=5.4min parse_fail=16 peak=18.2GiB
+[126/189] batch=10.1s 0.20 q/s eta=5.2min parse_fail=16 peak=18.2GiB
+[128/189] batch=10.4s 0.20 q/s eta=5.1min parse_fail=16 peak=18.2GiB
+[130/189] batch=10.9s 0.20 q/s eta=4.9min parse_fail=16 peak=18.2GiB
+[132/189] batch=6.8s 0.20 q/s eta=4.7min parse_fail=16 peak=18.2GiB
+[134/189] batch=9.5s 0.20 q/s eta=4.6min parse_fail=16 peak=18.2GiB
+[136/189] batch=8.5s 0.20 q/s eta=4.4min parse_fail=16 peak=18.2GiB
+[138/189] batch=10.9s 0.20 q/s eta=4.3min parse_fail=16 peak=18.2GiB
+[140/189] batch=11.0s 0.20 q/s eta=4.2min parse_fail=16 peak=18.2GiB
+[142/189] batch=9.8s 0.20 q/s eta=4.0min parse_fail=16 peak=18.2GiB
+[144/189] batch=9.2s 0.20 q/s eta=3.8min parse_fail=16 peak=18.2GiB
+[146/189] batch=9.7s 0.19 q/s eta=3.7min parse_fail=16 peak=18.2GiB
+[148/189] batch=9.1s 0.19 q/s eta=3.6min parse_fail=16 peak=18.2GiB
+[150/189] batch=9.5s 0.19 q/s eta=3.4min parse_fail=16 peak=18.2GiB
+[152/189] batch=9.6s 0.19 q/s eta=3.3min parse_fail=16 peak=18.2GiB
+[154/189] batch=9.0s 0.19 q/s eta=3.1min parse_fail=16 peak=18.2GiB
+[156/189] batch=8.6s 0.19 q/s eta=3.0min parse_fail=16 peak=18.2GiB
+[158/189] batch=9.7s 0.19 q/s eta=2.8min parse_fail=16 peak=18.2GiB
+[160/189] batch=9.7s 0.18 q/s eta=2.6min parse_fail=16 peak=18.2GiB
+[162/189] batch=9.7s 0.18 q/s eta=2.4min parse_fail=16 peak=18.2GiB
+[164/189] batch=8.1s 0.18 q/s eta=2.3min parse_fail=16 peak=18.2GiB
+[166/189] batch=10.2s 0.18 q/s eta=2.1min parse_fail=16 peak=18.2GiB
+[168/189] batch=8.8s 0.18 q/s eta=1.9min parse_fail=16 peak=18.2GiB
+[170/189] batch=9.2s 0.18 q/s eta=1.8min parse_fail=16 peak=18.2GiB
+[172/189] batch=10.3s 0.18 q/s eta=1.6min parse_fail=16 peak=18.2GiB
+[174/189] batch=9.3s 0.18 q/s eta=1.4min parse_fail=16 peak=18.2GiB
+[176/189] batch=9.6s 0.18 q/s eta=1.2min parse_fail=16 peak=18.2GiB
+[178/189] batch=9.4s 0.18 q/s eta=1.0min parse_fail=16 peak=18.2GiB
+[180/189] batch=10.2s 0.18 q/s eta=0.8min parse_fail=16 peak=18.2GiB
+[182/189] batch=10.3s 0.18 q/s eta=0.7min parse_fail=16 peak=18.2GiB
+[184/189] batch=10.3s 0.18 q/s eta=0.5min parse_fail=16 peak=18.2GiB
+[186/189] batch=9.5s 0.18 q/s eta=0.3min parse_fail=16 peak=18.2GiB
+[188/189] batch=11.1s 0.18 q/s eta=0.1min parse_fail=16 peak=18.2GiB
+[189/189] batch=6.2s 0.18 q/s eta=0.0min parse_fail=16 peak=18.2GiB
+DONE mode=tri processed=189 parse_failures=16

@@ -1,0 +1,10 @@
+[2026-10-26T00:32:09+08:00] STEP0 resume semi sampling
+[2026-10-26T02:44:53+08:00]   sampling attempt 1 rows=5691
+[2026-10-26T02:44:53+08:00] STEP1 lf fewshot vLLM
+run_overnight_semi.sh: line 29: output/semi/out_semi_local27b_fewshot_fullres.jsonl: No such file or directory
+run_overnight_semi.sh: line 32: 37643 Killed                  $VLLMPY p0/src/vllm_probe.py --mode sample --data-root data/semifinal --prompt-variant fewshot_rgb --exemplar-queries v7code/exemplars/queries/queries.json --exemplar-count 3 --exemplar-fullres --max-model-len 16384 --limit 0 --out $LF --summary output/semi/lf.summary.json >> logs/semi_lf_vllm.log 2>&1
+run_overnight_semi.sh: line 33: output/semi/out_semi_local27b_fewshot_fullres.jsonl: No such file or directory
+[2026-10-26T02:52:41+08:00]   vllm lf failed/absent -> HF fallback
+[2026-10-26T04:35:06+08:00] STEP2 fuse e
+[2026-10-26T04:35:06+08:00]   EFILE=output/semi/fused_semi_sd_r1_e.jsonl
+[2026-10-26T04:35:06+08:00] STEP3 A/Bv/M

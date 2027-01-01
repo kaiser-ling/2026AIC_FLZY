@@ -1,0 +1,62 @@
+mode=enum done=0 todo=598
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<07:17,  2.71it/s]Loading weights:   0%|          | 2/1184 [00:00<08:03,  2.45it/s]Loading weights:   1%|          | 14/1184 [00:00<00:53, 21.97it/s]Loading weights:   2%|▏         | 24/1184 [00:01<00:35, 33.09it/s]Loading weights:   3%|▎         | 38/1184 [00:01<00:21, 53.33it/s]Loading weights:   4%|▍         | 47/1184 [00:01<00:18, 59.96it/s]Loading weights:   5%|▌         | 60/1184 [00:01<00:18, 62.12it/s]Loading weights:   7%|▋         | 79/1184 [00:01<00:13, 80.78it/s]Loading weights:   8%|▊         | 95/1184 [00:01<00:11, 96.68it/s]Loading weights:   9%|▉         | 107/1184 [00:01<00:12, 88.96it/s]Loading weights:  10%|▉         | 117/1184 [00:02<00:11, 90.25it/s]Loading weights:  11%|█         | 131/1184 [00:02<00:11, 90.29it/s]Loading weights:  12%|█▎        | 148/1184 [00:02<00:09, 104.01it/s]Loading weights:  13%|█▎        | 159/1184 [00:02<00:11, 90.98it/s] Loading weights:  15%|█▍        | 173/1184 [00:02<00:10, 93.23it/s]Loading weights:  16%|█▌        | 185/1184 [00:02<00:10, 97.63it/s]Loading weights:  17%|█▋        | 198/1184 [00:02<00:10, 90.73it/s]Loading weights:  18%|█▊        | 208/1184 [00:03<00:11, 85.70it/s]Loading weights:  19%|█▉        | 226/1184 [00:03<00:09, 104.77it/s]Loading weights:  20%|██        | 238/1184 [00:03<00:09, 98.47it/s] Loading weights:  21%|██▏       | 253/1184 [00:03<00:11, 83.50it/s]Loading weights:  23%|██▎       | 275/1184 [00:03<00:08, 108.88it/s]Loading weights:  24%|██▍       | 288/1184 [00:03<00:10, 89.39it/s] Loading weights:  26%|██▌       | 302/1184 [00:03<00:08, 98.09it/s]Loading weights:  27%|██▋       | 314/1184 [00:04<00:10, 85.71it/s]Loading weights:  28%|██▊       | 332/1184 [00:04<00:08, 104.04it/s]Loading weights:  29%|██▉       | 344/1184 [00:04<00:09, 92.83it/s] Loading weights:  30%|███       | 356/1184 [00:04<00:08, 94.05it/s]Loading weights:  31%|███       | 367/1184 [00:04<00:09, 87.96it/s]Loading weights:  33%|███▎      | 385/1184 [00:04<00:07, 107.34it/s]Loading weights:  34%|███▎      | 397/1184 [00:04<00:08, 94.52it/s] Loading weights:  35%|███▍      | 410/1184 [00:05<00:08, 94.10it/s]Loading weights:  36%|███▌      | 423/1184 [00:05<00:07, 100.50it/s]Loading weights:  37%|███▋      | 437/1184 [00:05<00:06, 109.72it/s]Loading weights:  38%|███▊      | 449/1184 [00:05<00:07, 97.86it/s] Loading weights:  39%|███▉      | 465/1184 [00:05<00:06, 108.05it/s]Loading weights:  40%|████      | 477/1184 [00:05<00:07, 94.41it/s] Loading weights:  41%|████▏     | 491/1184 [00:05<00:07, 98.02it/s]Loading weights:  43%|████▎     | 504/1184 [00:05<00:06, 102.99it/s]Loading weights:  44%|████▎     | 517/1184 [00:06<00:06, 107.75it/s]Loading weights:  45%|████▍     | 529/1184 [00:06<00:07, 84.03it/s] Loading weights:  46%|████▌     | 544/1184 [00:06<00:06, 97.08it/s]Loading weights:  47%|████▋     | 557/1184 [00:06<00:06, 102.53it/s]Loading weights:  48%|████▊     | 569/1184 [00:06<00:06, 97.57it/s] Loading weights:  49%|████▉     | 580/1184 [00:06<00:07, 82.50it/s]Loading weights:  50%|█████     | 595/1184 [00:07<00:06, 89.34it/s]Loading weights:  52%|█████▏    | 611/1184 [00:07<00:05, 103.56it/s]Loading weights:  53%|█████▎    | 623/1184 [00:07<00:06, 82.32it/s] Loading weights:  55%|█████▍    | 646/1184 [00:07<00:05, 102.95it/s]Loading weights:  56%|█████▌    | 660/1184 [00:07<00:04, 108.69it/s]Loading weights:  57%|█████▋    | 673/1184 [00:07<00:04, 106.87it/s]Loading weights:  58%|█████▊    | 685/1184 [00:07<00:05, 83.65it/s] Loading weights:  59%|█████▉    | 703/1184 [00:08<00:04, 102.66it/s]Loading weights:  60%|██████    | 716/1184 [00:08<00:04, 106.50it/s]Loading weights:  61%|██████▏   | 728/1184 [00:08<00:05, 88.68it/s] Loading weights:  63%|██████▎   | 741/1184 [00:08<00:04, 95.36it/s]Loading weights:  64%|██████▍   | 755/1184 [00:08<00:04, 104.76it/s]Loading weights:  65%|██████▍   | 767/1184 [00:08<00:04, 93.39it/s] Loading weights:  66%|██████▌   | 778/1184 [00:09<00:05, 71.65it/s]Loading weights:  68%|██████▊   | 804/1184 [00:09<00:03, 100.09it/s]Loading weights:  69%|██████▉   | 822/1184 [00:09<00:03, 114.59it/s]Loading weights:  71%|███████   | 835/1184 [00:09<00:03, 102.32it/s]Loading weights:  72%|███████▏  | 847/1184 [00:09<00:03, 96.89it/s] Loading weights:  85%|████████▌ | 1009/1184 [00:09<00:00, 431.09it/s]Loading weights: 100%|██████████| 1184/1184 [00:09<00:00, 121.09it/s]
+progress 10/598 rate=0.207/s
+progress 20/598 rate=0.140/s
+progress 30/598 rate=0.163/s
+progress 40/598 rate=0.127/s
+progress 50/598 rate=0.122/s
+progress 60/598 rate=0.127/s
+progress 70/598 rate=0.134/s
+progress 80/598 rate=0.136/s
+progress 90/598 rate=0.139/s
+progress 100/598 rate=0.140/s
+progress 110/598 rate=0.141/s
+progress 120/598 rate=0.126/s
+progress 130/598 rate=0.109/s
+progress 140/598 rate=0.103/s
+progress 150/598 rate=0.097/s
+progress 160/598 rate=0.096/s
+progress 170/598 rate=0.092/s
+progress 180/598 rate=0.094/s
+progress 190/598 rate=0.097/s
+progress 200/598 rate=0.100/s
+progress 210/598 rate=0.103/s
+progress 220/598 rate=0.105/s
+progress 230/598 rate=0.102/s
+progress 240/598 rate=0.100/s
+progress 250/598 rate=0.099/s
+progress 260/598 rate=0.100/s
+progress 270/598 rate=0.102/s
+progress 280/598 rate=0.104/s
+progress 290/598 rate=0.106/s
+progress 300/598 rate=0.107/s
+progress 310/598 rate=0.109/s
+progress 320/598 rate=0.110/s
+progress 330/598 rate=0.111/s
+progress 340/598 rate=0.112/s
+progress 350/598 rate=0.112/s
+progress 360/598 rate=0.113/s
+progress 370/598 rate=0.113/s
+progress 380/598 rate=0.108/s
+progress 390/598 rate=0.108/s
+progress 400/598 rate=0.109/s
+progress 410/598 rate=0.110/s
+progress 420/598 rate=0.110/s
+progress 430/598 rate=0.109/s
+progress 440/598 rate=0.108/s
+progress 450/598 rate=0.108/s
+progress 460/598 rate=0.108/s
+progress 470/598 rate=0.108/s
+progress 480/598 rate=0.107/s
+progress 490/598 rate=0.107/s
+progress 500/598 rate=0.108/s
+progress 510/598 rate=0.108/s
+progress 520/598 rate=0.109/s
+progress 530/598 rate=0.110/s
+progress 540/598 rate=0.111/s
+progress 550/598 rate=0.111/s
+progress 560/598 rate=0.111/s
+progress 570/598 rate=0.111/s
+progress 580/598 rate=0.112/s
+progress 590/598 rate=0.113/s
+DONE n=598 elapsed=5295s

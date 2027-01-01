@@ -1,0 +1,1680 @@
+{
+  "overall": {
+    "old": {
+      "count": 395,
+      "acc_05": 0.8405063291139241,
+      "mean_iou": 0.7412514414930663,
+      "valid_rate": 1.0,
+      "sequence_macro_acc_05": 0.8402777777777779,
+      "image_macro_acc_05": 0.8405063291139241
+    },
+    "minimal": {
+      "count": 395,
+      "acc_05": 0.8405063291139241,
+      "mean_iou": 0.7482855547216632,
+      "valid_rate": 1.0,
+      "sequence_macro_acc_05": 0.8402777777777779,
+      "image_macro_acc_05": 0.8405063291139241
+    },
+    "full": {
+      "count": 395,
+      "acc_05": 0.8531645569620253,
+      "mean_iou": 0.7549734426921916,
+      "valid_rate": 1.0,
+      "sequence_macro_acc_05": 0.8530555555555555,
+      "image_macro_acc_05": 0.8531645569620253
+    }
+  },
+  "groups": {
+    "target_size": {
+      "large_>=5%": {
+        "old": {
+          "count": 54,
+          "acc_05": 0.9814814814814815,
+          "mean_iou": 0.9017970716033579,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9888888888888889,
+          "image_macro_acc_05": 0.9814814814814815
+        },
+        "minimal": {
+          "count": 54,
+          "acc_05": 0.9814814814814815,
+          "mean_iou": 0.9069049367824057,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9888888888888889,
+          "image_macro_acc_05": 0.9814814814814815
+        },
+        "full": {
+          "count": 54,
+          "acc_05": 0.9814814814814815,
+          "mean_iou": 0.9069894380909735,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9888888888888889,
+          "image_macro_acc_05": 0.9814814814814815
+        }
+      },
+      "medium_1-5%": {
+        "old": {
+          "count": 122,
+          "acc_05": 0.8770491803278688,
+          "mean_iou": 0.8377537788725784,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.907843137254902,
+          "image_macro_acc_05": 0.8770491803278688
+        },
+        "minimal": {
+          "count": 122,
+          "acc_05": 0.8770491803278688,
+          "mean_iou": 0.8409507048221376,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9117647058823529,
+          "image_macro_acc_05": 0.8770491803278688
+        },
+        "full": {
+          "count": 122,
+          "acc_05": 0.9016393442622951,
+          "mean_iou": 0.8523261917286956,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9294117647058824,
+          "image_macro_acc_05": 0.9016393442622951
+        }
+      },
+      "small_<1%": {
+        "old": {
+          "count": 219,
+          "acc_05": 0.7853881278538812,
+          "mean_iou": 0.6479055547978326,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.778743961352657,
+          "image_macro_acc_05": 0.7853881278538812
+        },
+        "minimal": {
+          "count": 219,
+          "acc_05": 0.7853881278538812,
+          "mean_iou": 0.6575522444771976,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.778743961352657,
+          "image_macro_acc_05": 0.7853881278538812
+        },
+        "full": {
+          "count": 219,
+          "acc_05": 0.7945205479452054,
+          "mean_iou": 0.6632570082904212,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.7879227053140098,
+          "image_macro_acc_05": 0.7945205479452054
+        }
+      }
+    },
+    "brightness": {
+      "high": {
+        "old": {
+          "count": 132,
+          "acc_05": 0.9090909090909091,
+          "mean_iou": 0.7781659609952984,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8739130434782609,
+          "image_macro_acc_05": 0.9090909090909091
+        },
+        "minimal": {
+          "count": 132,
+          "acc_05": 0.9166666666666666,
+          "mean_iou": 0.79002668944842,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8782608695652173,
+          "image_macro_acc_05": 0.9166666666666666
+        },
+        "full": {
+          "count": 132,
+          "acc_05": 0.9166666666666666,
+          "mean_iou": 0.7915695498773072,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8782608695652173,
+          "image_macro_acc_05": 0.9166666666666666
+        }
+      },
+      "low": {
+        "old": {
+          "count": 132,
+          "acc_05": 0.9015151515151515,
+          "mean_iou": 0.7949980836020201,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8514880952380953,
+          "image_macro_acc_05": 0.9015151515151515
+        },
+        "minimal": {
+          "count": 132,
+          "acc_05": 0.9090909090909091,
+          "mean_iou": 0.8056127393224444,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8605654761904762,
+          "image_macro_acc_05": 0.9090909090909091
+        },
+        "full": {
+          "count": 132,
+          "acc_05": 0.9166666666666666,
+          "mean_iou": 0.8121823954429763,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8657738095238096,
+          "image_macro_acc_05": 0.9166666666666666
+        }
+      },
+      "medium": {
+        "old": {
+          "count": 131,
+          "acc_05": 0.7099236641221374,
+          "mean_iou": 0.6498982099459172,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8011904761904762,
+          "image_macro_acc_05": 0.7099236641221374
+        },
+        "minimal": {
+          "count": 131,
+          "acc_05": 0.6946564885496184,
+          "mean_iou": 0.6484609886817014,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.7936507936507936,
+          "image_macro_acc_05": 0.6946564885496184
+        },
+        "full": {
+          "count": 131,
+          "acc_05": 0.7251908396946565,
+          "mean_iou": 0.6604523135964754,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8145833333333333,
+          "image_macro_acc_05": 0.7251908396946565
+        }
+      }
+    },
+    "depth_validity": {
+      "high": {
+        "old": {
+          "count": 132,
+          "acc_05": 0.8712121212121212,
+          "mean_iou": 0.7373279666897385,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8331065759637187,
+          "image_macro_acc_05": 0.8712121212121212
+        },
+        "minimal": {
+          "count": 132,
+          "acc_05": 0.8787878787878788,
+          "mean_iou": 0.7569384833616521,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8405895691609977,
+          "image_macro_acc_05": 0.8787878787878788
+        },
+        "full": {
+          "count": 132,
+          "acc_05": 0.8863636363636364,
+          "mean_iou": 0.7591700455365141,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8473922902494331,
+          "image_macro_acc_05": 0.8863636363636364
+        }
+      },
+      "low": {
+        "old": {
+          "count": 132,
+          "acc_05": 0.8484848484848485,
+          "mean_iou": 0.7504413944225616,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8960317460317461,
+          "image_macro_acc_05": 0.8484848484848485
+        },
+        "minimal": {
+          "count": 132,
+          "acc_05": 0.8484848484848485,
+          "mean_iou": 0.7545874385234225,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.898015873015873,
+          "image_macro_acc_05": 0.8484848484848485
+        },
+        "full": {
+          "count": 132,
+          "acc_05": 0.8636363636363636,
+          "mean_iou": 0.7658391766042383,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9087301587301587,
+          "image_macro_acc_05": 0.8636363636363636
+        }
+      },
+      "medium": {
+        "old": {
+          "count": 131,
+          "acc_05": 0.8015267175572519,
+          "mean_iou": 0.7359447612437983,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8215728715728716,
+          "image_macro_acc_05": 0.8015267175572519
+        },
+        "minimal": {
+          "count": 131,
+          "acc_05": 0.7938931297709924,
+          "mean_iou": 0.7332165834063141,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.817027417027417,
+          "image_macro_acc_05": 0.7938931297709924
+        },
+        "full": {
+          "count": 131,
+          "acc_05": 0.8091603053435115,
+          "mean_iou": 0.7397961262659265,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8272546897546899,
+          "image_macro_acc_05": 0.8091603053435115
+        }
+      }
+    },
+    "query_tag": {
+      "color": {
+        "old": {
+          "count": 254,
+          "acc_05": 0.8188976377952756,
+          "mean_iou": 0.7301956383691683,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8488888888888889,
+          "image_macro_acc_05": 0.8188976377952756
+        },
+        "minimal": {
+          "count": 254,
+          "acc_05": 0.8188976377952756,
+          "mean_iou": 0.7348244557809923,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8492063492063492,
+          "image_macro_acc_05": 0.8188976377952756
+        },
+        "full": {
+          "count": 254,
+          "acc_05": 0.8307086614173228,
+          "mean_iou": 0.7411424039953848,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8577777777777778,
+          "image_macro_acc_05": 0.8307086614173228
+        }
+      },
+      "ordinal": {
+        "old": {
+          "count": 44,
+          "acc_05": 0.8636363636363636,
+          "mean_iou": 0.7534996573916739,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8392857142857143,
+          "image_macro_acc_05": 0.8636363636363636
+        },
+        "minimal": {
+          "count": 44,
+          "acc_05": 0.8409090909090909,
+          "mean_iou": 0.7383802267835203,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8214285714285714,
+          "image_macro_acc_05": 0.8409090909090909
+        },
+        "full": {
+          "count": 44,
+          "acc_05": 0.8636363636363636,
+          "mean_iou": 0.7565675010813485,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8392857142857143,
+          "image_macro_acc_05": 0.8636363636363636
+        }
+      },
+      "other": {
+        "old": {
+          "count": 33,
+          "acc_05": 0.7575757575757576,
+          "mean_iou": 0.64051124834878,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.911111111111111,
+          "image_macro_acc_05": 0.7575757575757576
+        },
+        "minimal": {
+          "count": 33,
+          "acc_05": 0.7878787878787878,
+          "mean_iou": 0.6711083115248141,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9222222222222223,
+          "image_macro_acc_05": 0.7878787878787878
+        },
+        "full": {
+          "count": 33,
+          "acc_05": 0.7878787878787878,
+          "mean_iou": 0.6741399399455777,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9222222222222223,
+          "image_macro_acc_05": 0.7878787878787878
+        }
+      },
+      "person": {
+        "old": {
+          "count": 56,
+          "acc_05": 0.8392857142857143,
+          "mean_iou": 0.7254728744890039,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.890909090909091,
+          "image_macro_acc_05": 0.8392857142857143
+        },
+        "minimal": {
+          "count": 56,
+          "acc_05": 0.8392857142857143,
+          "mean_iou": 0.7320929591472892,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.890909090909091,
+          "image_macro_acc_05": 0.8392857142857143
+        },
+        "full": {
+          "count": 56,
+          "acc_05": 0.8392857142857143,
+          "mean_iou": 0.7341419111624669,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.890909090909091,
+          "image_macro_acc_05": 0.8392857142857143
+        }
+      },
+      "relation": {
+        "old": {
+          "count": 93,
+          "acc_05": 0.8817204301075269,
+          "mean_iou": 0.809412558782204,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8969534050179212,
+          "image_macro_acc_05": 0.8817204301075269
+        },
+        "minimal": {
+          "count": 93,
+          "acc_05": 0.8817204301075269,
+          "mean_iou": 0.812082503466215,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8969534050179212,
+          "image_macro_acc_05": 0.8817204301075269
+        },
+        "full": {
+          "count": 93,
+          "acc_05": 0.9032258064516129,
+          "mean_iou": 0.8196674904846356,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9157706093189965,
+          "image_macro_acc_05": 0.9032258064516129
+        }
+      },
+      "spatial": {
+        "old": {
+          "count": 182,
+          "acc_05": 0.8626373626373627,
+          "mean_iou": 0.7324803440336931,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8499751984126984,
+          "image_macro_acc_05": 0.8626373626373627
+        },
+        "minimal": {
+          "count": 182,
+          "acc_05": 0.8681318681318682,
+          "mean_iou": 0.745846797129528,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8544394841269841,
+          "image_macro_acc_05": 0.8681318681318682
+        },
+        "full": {
+          "count": 182,
+          "acc_05": 0.8846153846153846,
+          "mean_iou": 0.7557089083474104,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.876140873015873,
+          "image_macro_acc_05": 0.8846153846153846
+        }
+      },
+      "text_sign": {
+        "old": {
+          "count": 52,
+          "acc_05": 0.7884615384615384,
+          "mean_iou": 0.7524085279599221,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8625,
+          "image_macro_acc_05": 0.7884615384615384
+        },
+        "minimal": {
+          "count": 52,
+          "acc_05": 0.7692307692307693,
+          "mean_iou": 0.7377812164618376,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.7375,
+          "image_macro_acc_05": 0.7692307692307693
+        },
+        "full": {
+          "count": 52,
+          "acc_05": 0.7884615384615384,
+          "mean_iou": 0.7506430793271,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.75,
+          "image_macro_acc_05": 0.7884615384615384
+        }
+      },
+      "vehicle": {
+        "old": {
+          "count": 7,
+          "acc_05": 1.0,
+          "mean_iou": 0.8884520847606592,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        },
+        "minimal": {
+          "count": 7,
+          "acc_05": 1.0,
+          "mean_iou": 0.8932569027501273,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        },
+        "full": {
+          "count": 7,
+          "acc_05": 1.0,
+          "mean_iou": 0.8918096581731335,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        }
+      }
+    },
+    "query_length": {
+      "long_>10": {
+        "old": {
+          "count": 312,
+          "acc_05": 0.8397435897435898,
+          "mean_iou": 0.7447836162306125,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8240990990990991,
+          "image_macro_acc_05": 0.8397435897435898
+        },
+        "minimal": {
+          "count": 312,
+          "acc_05": 0.8397435897435898,
+          "mean_iou": 0.7508857121853938,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8234234234234233,
+          "image_macro_acc_05": 0.8397435897435898
+        },
+        "full": {
+          "count": 312,
+          "acc_05": 0.8525641025641025,
+          "mean_iou": 0.7566467954655112,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8355105105105105,
+          "image_macro_acc_05": 0.8525641025641025
+        }
+      },
+      "medium_6-10": {
+        "old": {
+          "count": 83,
+          "acc_05": 0.8433734939759037,
+          "mean_iou": 0.7279738689856639,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.825297619047619,
+          "image_macro_acc_05": 0.8433734939759037
+        },
+        "minimal": {
+          "count": 83,
+          "acc_05": 0.8433734939759037,
+          "mean_iou": 0.7385114688339048,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8235119047619048,
+          "image_macro_acc_05": 0.8433734939759037
+        },
+        "full": {
+          "count": 83,
+          "acc_05": 0.8554216867469879,
+          "mean_iou": 0.7486832491346529,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8294642857142858,
+          "image_macro_acc_05": 0.8554216867469879
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "minimal": {
+      "mean_delta_iou": 0.007034113228596907,
+      "median_delta_iou": 0.0,
+      "rescued_count": 3,
+      "harmed_count": 3,
+      "improved_005_count": 12,
+      "worsened_005_count": 3,
+      "rescued": [
+        {
+          "id": "039_002",
+          "query": "The spotted deer positioned deepest in the image",
+          "target_area": 0.01010601242299999,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.9442382474995369,
+          "delta_iou": 0.9442382474995369
+        },
+        {
+          "id": "170_001",
+          "query": "The small orange table tennis ball floating in the air above the red paddle",
+          "target_area": 0.0003076702160000005,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.499367835418357,
+          "candidate_iou": 0.5165432723789786,
+          "delta_iou": 0.01717543696062157
+        },
+        {
+          "id": "281_007",
+          "query": "The child's bright red right sneaker resting on the pavilion bench seat",
+          "target_area": 0.0063658106479999995,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.8926993045675036,
+          "delta_iou": 0.8926993045675036
+        }
+      ],
+      "harmed": [
+        {
+          "id": "003_002",
+          "query": "The purple flower located closest to the crossing board",
+          "target_area": 0.03537796462200001,
+          "query_tags": [
+            "color",
+            "ordinal",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9348121184304397,
+          "candidate_iou": 0.01434849781442359,
+          "delta_iou": -0.920463620616016
+        },
+        {
+          "id": "272_005",
+          "query": "The open white tulip flower blooming in the outdoor plant bed",
+          "target_area": 0.002916714756999998,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7710057512556175,
+          "candidate_iou": 0.0688066703703703,
+          "delta_iou": -0.7021990808852472
+        },
+        {
+          "id": "373_007",
+          "query": "The small monkey foraging in the lower-middle section of the stone ground",
+          "target_area": 0.0007272273920000015,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.5039690866250868,
+          "candidate_iou": 0.4913698594594596,
+          "delta_iou": -0.01259922716562717
+        }
+      ],
+      "top_improved": [
+        {
+          "id": "039_002",
+          "query": "The spotted deer positioned deepest in the image",
+          "target_area": 0.01010601242299999,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.9442382474995369,
+          "delta_iou": 0.9442382474995369
+        },
+        {
+          "id": "281_007",
+          "query": "The child's bright red right sneaker resting on the pavilion bench seat",
+          "target_area": 0.0063658106479999995,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.8926993045675036,
+          "delta_iou": 0.8926993045675036
+        },
+        {
+          "id": "199_001",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.005938458526000001,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6705576474706414,
+          "candidate_iou": 0.9109456137437795,
+          "delta_iou": 0.24038796627313808
+        },
+        {
+          "id": "170_007",
+          "query": "The small orange table tennis ball floating above the horizontal red bat",
+          "target_area": 0.00024401223000000035,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5213936538461558,
+          "candidate_iou": 0.7578019565217424,
+          "delta_iou": 0.23640830267558666
+        },
+        {
+          "id": "060_006",
+          "query": "The camel closest to the foreground in the image",
+          "target_area": 0.05851759309400001,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.519509881871449,
+          "candidate_iou": 0.7227963573863635,
+          "delta_iou": 0.20328647551491452
+        },
+        {
+          "id": "199_006",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.004955092823999997,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6155394812422361,
+          "candidate_iou": 0.7848963322136021,
+          "delta_iou": 0.169356850971366
+        },
+        {
+          "id": "373_008",
+          "query": "The small brown macaque sitting in the center of the cracked stone floor",
+          "target_area": 0.0012307041280000014,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6153520639999996,
+          "candidate_iou": 0.7481484060790269,
+          "delta_iou": 0.13279634207902724
+        },
+        {
+          "id": "170_004",
+          "query": "The orange table tennis ball hovering in the air before the person",
+          "target_area": 0.0003125079859999993,
+          "query_tags": [
+            "color",
+            "person"
+          ],
+          "baseline_iou": 0.7070316425339338,
+          "candidate_iou": 0.781269964999997,
+          "delta_iou": 0.07423832246606321
+        },
+        {
+          "id": "170_005",
+          "query": "The small orange ping-pong ball bouncing above the paddle in the room",
+          "target_area": 0.0002440242090000007,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5865966562500031,
+          "candidate_iou": 0.6507312240000036,
+          "delta_iou": 0.06413456775000048
+        },
+        {
+          "id": "199_010",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.007426704668000001,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8186402852733687,
+          "candidate_iou": 0.8772570191545092,
+          "delta_iou": 0.058616733881140415
+        },
+        {
+          "id": "056_004",
+          "query": "The blue-necked bird pecking on the lawn in front of the green plants",
+          "target_area": 0.017495047067999994,
+          "query_tags": [
+            "color",
+            "relation"
+          ],
+          "baseline_iou": 0.8398160074884794,
+          "candidate_iou": 0.89837974057718,
+          "delta_iou": 0.058563733088700554
+        },
+        {
+          "id": "095_005",
+          "query": "The orange safety lifebuoy located beside the stone path near the pond",
+          "target_area": 0.0010465029899999999,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6699763060179271,
+          "candidate_iou": 0.7222242857142874,
+          "delta_iou": 0.0522479796963603
+        },
+        {
+          "id": "191_008",
+          "query": "The small robotic device trailing behind the person walking across the hall",
+          "target_area": 0.0047425191549999935,
+          "query_tags": [
+            "relation",
+            "person"
+          ],
+          "baseline_iou": 0.795191005197852,
+          "candidate_iou": 0.8426650950604105,
+          "delta_iou": 0.04747408986255852
+        },
+        {
+          "id": "250_005",
+          "query": "The black garden light post standing near the flowering shrub on the mound",
+          "target_area": 0.0010658338740000004,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5921299300000007,
+          "candidate_iou": 0.6344249250000008,
+          "delta_iou": 0.04229499500000011
+        },
+        {
+          "id": "123_005",
+          "query": "The four-wheeled robot chassis resting on the indoor floor near the person's hands",
+          "target_area": 0.006076272570000003,
+          "query_tags": [
+            "spatial",
+            "person"
+          ],
+          "baseline_iou": 0.852810185263159,
+          "candidate_iou": 0.8950173177198418,
+          "delta_iou": 0.04220713245668284
+        },
+        {
+          "id": "170_003",
+          "query": "The small orange ball in mid-air above the table tennis racket",
+          "target_area": 0.0002883824459999996,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6215138922413818,
+          "candidate_iou": 0.6629481517241408,
+          "delta_iou": 0.04143425948275903
+        },
+        {
+          "id": "348_004",
+          "query": "The dark brown bear moving across the grass near the perimeter wall",
+          "target_area": 0.003427389293999997,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.7913621089817594,
+          "candidate_iou": 0.8278718101449276,
+          "delta_iou": 0.03650970116316821
+        },
+        {
+          "id": "035_005",
+          "query": "The brown-furred squirrel crawling upward on the trunk in the leafy canopy",
+          "target_area": 0.008657286574000006,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.8364528090821267,
+          "candidate_iou": 0.87200710858179,
+          "delta_iou": 0.03555429949966327
+        },
+        {
+          "id": "056_002",
+          "query": "The peacock with blue neck feathers standing on the grass near the foliage",
+          "target_area": 0.019173402276000007,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8185366408811475,
+          "candidate_iou": 0.8518104880714383,
+          "delta_iou": 0.033273847190290806
+        },
+        {
+          "id": "191_003",
+          "query": "The small wheeled robot moving across the tile floor attached to black wires",
+          "target_area": 0.008927397531000003,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.8117291808510639,
+          "candidate_iou": 0.8437993885633273,
+          "delta_iou": 0.03207020771226332
+        }
+      ],
+      "top_worsened": [
+        {
+          "id": "003_002",
+          "query": "The purple flower located closest to the crossing board",
+          "target_area": 0.03537796462200001,
+          "query_tags": [
+            "color",
+            "ordinal",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9348121184304397,
+          "candidate_iou": 0.01434849781442359,
+          "delta_iou": -0.920463620616016
+        },
+        {
+          "id": "272_005",
+          "query": "The open white tulip flower blooming in the outdoor plant bed",
+          "target_area": 0.002916714756999998,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7710057512556175,
+          "candidate_iou": 0.0688066703703703,
+          "delta_iou": -0.7021990808852472
+        },
+        {
+          "id": "260_008",
+          "query": "The second red balloon from left to right floating above the running crowd in front of the tree",
+          "target_area": 0.002455631520000002,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal",
+            "relation"
+          ],
+          "baseline_iou": 0.8884745368731504,
+          "candidate_iou": 0.82202095518335,
+          "delta_iou": -0.06645358168980031
+        },
+        {
+          "id": "044_005",
+          "query": "The crane standing on the rocks and positioned deeper in the image",
+          "target_area": 0.005206875405000001,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.8867527990035141,
+          "candidate_iou": 0.8375099961101264,
+          "delta_iou": -0.04924280289338767
+        },
+        {
+          "id": "250_002",
+          "query": "The black garden path light positioned on the earth mound near the trees",
+          "target_area": 0.0010822146990000006,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6928391158770804,
+          "candidate_iou": 0.6627156760563376,
+          "delta_iou": -0.030123439820742726
+        },
+        {
+          "id": "260_002",
+          "query": "The highest of the three red balloons on the left near the center of the frame",
+          "target_area": 0.00043354521599999943,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5795477488466947,
+          "candidate_iou": 0.5560877707542639,
+          "delta_iou": -0.023459978092430833
+        },
+        {
+          "id": "260_003",
+          "query": "The highest of the three red balloons near the center of the frame",
+          "target_area": 0.0005382107639999993,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6780937479711124,
+          "candidate_iou": 0.6557618481265495,
+          "delta_iou": -0.022331899844562964
+        },
+        {
+          "id": "368_001",
+          "query": "From left to right, the first antlerless deer standing behind the circular tree planter",
+          "target_area": 0.02992958707499999,
+          "query_tags": [
+            "spatial",
+            "ordinal",
+            "relation"
+          ],
+          "baseline_iou": 0.9421300388755977,
+          "candidate_iou": 0.9238952639296183,
+          "delta_iou": -0.01823477494597936
+        },
+        {
+          "id": "229_002",
+          "query": "The scarlet macaw perched on the far right rock ledge in front of the windows",
+          "target_area": 0.005180309567999997,
+          "query_tags": [
+            "spatial",
+            "relation"
+          ],
+          "baseline_iou": 0.8031487702325586,
+          "candidate_iou": 0.7874007551299593,
+          "delta_iou": -0.015748015102599267
+        },
+        {
+          "id": "348_008",
+          "query": "The dark bear sitting in the middle of the sunken concrete pit",
+          "target_area": 0.004386105054000005,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.7974736461818187,
+          "candidate_iou": 0.7818369080213908,
+          "delta_iou": -0.015636738160427877
+        },
+        {
+          "id": "199_005",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.005273374999999994,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.9227252843394559,
+          "candidate_iou": 0.9084194659776039,
+          "delta_iou": -0.014305818361851963
+        },
+        {
+          "id": "258_007",
+          "query": "The rectangular warning board on a post situated beside the lake",
+          "target_area": 0.015000074999999996,
+          "query_tags": [
+            "spatial",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9549175674721652,
+          "candidate_iou": 0.9411071898856925,
+          "delta_iou": -0.013810377586472633
+        },
+        {
+          "id": "373_007",
+          "query": "The small monkey foraging in the lower-middle section of the stone ground",
+          "target_area": 0.0007272273920000015,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.5039690866250868,
+          "candidate_iou": 0.4913698594594596,
+          "delta_iou": -0.01259922716562717
+        },
+        {
+          "id": "123_003",
+          "query": "The open-frame wheeled robot placed on the floor between the person's feet",
+          "target_area": 0.005907627989999996,
+          "query_tags": [
+            "relation",
+            "person"
+          ],
+          "baseline_iou": 0.8490411023282551,
+          "candidate_iou": 0.8372488647959182,
+          "delta_iou": -0.011792237532336936
+        },
+        {
+          "id": "095_009",
+          "query": "The bright orange lifebuoy standing beside the waterside stone wall",
+          "target_area": 0.0011140402200000025,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.7688338302277441,
+          "candidate_iou": 0.7578504897959193,
+          "delta_iou": -0.010983340431824806
+        },
+        {
+          "id": "218_005",
+          "query": "The turquoise turtle plush toy held in front of the chest in the right hand",
+          "target_area": 0.003082126079999998,
+          "query_tags": [
+            "spatial",
+            "relation"
+          ],
+          "baseline_iou": 0.8317088326060863,
+          "candidate_iou": 0.8209075025727675,
+          "delta_iou": -0.010801330033318846
+        },
+        {
+          "id": "254_001",
+          "query": "The blue rectangular parking sign with a white letter P mounted on the pole",
+          "target_area": 0.024046895525000007,
+          "query_tags": [
+            "color",
+            "relation",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9320502141472867,
+          "candidate_iou": 0.9213369932950193,
+          "delta_iou": -0.010713220852267447
+        },
+        {
+          "id": "373_010",
+          "query": "The small brown macaque positioned in the lower-center section of the pen",
+          "target_area": 0.000455728471999997,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.38360982491582285,
+          "candidate_iou": 0.3732419918099898,
+          "delta_iou": -0.010367833105833058
+        },
+        {
+          "id": "003_008",
+          "query": "The pinkish-purple flower closest to the camera",
+          "target_area": 0.034962359374999995,
+          "query_tags": [
+            "color",
+            "ordinal"
+          ],
+          "baseline_iou": 0.9422282644338142,
+          "candidate_iou": 0.9350258172714454,
+          "delta_iou": -0.007202447162368841
+        },
+        {
+          "id": "218_002",
+          "query": "The turquoise stuffed turtle raised in front of the face in the right hand",
+          "target_area": 0.006165091820999994,
+          "query_tags": [
+            "spatial",
+            "relation"
+          ],
+          "baseline_iou": 0.7684272492833102,
+          "candidate_iou": 0.7616866593773164,
+          "delta_iou": -0.006740589905993799
+        }
+      ]
+    },
+    "full": {
+      "mean_delta_iou": 0.013722001199125257,
+      "median_delta_iou": 0.0,
+      "rescued_count": 6,
+      "harmed_count": 1,
+      "improved_005_count": 17,
+      "worsened_005_count": 2,
+      "rescued": [
+        {
+          "id": "003_003",
+          "query": "The second shortest pinkish-purple flower from the bottom",
+          "target_area": 0.036147114352,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.08281494051049353,
+          "candidate_iou": 0.8478792823733798,
+          "delta_iou": 0.7650643418628863
+        },
+        {
+          "id": "039_002",
+          "query": "The spotted deer positioned deepest in the image",
+          "target_area": 0.01010601242299999,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.9442382474995369,
+          "delta_iou": 0.9442382474995369
+        },
+        {
+          "id": "170_001",
+          "query": "The small orange table tennis ball floating in the air above the red paddle",
+          "target_area": 0.0003076702160000005,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.499367835418357,
+          "candidate_iou": 0.5266056411845025,
+          "delta_iou": 0.027237805766145484
+        },
+        {
+          "id": "258_004",
+          "query": "The warning sign mounted on a metal post beside the lake embankment",
+          "target_area": 0.014448318710999997,
+          "query_tags": [
+            "spatial",
+            "relation",
+            "text_sign"
+          ],
+          "baseline_iou": 0.2996208931815354,
+          "candidate_iou": 0.9458181926551452,
+          "delta_iou": 0.6461972994736098
+        },
+        {
+          "id": "281_007",
+          "query": "The child's bright red right sneaker resting on the pavilion bench seat",
+          "target_area": 0.0063658106479999995,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.8758702965253027,
+          "delta_iou": 0.8758702965253027
+        },
+        {
+          "id": "293_010",
+          "query": "The large grey utility cabinet standing in front of the trees on the lawn",
+          "target_area": 0.034355666628000006,
+          "query_tags": [
+            "color",
+            "relation"
+          ],
+          "baseline_iou": 0.4937577842483474,
+          "candidate_iou": 0.5010744213873172,
+          "delta_iou": 0.007316637138969795
+        }
+      ],
+      "harmed": [
+        {
+          "id": "003_002",
+          "query": "The purple flower located closest to the crossing board",
+          "target_area": 0.03537796462200001,
+          "query_tags": [
+            "color",
+            "ordinal",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9348121184304397,
+          "candidate_iou": 0.014375236520783912,
+          "delta_iou": -0.9204368819096558
+        }
+      ],
+      "top_improved": [
+        {
+          "id": "039_002",
+          "query": "The spotted deer positioned deepest in the image",
+          "target_area": 0.01010601242299999,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.9442382474995369,
+          "delta_iou": 0.9442382474995369
+        },
+        {
+          "id": "281_007",
+          "query": "The child's bright red right sneaker resting on the pavilion bench seat",
+          "target_area": 0.0063658106479999995,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.8758702965253027,
+          "delta_iou": 0.8758702965253027
+        },
+        {
+          "id": "003_003",
+          "query": "The second shortest pinkish-purple flower from the bottom",
+          "target_area": 0.036147114352,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.08281494051049353,
+          "candidate_iou": 0.8478792823733798,
+          "delta_iou": 0.7650643418628863
+        },
+        {
+          "id": "258_004",
+          "query": "The warning sign mounted on a metal post beside the lake embankment",
+          "target_area": 0.014448318710999997,
+          "query_tags": [
+            "spatial",
+            "relation",
+            "text_sign"
+          ],
+          "baseline_iou": 0.2996208931815354,
+          "candidate_iou": 0.9458181926551452,
+          "delta_iou": 0.6461972994736098
+        },
+        {
+          "id": "199_001",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.005938458526000001,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6705576474706414,
+          "candidate_iou": 0.9063581388888889,
+          "delta_iou": 0.23580049141824755
+        },
+        {
+          "id": "060_006",
+          "query": "The camel closest to the foreground in the image",
+          "target_area": 0.05851759309400001,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.519509881871449,
+          "candidate_iou": 0.7227963573863635,
+          "delta_iou": 0.20328647551491452
+        },
+        {
+          "id": "170_010",
+          "query": "The orange ball floating in the air near the left wall in the indoor hall",
+          "target_area": 0.0007050263120000004,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6386107898550722,
+          "candidate_iou": 0.8393170380952378,
+          "delta_iou": 0.20070624824016559
+        },
+        {
+          "id": "170_007",
+          "query": "The small orange table tennis ball floating above the horizontal red bat",
+          "target_area": 0.00024401223000000035,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5213936538461558,
+          "candidate_iou": 0.6778117500000028,
+          "delta_iou": 0.15641809615384705
+        },
+        {
+          "id": "199_006",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.004955092823999997,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6155394812422361,
+          "candidate_iou": 0.7424472316451902,
+          "delta_iou": 0.1269077504029541
+        },
+        {
+          "id": "373_005",
+          "query": "The small monkey walking in the lower-left area of the concrete yard",
+          "target_area": 0.00026040937500000004,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.2264429347826083,
+          "candidate_iou": 0.3078124999999995,
+          "delta_iou": 0.0813695652173912
+        },
+        {
+          "id": "306_001",
+          "query": "The dark baby stroller pushed along the wooden boardwalk by the person",
+          "target_area": 0.03244775364599999,
+          "query_tags": [
+            "person"
+          ],
+          "baseline_iou": 0.7371138947296679,
+          "candidate_iou": 0.8160903834507035,
+          "delta_iou": 0.07897648872103558
+        },
+        {
+          "id": "199_007",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.0050130000000000036,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.7204656510491527,
+          "candidate_iou": 0.7986392467618472,
+          "delta_iou": 0.07817359571269444
+        },
+        {
+          "id": "250_005",
+          "query": "The black garden light post standing near the flowering shrub on the mound",
+          "target_area": 0.0010658338740000004,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5921299300000007,
+          "candidate_iou": 0.6620086173913051,
+          "delta_iou": 0.06987868739130443
+        },
+        {
+          "id": "170_005",
+          "query": "The small orange ping-pong ball bouncing above the paddle in the room",
+          "target_area": 0.0002440242090000007,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5865966562500031,
+          "candidate_iou": 0.6507312240000036,
+          "delta_iou": 0.06413456775000048
+        },
+        {
+          "id": "373_008",
+          "query": "The small brown macaque sitting in the center of the cracked stone floor",
+          "target_area": 0.0012307041280000014,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6153520639999996,
+          "candidate_iou": 0.6788219128516267,
+          "delta_iou": 0.0634698488516271
+        },
+        {
+          "id": "056_004",
+          "query": "The blue-necked bird pecking on the lawn in front of the green plants",
+          "target_area": 0.017495047067999994,
+          "query_tags": [
+            "color",
+            "relation"
+          ],
+          "baseline_iou": 0.8398160074884794,
+          "candidate_iou": 0.8934705616669223,
+          "delta_iou": 0.05365455417844289
+        },
+        {
+          "id": "095_005",
+          "query": "The orange safety lifebuoy located beside the stone path near the pond",
+          "target_area": 0.0010465029899999999,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6699763060179271,
+          "candidate_iou": 0.7222242857142874,
+          "delta_iou": 0.0522479796963603
+        },
+        {
+          "id": "191_008",
+          "query": "The small robotic device trailing behind the person walking across the hall",
+          "target_area": 0.0047425191549999935,
+          "query_tags": [
+            "relation",
+            "person"
+          ],
+          "baseline_iou": 0.795191005197852,
+          "candidate_iou": 0.8426650950604105,
+          "delta_iou": 0.04747408986255852
+        },
+        {
+          "id": "123_005",
+          "query": "The four-wheeled robot chassis resting on the indoor floor near the person's hands",
+          "target_area": 0.006076272570000003,
+          "query_tags": [
+            "spatial",
+            "person"
+          ],
+          "baseline_iou": 0.852810185263159,
+          "candidate_iou": 0.8950173177198418,
+          "delta_iou": 0.04220713245668284
+        },
+        {
+          "id": "170_003",
+          "query": "The small orange ball in mid-air above the table tennis racket",
+          "target_area": 0.0002883824459999996,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6215138922413818,
+          "candidate_iou": 0.6629481517241408,
+          "delta_iou": 0.04143425948275903
+        }
+      ],
+      "top_worsened": [
+        {
+          "id": "003_002",
+          "query": "The purple flower located closest to the crossing board",
+          "target_area": 0.03537796462200001,
+          "query_tags": [
+            "color",
+            "ordinal",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9348121184304397,
+          "candidate_iou": 0.014375236520783912,
+          "delta_iou": -0.9204368819096558
+        },
+        {
+          "id": "260_008",
+          "query": "The second red balloon from left to right floating above the running crowd in front of the tree",
+          "target_area": 0.002455631520000002,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal",
+            "relation"
+          ],
+          "baseline_iou": 0.8884745368731504,
+          "candidate_iou": 0.82202095518335,
+          "delta_iou": -0.06645358168980031
+        },
+        {
+          "id": "348_008",
+          "query": "The dark bear sitting in the middle of the sunken concrete pit",
+          "target_area": 0.004386105054000005,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.7974736461818187,
+          "candidate_iou": 0.7668015828671332,
+          "delta_iou": -0.030672063314685527
+        },
+        {
+          "id": "260_002",
+          "query": "The highest of the three red balloons on the left near the center of the frame",
+          "target_area": 0.00043354521599999943,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.5795477488466947,
+          "candidate_iou": 0.5560877707542639,
+          "delta_iou": -0.023459978092430833
+        },
+        {
+          "id": "260_003",
+          "query": "The highest of the three red balloons near the center of the frame",
+          "target_area": 0.0005382107639999993,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6780937479711124,
+          "candidate_iou": 0.6557618481265495,
+          "delta_iou": -0.022331899844562964
+        },
+        {
+          "id": "095_009",
+          "query": "The bright orange lifebuoy standing beside the waterside stone wall",
+          "target_area": 0.0011140402200000025,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.7688338302277441,
+          "candidate_iou": 0.7471765392354136,
+          "delta_iou": -0.02165729099233049
+        },
+        {
+          "id": "348_007",
+          "query": "The dark brown bear seated upright on the concrete floor below the wall",
+          "target_area": 0.004508068286999992,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.875693140442888,
+          "candidate_iou": 0.8562332928774907,
+          "delta_iou": -0.019459847565397315
+        },
+        {
+          "id": "199_005",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.005273374999999994,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.9227252843394559,
+          "candidate_iou": 0.9084194659776039,
+          "delta_iou": -0.014305818361851963
+        },
+        {
+          "id": "293_002",
+          "query": "The large grey electrical box with louvered panels situated in the woods",
+          "target_area": 0.036579878124999986,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.49103143960749546,
+          "candidate_iou": 0.47692148794002576,
+          "delta_iou": -0.0141099516674697
+        },
+        {
+          "id": "258_007",
+          "query": "The rectangular warning board on a post situated beside the lake",
+          "target_area": 0.015000074999999996,
+          "query_tags": [
+            "spatial",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9549175674721652,
+          "candidate_iou": 0.9411071898856925,
+          "delta_iou": -0.013810377586472633
+        },
+        {
+          "id": "306_002",
+          "query": "The black pram pushed by the walking person on the wooden path",
+          "target_area": 0.02249218086399999,
+          "query_tags": [
+            "color",
+            "person"
+          ],
+          "baseline_iou": 0.7827725066311951,
+          "candidate_iou": 0.7689699680674784,
+          "delta_iou": -0.013802538563716715
+        },
+        {
+          "id": "368_008",
+          "query": "The antlerless deer standing in the middle distance behind the circular tree planter",
+          "target_area": 0.01660501635800001,
+          "query_tags": [
+            "spatial",
+            "relation"
+          ],
+          "baseline_iou": 0.9188256063523694,
+          "candidate_iou": 0.9062389542105561,
+          "delta_iou": -0.012586652141813315
+        },
+        {
+          "id": "193_003",
+          "query": "The robot beside the person's feet",
+          "target_area": 0.005160594965000003,
+          "query_tags": [
+            "spatial",
+            "person"
+          ],
+          "baseline_iou": 0.8125641576129751,
+          "candidate_iou": 0.8015835608884754,
+          "delta_iou": -0.010980596724499692
+        },
+        {
+          "id": "095_004",
+          "query": "The bright orange lifebuoy situated on the embankment opposite the pavilion",
+          "target_area": 0.001049387654000003,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7458334427860729,
+          "candidate_iou": 0.7348653039215719,
+          "delta_iou": -0.010968138864500987
+        },
+        {
+          "id": "218_005",
+          "query": "The turquoise turtle plush toy held in front of the chest in the right hand",
+          "target_area": 0.003082126079999998,
+          "query_tags": [
+            "spatial",
+            "relation"
+          ],
+          "baseline_iou": 0.8317088326060863,
+          "candidate_iou": 0.8209075025727675,
+          "delta_iou": -0.010801330033318846
+        },
+        {
+          "id": "355_010",
+          "query": "The white deer with its head lowered on the mud near the distant fence",
+          "target_area": 0.023127487230000004,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.9412896715506718,
+          "candidate_iou": 0.9333126404358357,
+          "delta_iou": -0.007977031114836053
+        },
+        {
+          "id": "258_002",
+          "query": "The grey warning signboard with black text standing near the water's edge",
+          "target_area": 0.014551529745000001,
+          "query_tags": [
+            "color",
+            "spatial",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9513912876757106,
+          "candidate_iou": 0.9442913526930562,
+          "delta_iou": -0.007099934982654377
+        },
+        {
+          "id": "100_007",
+          "query": "The rectangular detection box mounted on the large white pole, facing the camera",
+          "target_area": 0.03450512621500002,
+          "query_tags": [
+            "color",
+            "relation"
+          ],
+          "baseline_iou": 0.8090258829701984,
+          "candidate_iou": 0.8024728772107166,
+          "delta_iou": -0.006553005759481811
+        },
+        {
+          "id": "069_007",
+          "query": "The grey car parked at the far end of the sidewalk tactile paving",
+          "target_area": 0.04300741668600001,
+          "query_tags": [
+            "color",
+            "vehicle"
+          ],
+          "baseline_iou": 0.9549183385507493,
+          "candidate_iou": 0.9497814604489839,
+          "delta_iou": -0.00513687810176533
+        },
+        {
+          "id": "069_008",
+          "query": "The stationary grey sedan positioned on the wide pedestrian pavement",
+          "target_area": 0.04549570933600001,
+          "query_tags": [
+            "color",
+            "person"
+          ],
+          "baseline_iou": 0.9429162556683938,
+          "candidate_iou": 0.9380558625979382,
+          "delta_iou": -0.004860393070455604
+        }
+      ]
+    }
+  }
+}

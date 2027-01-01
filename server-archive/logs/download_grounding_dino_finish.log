@@ -1,0 +1,15 @@
+2026-08-12 13:36:01,263 | INFO    | modelscope_hub.download | Downloading 11 files from IDEA-Research/grounding-dino-tiny@master
+Downloading:   0%|          | 0/11 [00:00<?, ?file/s]Downloading:  45%|████▌     | 5/11 [00:00<00:00,  8.32file/s]
+README.md:   0%|          | 0.00/2.58k [00:00<?, ?B/s][A
+                                                      [ADownloading:  64%|██████▎   | 7/11 [00:01<00:00,  6.03file/s]
+special_tokens_map.json:   0%|          | 0.00/125 [00:00<?, ?B/s][A
+                                                                  [ADownloading:  73%|███████▎  | 8/11 [00:01<00:00,  6.27file/s]
+tokenizer.json:   0%|          | 0.00/711k [00:00<?, ?B/s][A
+tokenizer.json: 100%|██████████| 711k/711k [00:01<00:00, 514kB/s][A
+                                                                 [ADownloading:  82%|████████▏ | 9/11 [00:02<00:00,  2.10file/s]
+tokenizer_config.json:   0%|          | 0.00/1.24k [00:00<?, ?B/s][A
+                                                                  [ADownloading:  91%|█████████ | 10/11 [00:02<00:00,  2.49file/s]
+vocab.txt:   0%|          | 0.00/232k [00:00<?, ?B/s][A
+vocab.txt: 100%|██████████| 232k/232k [00:00<00:00, 836kB/s][A
+                                                            [ADownloading: 100%|██████████| 11/11 [00:03<00:00,  2.45file/s]Downloading: 100%|██████████| 11/11 [00:03<00:00,  3.26file/s]
+/root/autodl-tmp/AIC_QWENVL/models/grounding-dino-tiny

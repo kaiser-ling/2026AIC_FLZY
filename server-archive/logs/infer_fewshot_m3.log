@@ -1,0 +1,38 @@
+exemplars=3 sizes=[(1920, 1080), (1920, 1080), (1920, 1080)]
+total=808 done=0 todo=808 model=local/Qwen3.5-27B/fewshot_rgb
+max_pixels=2088960 size=SizeDict(height=None, width=None, longest_edge=2088960, shortest_edge=65536, max_height=None, max_width=None, min_pixels=None, max_pixels=None) probe_image=(1920, 1080) grid_thw=[1, 68, 120]
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<08:56,  2.21it/s]Loading weights:   0%|          | 2/1184 [00:00<09:44,  2.02it/s]Loading weights:   1%|          | 14/1184 [00:01<01:02, 18.61it/s]Loading weights:   2%|▏         | 27/1184 [00:01<00:32, 35.99it/s]Loading weights:   3%|▎         | 36/1184 [00:01<00:29, 39.47it/s]Loading weights:   4%|▍         | 47/1184 [00:01<00:21, 51.97it/s]Loading weights:   5%|▌         | 61/1184 [00:01<00:16, 69.58it/s]Loading weights:   6%|▌         | 71/1184 [00:01<00:15, 70.53it/s]Loading weights:   7%|▋         | 81/1184 [00:01<00:15, 73.26it/s]Loading weights:   8%|▊         | 90/1184 [00:02<00:16, 65.28it/s]Loading weights:   9%|▊         | 101/1184 [00:02<00:15, 71.93it/s]Loading weights:  10%|▉         | 117/1184 [00:02<00:14, 75.33it/s]Loading weights:  11%|█▏        | 134/1184 [00:02<00:11, 91.84it/s]Loading weights:  12%|█▏        | 145/1184 [00:02<00:12, 83.01it/s]Loading weights:  13%|█▎        | 154/1184 [00:02<00:12, 81.53it/s]Loading weights:  15%|█▍        | 172/1184 [00:02<00:10, 98.63it/s]Loading weights:  15%|█▌        | 183/1184 [00:03<00:11, 83.79it/s]Loading weights:  17%|█▋        | 198/1184 [00:03<00:11, 82.51it/s]Loading weights:  17%|█▋        | 207/1184 [00:03<00:11, 83.40it/s]Loading weights:  19%|█▉        | 225/1184 [00:03<00:09, 99.29it/s]Loading weights:  20%|█▉        | 236/1184 [00:03<00:09, 101.07it/s]Loading weights:  21%|██        | 247/1184 [00:03<00:09, 95.16it/s] Loading weights:  22%|██▏       | 257/1184 [00:03<00:11, 77.76it/s]Loading weights:  23%|██▎       | 272/1184 [00:04<00:10, 83.20it/s]Loading weights:  24%|██▍       | 289/1184 [00:04<00:08, 100.93it/s]Loading weights:  25%|██▌       | 300/1184 [00:04<00:09, 93.95it/s] Loading weights:  26%|██▌       | 310/1184 [00:04<00:09, 88.97it/s]Loading weights:  27%|██▋       | 320/1184 [00:04<00:10, 82.43it/s]Loading weights:  28%|██▊       | 332/1184 [00:04<00:09, 88.07it/s]Loading weights:  29%|██▉       | 345/1184 [00:04<00:08, 94.09it/s]Loading weights:  30%|██▉       | 355/1184 [00:04<00:09, 91.81it/s]Loading weights:  31%|███       | 365/1184 [00:05<00:10, 79.10it/s]Loading weights:  32%|███▏      | 381/1184 [00:05<00:08, 95.38it/s]Loading weights:  33%|███▎      | 392/1184 [00:05<00:08, 94.03it/s]Loading weights:  34%|███▍      | 402/1184 [00:05<00:09, 84.40it/s]Loading weights:  35%|███▍      | 413/1184 [00:05<00:09, 80.36it/s]Loading weights:  36%|███▌      | 422/1184 [00:05<00:09, 81.35it/s]Loading weights:  37%|███▋      | 437/1184 [00:05<00:07, 93.66it/s]Loading weights:  38%|███▊      | 447/1184 [00:06<00:09, 78.73it/s]Loading weights:  39%|███▉      | 465/1184 [00:06<00:07, 97.87it/s]Loading weights:  40%|████      | 476/1184 [00:06<00:08, 82.76it/s]Loading weights:  41%|████▏     | 489/1184 [00:06<00:07, 91.91it/s]Loading weights:  42%|████▏     | 501/1184 [00:06<00:07, 97.29it/s]Loading weights:  43%|████▎     | 512/1184 [00:06<00:07, 95.74it/s]Loading weights:  44%|████▍     | 523/1184 [00:06<00:08, 81.58it/s]Loading weights:  45%|████▍     | 532/1184 [00:07<00:08, 81.26it/s]Loading weights:  46%|████▌     | 544/1184 [00:07<00:07, 86.91it/s]Loading weights:  47%|████▋     | 557/1184 [00:07<00:06, 94.18it/s]Loading weights:  48%|████▊     | 567/1184 [00:07<00:07, 84.39it/s]Loading weights:  49%|████▊     | 576/1184 [00:07<00:07, 84.69it/s]Loading weights:  49%|████▉     | 585/1184 [00:07<00:07, 82.78it/s]Loading weights:  50%|█████     | 596/1184 [00:07<00:07, 79.61it/s]Loading weights:  52%|█████▏    | 611/1184 [00:07<00:06, 93.20it/s]Loading weights:  53%|█████▎    | 624/1184 [00:08<00:05, 97.23it/s]Loading weights:  54%|█████▎    | 634/1184 [00:08<00:06, 81.59it/s]Loading weights:  55%|█████▍    | 649/1184 [00:08<00:05, 92.07it/s]Loading weights:  56%|█████▌    | 660/1184 [00:08<00:05, 95.67it/s]Loading weights:  57%|█████▋    | 670/1184 [00:08<00:05, 92.59it/s]Loading weights:  57%|█████▋    | 680/1184 [00:08<00:05, 84.09it/s]Loading weights:  58%|█████▊    | 689/1184 [00:08<00:06, 82.02it/s]Loading weights:  59%|█████▉    | 698/1184 [00:08<00:05, 82.65it/s]Loading weights:  60%|██████    | 711/1184 [00:09<00:05, 84.39it/s]Loading weights:  61%|██████▏   | 727/1184 [00:09<00:04, 103.03it/s]Loading weights:  62%|██████▏   | 738/1184 [00:09<00:05, 80.48it/s] Loading weights:  64%|██████▍   | 755/1184 [00:09<00:04, 94.96it/s]Loading weights:  65%|██████▍   | 766/1184 [00:09<00:05, 83.23it/s]Loading weights:  66%|██████▌   | 783/1184 [00:09<00:04, 98.78it/s]Loading weights:  67%|██████▋   | 794/1184 [00:09<00:04, 85.08it/s]Loading weights:  68%|██████▊   | 807/1184 [00:10<00:04, 93.41it/s]Loading weights:  69%|██████▉   | 818/1184 [00:10<00:03, 96.11it/s]Loading weights:  70%|███████   | 829/1184 [00:10<00:03, 95.49it/s]Loading weights:  71%|███████   | 840/1184 [00:10<00:03, 87.40it/s]Loading weights:  72%|███████▏  | 850/1184 [00:10<00:04, 81.52it/s]Loading weights:  88%|████████▊ | 1043/1184 [00:10<00:00, 519.77it/s]Loading weights: 100%|██████████| 1184/1184 [00:10<00:00, 109.51it/s]
+device_map=cuda:0
+progress ok=25 fail=0 rate=0.28/s
+progress ok=50 fail=0 rate=0.28/s
+progress ok=75 fail=0 rate=0.28/s
+progress ok=100 fail=0 rate=0.28/s
+progress ok=125 fail=0 rate=0.28/s
+progress ok=150 fail=0 rate=0.28/s
+progress ok=175 fail=0 rate=0.28/s
+progress ok=200 fail=0 rate=0.28/s
+progress ok=225 fail=0 rate=0.28/s
+progress ok=250 fail=0 rate=0.28/s
+progress ok=275 fail=0 rate=0.28/s
+progress ok=300 fail=0 rate=0.28/s
+progress ok=325 fail=0 rate=0.28/s
+progress ok=350 fail=0 rate=0.28/s
+progress ok=375 fail=0 rate=0.28/s
+progress ok=400 fail=0 rate=0.28/s
+progress ok=425 fail=0 rate=0.28/s
+progress ok=450 fail=0 rate=0.28/s
+progress ok=475 fail=0 rate=0.28/s
+progress ok=500 fail=0 rate=0.28/s
+progress ok=525 fail=0 rate=0.28/s
+progress ok=550 fail=0 rate=0.28/s
+progress ok=575 fail=0 rate=0.28/s
+progress ok=600 fail=0 rate=0.28/s
+progress ok=625 fail=0 rate=0.28/s
+progress ok=650 fail=0 rate=0.28/s
+progress ok=675 fail=0 rate=0.28/s
+progress ok=700 fail=0 rate=0.28/s
+progress ok=725 fail=0 rate=0.28/s
+progress ok=750 fail=0 rate=0.28/s
+progress ok=775 fail=0 rate=0.28/s
+progress ok=800 fail=0 rate=0.28/s
+DONE ok=808 fail=0 elapsed=2875s peak_gib=53.66

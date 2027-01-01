@@ -1,0 +1,10 @@
+[2026-10-27T15:53:10+08:00] waiting for r3 eval
+[2026-10-27T16:01:15+08:00]   gpu_clean used=0MiB
+[2026-10-27T16:01:15+08:00] STEP1 r3 st on semifinal
+run_semi_v2.sh: line 33: output/semi_v2/out_semi_sd_r3.jsonl: No such file or directory
+[2026-10-27T16:32:14+08:00]   gpu_clean used=0MiB
+[2026-10-27T16:32:14+08:00] STEP2 fuse e (r3 + lf)
+[2026-10-27T16:32:14+08:00] STEP3 Bv crops (r3 student + base) on new e
+[2026-10-27T18:54:38+08:00] STEP4 apply + zip
+[2026-10-27T18:54:39+08:00]   VALID
+[2026-10-27T18:54:39+08:00] SEMI V2 DONE

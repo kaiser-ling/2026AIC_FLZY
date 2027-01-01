@@ -1,0 +1,1106 @@
+parsed queries 1909 items 1096 unparsed 105 part-of 70
+  U ('000142_003', '<query>')
+  U ('000142_004', '<query>')
+  U ('000142_005', '<query>')
+  U ('000142_006', '<query>')
+  U ('000142_007', '<query>')
+  U ('000142_008', '<query>')
+  U ('000142_009', '<query>')
+  U ('000142_010', '<query>')
+  U ('000191_007', '<query>')
+  U ('000247_009', '<query>')
+  U ('000443_002', '<query>')
+  U ('000443_003', '<query>')
+  U ('000590_003', '<query>')
+  U ('000590_004', '<query>')
+  U ('000590_005', '<query>')
+  U ('000625_003', '<query>')
+  U ('000625_004', '<query>')
+  U ('000674_002', '<query>')
+  U ('000674_003', '<query>')
+  U ('000793_002', '<query>')
+  U ('000793_003', '<query>')
+  U ('000912_001', '<query>')
+  U ('000989_005', '<query>')
+  U ('001136_007', '<query>')
+  U ('001395_009', '<query>')
+  U ('001626_002', '<query>')
+  U ('001640_002', '<query>')
+  U ('001696_004', '<query>')
+  U ('001794_005', '<query>')
+  U ('001794_007', '<query>')
+  U ('002445_002', '<query>')
+  U ('003145_005', '<query>')
+  U ('003341_001', '<query>')
+  U ('003348_003', '<query>')
+  U ('003621_003', '<query>')
+  U ('003698_002', '<query>')
+  U ('003817_002', '<query>')
+  U ('004111_001', '<query>')
+  U ('004489_001', '<query>')
+  U ('004496_004', '<query>')
+  U ('004524_002', '<query>')
+  U ('004524_003', '<query>')
+  U ('007520_001', '<query>')
+  U ('008038_002', '<query>')
+  U ('008402_005', '<query>')
+  U ('008430_004', '<query>')
+  U ('008430_005', '<query>')
+  U ('008605_003', '<query>')
+  U ('008647_001', '<query>')
+  U ('008829_005', '<query>')
+  U ('008913_001', '<query>')
+  U ('009011_004', '<query>')
+  U ('009011_005', '<query>')
+  U ('009123_004', '<query>')
+  U ('009123_005', '<query>')
+  U ('009144_002', '<query>')
+  U ('009144_003', '<query>')
+  U ('009144_004', '<query>')
+  U ('009144_005', '<query>')
+  U ('009193_002', '<query>')
+mode=enum done=0 todo=1096
+
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/1184 [00:00<07:02,  2.80it/s]
+Loading weights:   0%|          | 2/1184 [00:00<07:58,  2.47it/s]
+Loading weights:   1%|          | 8/1184 [00:00<01:43, 11.39it/s]
+Loading weights:   2%|▏         | 22/1184 [00:01<00:34, 33.93it/s]
+Loading weights:   3%|▎         | 37/1184 [00:01<00:27, 41.86it/s]
+Loading weights:   5%|▌         | 60/1184 [00:01<00:16, 66.74it/s]
+Loading weights:   6%|▋         | 76/1184 [00:01<00:15, 71.51it/s]
+Loading weights:   8%|▊         | 92/1184 [00:01<00:13, 81.05it/s]
+Loading weights:   9%|▊         | 102/1184 [00:01<00:13, 82.53it/s]
+Loading weights:  10%|▉         | 115/1184 [00:02<00:13, 79.20it/s]
+Loading weights:  11%|█         | 131/1184 [00:02<00:12, 82.99it/s]
+Loading weights:  12%|█▏        | 140/1184 [00:02<00:15, 68.46it/s]
+Loading weights:  14%|█▍        | 168/1184 [00:02<00:09, 104.03it/s]
+Loading weights:  15%|█▌        | 182/1184 [00:02<00:09, 107.86it/s]
+Loading weights:  16%|█▋        | 194/1184 [00:02<00:09, 103.44it/s]
+Loading weights:  17%|█▋        | 206/1184 [00:03<00:11, 84.54it/s] 
+Loading weights:  19%|█▊        | 221/1184 [00:03<00:10, 93.75it/s]
+Loading weights:  20%|█▉        | 232/1184 [00:03<00:10, 94.11it/s]
+Loading weights:  21%|██        | 243/1184 [00:03<00:10, 87.29it/s]
+Loading weights:  21%|██▏       | 253/1184 [00:03<00:11, 80.77it/s]
+Loading weights:  22%|██▏       | 263/1184 [00:03<00:11, 77.66it/s]
+Loading weights:  23%|██▎       | 273/1184 [00:03<00:12, 73.84it/s]
+Loading weights:  24%|██▍       | 287/1184 [00:04<00:10, 82.58it/s]
+Loading weights:  26%|██▌       | 303/1184 [00:04<00:09, 90.09it/s]
+Loading weights:  26%|██▋       | 313/1184 [00:04<00:09, 88.95it/s]
+Loading weights:  28%|██▊       | 327/1184 [00:04<00:10, 85.04it/s]
+Loading weights:  29%|██▊       | 340/1184 [00:04<00:10, 82.15it/s]
+Loading weights:  30%|██▉       | 354/1184 [00:04<00:11, 71.24it/s]
+Loading weights:  32%|███▏      | 381/1184 [00:05<00:08, 97.64it/s]
+Loading weights:  34%|███▎      | 397/1184 [00:05<00:07, 105.07it/s]
+Loading weights:  35%|███▍      | 412/1184 [00:05<00:07, 109.13it/s]
+Loading weights:  36%|███▌      | 424/1184 [00:05<00:08, 90.51it/s] 
+Loading weights:  37%|███▋      | 434/1184 [00:05<00:08, 85.26it/s]
+Loading weights:  38%|███▊      | 446/1184 [00:05<00:09, 79.17it/s]
+Loading weights:  39%|███▉      | 461/1184 [00:06<00:08, 85.90it/s]
+Loading weights:  40%|███▉      | 470/1184 [00:06<00:08, 81.66it/s]
+Loading weights:  41%|████▏     | 489/1184 [00:06<00:07, 92.06it/s]
+Loading weights:  42%|████▏     | 499/1184 [00:06<00:08, 77.72it/s]
+Loading weights:  44%|████▎     | 516/1184 [00:06<00:07, 93.89it/s]
+Loading weights:  45%|████▍     | 527/1184 [00:06<00:07, 84.86it/s]
+Loading weights:  45%|████▌     | 537/1184 [00:07<00:09, 68.33it/s]
+Loading weights:  47%|████▋     | 559/1184 [00:07<00:06, 93.77it/s]
+Loading weights:  48%|████▊     | 571/1184 [00:07<00:06, 98.34it/s]
+Loading weights:  49%|████▉     | 582/1184 [00:07<00:07, 84.70it/s]
+Loading weights:  50%|█████     | 592/1184 [00:07<00:07, 76.29it/s]
+Loading weights:  51%|█████     | 605/1184 [00:07<00:07, 74.48it/s]
+Loading weights:  52%|█████▏    | 621/1184 [00:08<00:07, 71.98it/s]
+Loading weights:  54%|█████▍    | 645/1184 [00:08<00:05, 102.83it/s]
+Loading weights:  56%|█████▌    | 658/1184 [00:08<00:05, 100.85it/s]
+Loading weights:  57%|█████▋    | 670/1184 [00:08<00:05, 91.96it/s] 
+Loading weights:  58%|█████▊    | 681/1184 [00:08<00:05, 83.87it/s]
+Loading weights:  58%|█████▊    | 691/1184 [00:08<00:06, 76.80it/s]
+Loading weights:  59%|█████▉    | 700/1184 [00:08<00:06, 72.90it/s]
+Loading weights:  60%|██████    | 713/1184 [00:09<00:06, 75.24it/s]
+Loading weights:  61%|██████    | 725/1184 [00:09<00:07, 64.06it/s]
+Loading weights:  63%|██████▎   | 751/1184 [00:09<00:05, 78.90it/s]
+Loading weights:  65%|██████▍   | 766/1184 [00:09<00:05, 82.30it/s]
+Loading weights:  66%|██████▌   | 782/1184 [00:09<00:04, 81.88it/s]
+Loading weights:  67%|██████▋   | 792/1184 [00:10<00:04, 83.43it/s]
+Loading weights:  68%|██████▊   | 803/1184 [00:10<00:04, 82.21it/s]
+Loading weights:  69%|██████▉   | 817/1184 [00:10<00:04, 85.90it/s]
+Loading weights:  70%|███████   | 832/1184 [00:10<00:04, 71.45it/s]
+Loading weights:  75%|███████▌  | 891/1184 [00:10<00:01, 164.93it/s]
+Loading weights:  86%|████████▌ | 1016/1184 [00:10<00:00, 387.16it/s]
+Loading weights:  97%|█████████▋| 1145/1184 [00:10<00:00, 589.56it/s]
+Loading weights: 100%|██████████| 1184/1184 [00:10<00:00, 107.79it/s]
+progress 10/1096 rate=0.145/s
+progress 20/1096 rate=0.089/s
+progress 30/1096 rate=0.090/s
+progress 40/1096 rate=0.099/s
+progress 50/1096 rate=0.107/s
+progress 60/1096 rate=0.115/s
+progress 70/1096 rate=0.118/s
+progress 80/1096 rate=0.121/s
+progress 90/1096 rate=0.118/s
+progress 100/1096 rate=0.106/s
+progress 110/1096 rate=0.105/s
+progress 120/1096 rate=0.105/s
+progress 130/1096 rate=0.103/s
+progress 140/1096 rate=0.099/s
+progress 150/1096 rate=0.101/s
+progress 160/1096 rate=0.105/s
+progress 170/1096 rate=0.106/s
+progress 180/1096 rate=0.108/s
+progress 190/1096 rate=0.111/s
+progress 200/1096 rate=0.113/s
+progress 210/1096 rate=0.115/s
+progress 220/1096 rate=0.116/s
+progress 230/1096 rate=0.116/s
+progress 240/1096 rate=0.117/s
+progress 250/1096 rate=0.118/s
+progress 260/1096 rate=0.119/s
+progress 270/1096 rate=0.120/s
+progress 280/1096 rate=0.121/s
+progress 290/1096 rate=0.119/s
+progress 300/1096 rate=0.122/s
+progress 310/1096 rate=0.124/s
+progress 320/1096 rate=0.125/s
+progress 330/1096 rate=0.125/s
+progress 340/1096 rate=0.122/s
+progress 350/1096 rate=0.123/s
+progress 360/1096 rate=0.121/s
+progress 370/1096 rate=0.119/s
+progress 380/1096 rate=0.120/s
+progress 390/1096 rate=0.121/s
+progress 400/1096 rate=0.120/s
+progress 410/1096 rate=0.121/s
+progress 420/1096 rate=0.122/s
+progress 430/1096 rate=0.122/s
+progress 440/1096 rate=0.122/s
+progress 450/1096 rate=0.122/s
+progress 460/1096 rate=0.123/s
+progress 470/1096 rate=0.124/s
+progress 480/1096 rate=0.124/s
+progress 490/1096 rate=0.125/s
+progress 500/1096 rate=0.125/s
+progress 510/1096 rate=0.126/s
+progress 520/1096 rate=0.124/s
+progress 530/1096 rate=0.124/s
+progress 540/1096 rate=0.125/s
+progress 550/1096 rate=0.125/s
+progress 560/1096 rate=0.126/s
+progress 570/1096 rate=0.126/s
+progress 580/1096 rate=0.127/s
+progress 590/1096 rate=0.126/s
+progress 600/1096 rate=0.126/s
+progress 610/1096 rate=0.123/s
+progress 620/1096 rate=0.121/s
+progress 630/1096 rate=0.121/s
+progress 640/1096 rate=0.120/s
+progress 650/1096 rate=0.120/s
+progress 660/1096 rate=0.119/s
+progress 670/1096 rate=0.120/s
+progress 680/1096 rate=0.121/s
+progress 690/1096 rate=0.120/s
+progress 700/1096 rate=0.119/s
+progress 710/1096 rate=0.117/s
+progress 720/1096 rate=0.118/s
+progress 730/1096 rate=0.117/s
+progress 740/1096 rate=0.117/s
+progress 750/1096 rate=0.118/s
+progress 760/1096 rate=0.118/s
+progress 770/1096 rate=0.119/s
+progress 780/1096 rate=0.119/s
+progress 790/1096 rate=0.120/s
+progress 800/1096 rate=0.120/s
+progress 810/1096 rate=0.120/s
+progress 820/1096 rate=0.120/s
+progress 830/1096 rate=0.121/s
+progress 840/1096 rate=0.121/s
+progress 850/1096 rate=0.119/s
+progress 860/1096 rate=0.118/s
+progress 870/1096 rate=0.118/s
+progress 880/1096 rate=0.119/s
+progress 890/1096 rate=0.119/s
+progress 900/1096 rate=0.119/s
+progress 910/1096 rate=0.118/s
+progress 920/1096 rate=0.118/s
+progress 930/1096 rate=0.117/s
+progress 940/1096 rate=0.116/s
+progress 950/1096 rate=0.117/s
+progress 960/1096 rate=0.117/s
+progress 970/1096 rate=0.117/s
+progress 980/1096 rate=0.118/s
+progress 990/1096 rate=0.118/s
+progress 1000/1096 rate=0.118/s
+progress 1010/1096 rate=0.118/s
+progress 1020/1096 rate=0.119/s
+progress 1030/1096 rate=0.119/s
+progress 1040/1096 rate=0.119/s
+progress 1050/1096 rate=0.119/s
+progress 1060/1096 rate=0.119/s
+progress 1070/1096 rate=0.119/s
+progress 1080/1096 rate=0.119/s
+progress 1090/1096 rate=0.120/s
+DONE n=1096 elapsed=9147s
+mode=crop done=0 todo=2574
+
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/1184 [00:04<1:24:39,  4.29s/it]
+Loading weights:   1%|          | 8/1184 [00:04<08:03,  2.43it/s]  
+Loading weights:   1%|          | 13/1184 [00:04<04:33,  4.29it/s]
+Loading weights:   1%|▏         | 16/1184 [00:04<03:48,  5.12it/s]
+Loading weights:   2%|▏         | 20/1184 [00:05<02:49,  6.88it/s]
+Loading weights:   2%|▏         | 27/1184 [00:05<01:40, 11.53it/s]
+Loading weights:   3%|▎         | 30/1184 [00:05<01:44, 11.00it/s]
+Loading weights:   3%|▎         | 37/1184 [00:05<01:11, 15.97it/s]
+Loading weights:   3%|▎         | 41/1184 [00:06<01:08, 16.65it/s]
+Loading weights:   4%|▎         | 44/1184 [00:06<01:20, 14.18it/s]
+Loading weights:   4%|▍         | 47/1184 [00:06<01:30, 12.57it/s]
+Loading weights:   4%|▍         | 49/1184 [00:06<01:36, 11.73it/s]
+Loading weights:   5%|▍         | 54/1184 [00:07<01:15, 14.95it/s]
+Loading weights:   5%|▌         | 60/1184 [00:07<00:55, 20.11it/s]
+Loading weights:   5%|▌         | 65/1184 [00:07<01:00, 18.57it/s]
+Loading weights:   6%|▌         | 68/1184 [00:07<01:17, 14.34it/s]
+Loading weights:   6%|▋         | 76/1184 [00:08<00:50, 22.10it/s]
+Loading weights:   7%|▋         | 80/1184 [00:08<00:59, 18.50it/s]
+Loading weights:   7%|▋         | 83/1184 [00:08<01:17, 14.26it/s]
+Loading weights:   8%|▊         | 90/1184 [00:08<00:53, 20.43it/s]
+Loading weights:   8%|▊         | 94/1184 [00:09<01:01, 17.71it/s]
+Loading weights:   8%|▊         | 97/1184 [00:09<01:20, 13.49it/s]
+Loading weights:   8%|▊         | 99/1184 [00:09<01:23, 13.01it/s]
+Loading weights:   9%|▊         | 101/1184 [00:10<01:47, 10.04it/s]
+Loading weights:   9%|▉         | 106/1184 [00:10<01:20, 13.33it/s]
+Loading weights:  10%|▉         | 113/1184 [00:10<00:53, 20.05it/s]
+Loading weights:  10%|▉         | 118/1184 [00:10<00:43, 24.28it/s]
+Loading weights:  10%|█         | 122/1184 [00:11<01:12, 14.58it/s]
+Loading weights:  11%|█         | 128/1184 [00:11<00:57, 18.30it/s]
+Loading weights:  11%|█         | 133/1184 [00:11<00:55, 18.97it/s]
+Loading weights:  11%|█▏        | 136/1184 [00:12<01:13, 14.24it/s]
+Loading weights:  12%|█▏        | 143/1184 [00:12<00:50, 20.60it/s]
+Loading weights:  12%|█▏        | 147/1184 [00:12<00:56, 18.33it/s]
+Loading weights:  13%|█▎        | 150/1184 [00:12<01:10, 14.64it/s]
+Loading weights:  13%|█▎        | 153/1184 [00:13<01:21, 12.71it/s]
+Loading weights:  13%|█▎        | 155/1184 [00:13<01:23, 12.27it/s]
+Loading weights:  14%|█▎        | 160/1184 [00:13<01:07, 15.27it/s]
+Loading weights:  14%|█▍        | 166/1184 [00:13<00:49, 20.58it/s]
+Loading weights:  14%|█▍        | 171/1184 [00:13<00:42, 23.86it/s]
+Loading weights:  15%|█▍        | 174/1184 [00:14<01:15, 13.46it/s]
+Loading weights:  15%|█▌        | 180/1184 [00:14<00:53, 18.82it/s]
+Loading weights:  16%|█▌        | 185/1184 [00:14<00:45, 22.09it/s]
+Loading weights:  16%|█▌        | 189/1184 [00:15<01:10, 14.19it/s]
+Loading weights:  17%|█▋        | 196/1184 [00:15<01:12, 13.66it/s]
+Loading weights:  17%|█▋        | 202/1184 [00:16<01:02, 15.68it/s]
+Loading weights:  17%|█▋        | 205/1184 [00:16<01:14, 13.20it/s]
+Loading weights:  17%|█▋        | 207/1184 [00:16<01:17, 12.58it/s]
+Loading weights:  18%|█▊        | 212/1184 [00:16<01:03, 15.26it/s]
+Loading weights:  19%|█▊        | 221/1184 [00:16<00:38, 25.22it/s]
+Loading weights:  19%|█▉        | 225/1184 [00:17<00:47, 20.24it/s]
+Loading weights:  19%|█▉        | 229/1184 [00:17<00:57, 16.49it/s]
+Loading weights:  20%|█▉        | 234/1184 [00:17<00:47, 20.07it/s]
+Loading weights:  20%|██        | 238/1184 [00:17<00:41, 22.61it/s]
+Loading weights:  20%|██        | 242/1184 [00:18<01:09, 13.62it/s]
+Loading weights:  21%|██        | 249/1184 [00:18<00:50, 18.59it/s]
+Loading weights:  21%|██▏       | 253/1184 [00:18<00:52, 17.70it/s]
+Loading weights:  22%|██▏       | 256/1184 [00:19<01:07, 13.72it/s]
+Loading weights:  22%|██▏       | 258/1184 [00:19<01:09, 13.30it/s]
+Loading weights:  22%|██▏       | 260/1184 [00:20<01:46,  8.64it/s]
+Loading weights:  23%|██▎       | 274/1184 [00:20<00:41, 22.03it/s]
+Loading weights:  24%|██▎       | 279/1184 [00:20<00:53, 17.01it/s]
+Loading weights:  24%|██▍       | 283/1184 [00:20<00:50, 17.68it/s]
+Loading weights:  24%|██▍       | 286/1184 [00:21<00:49, 18.21it/s]
+Loading weights:  24%|██▍       | 289/1184 [00:21<00:56, 15.82it/s]
+Loading weights:  25%|██▍       | 293/1184 [00:21<00:52, 17.01it/s]
+Loading weights:  25%|██▌       | 296/1184 [00:21<00:53, 16.61it/s]
+Loading weights:  26%|██▌       | 302/1184 [00:21<00:38, 22.72it/s]
+Loading weights:  26%|██▌       | 305/1184 [00:22<00:50, 17.52it/s]
+Loading weights:  26%|██▌       | 308/1184 [00:22<01:05, 13.32it/s]
+Loading weights:  26%|██▋       | 311/1184 [00:22<01:02, 14.01it/s]
+Loading weights:  26%|██▋       | 313/1184 [00:23<01:23, 10.38it/s]
+Loading weights:  27%|██▋       | 318/1184 [00:23<01:01, 14.15it/s]
+Loading weights:  28%|██▊       | 327/1184 [00:23<00:38, 22.24it/s]
+Loading weights:  28%|██▊       | 331/1184 [00:23<00:41, 20.71it/s]
+Loading weights:  28%|██▊       | 334/1184 [00:24<00:57, 14.88it/s]
+Loading weights:  29%|██▉       | 341/1184 [00:24<00:38, 21.74it/s]
+Loading weights:  29%|██▉       | 345/1184 [00:24<00:46, 18.22it/s]
+Loading weights:  29%|██▉       | 348/1184 [00:24<00:58, 14.18it/s]
+Loading weights:  30%|██▉       | 355/1184 [00:25<00:40, 20.66it/s]
+Loading weights:  30%|███       | 359/1184 [00:25<00:45, 18.04it/s]
+Loading weights:  31%|███       | 362/1184 [00:25<00:59, 13.81it/s]
+Loading weights:  31%|███       | 365/1184 [00:26<01:08, 11.92it/s]
+Loading weights:  31%|███       | 367/1184 [00:26<01:11, 11.36it/s]
+Loading weights:  31%|███▏      | 372/1184 [00:26<00:54, 14.90it/s]
+Loading weights:  32%|███▏      | 377/1184 [00:26<00:42, 19.19it/s]
+Loading weights:  32%|███▏      | 383/1184 [00:26<00:31, 25.32it/s]
+Loading weights:  33%|███▎      | 387/1184 [00:27<00:53, 14.96it/s]
+Loading weights:  33%|███▎      | 394/1184 [00:27<00:42, 18.76it/s]
+Loading weights:  34%|███▎      | 398/1184 [00:27<00:40, 19.39it/s]
+Loading weights:  34%|███▍      | 401/1184 [00:28<00:52, 14.87it/s]
+Loading weights:  34%|███▍      | 408/1184 [00:28<00:35, 21.91it/s]
+Loading weights:  35%|███▍      | 412/1184 [00:28<00:41, 18.42it/s]
+Loading weights:  35%|███▌      | 415/1184 [00:28<00:56, 13.63it/s]
+Loading weights:  35%|███▌      | 418/1184 [00:29<01:17,  9.83it/s]
+Loading weights:  36%|███▌      | 425/1184 [00:29<00:52, 14.45it/s]
+Loading weights:  37%|███▋      | 433/1184 [00:29<00:36, 20.48it/s]
+Loading weights:  37%|███▋      | 437/1184 [00:30<00:38, 19.47it/s]
+Loading weights:  37%|███▋      | 440/1184 [00:30<00:49, 15.06it/s]
+Loading weights:  38%|███▊      | 445/1184 [00:30<00:38, 19.32it/s]
+Loading weights:  38%|███▊      | 450/1184 [00:30<00:31, 23.57it/s]
+Loading weights:  38%|███▊      | 454/1184 [00:31<00:47, 15.37it/s]
+Loading weights:  39%|███▉      | 459/1184 [00:31<00:39, 18.26it/s]
+Loading weights:  39%|███▉      | 465/1184 [00:31<00:35, 20.21it/s]
+Loading weights:  40%|███▉      | 468/1184 [00:32<00:47, 15.11it/s]
+Loading weights:  40%|███▉      | 471/1184 [00:32<00:56, 12.65it/s]
+Loading weights:  40%|███▉      | 473/1184 [00:32<00:58, 12.06it/s]
+Loading weights:  40%|████      | 478/1184 [00:32<00:46, 15.35it/s]
+Loading weights:  41%|████      | 486/1184 [00:32<00:31, 22.39it/s]
+Loading weights:  41%|████▏     | 490/1184 [00:33<00:33, 20.62it/s]
+Loading weights:  42%|████▏     | 493/1184 [00:33<00:45, 15.15it/s]
+Loading weights:  42%|████▏     | 499/1184 [00:33<00:33, 20.76it/s]
+Loading weights:  42%|████▏     | 503/1184 [00:33<00:29, 22.87it/s]
+Loading weights:  43%|████▎     | 507/1184 [00:34<00:48, 13.99it/s]
+Loading weights:  43%|████▎     | 515/1184 [00:34<00:32, 20.49it/s]
+Loading weights:  44%|████▍     | 519/1184 [00:35<00:43, 15.44it/s]
+Loading weights:  44%|████▍     | 522/1184 [00:35<00:43, 15.20it/s]
+Loading weights:  44%|████▍     | 525/1184 [00:35<01:00, 10.91it/s]
+Loading weights:  45%|████▍     | 529/1184 [00:35<00:51, 12.83it/s]
+Loading weights:  45%|████▌     | 537/1184 [00:36<00:33, 19.18it/s]
+Loading weights:  46%|████▌     | 543/1184 [00:36<00:30, 20.87it/s]
+Loading weights:  46%|████▌     | 546/1184 [00:36<00:40, 15.61it/s]
+Loading weights:  47%|████▋     | 552/1184 [00:36<00:32, 19.56it/s]
+Loading weights:  47%|████▋     | 557/1184 [00:37<00:31, 19.80it/s]
+Loading weights:  47%|████▋     | 560/1184 [00:37<00:41, 15.13it/s]
+Loading weights:  48%|████▊     | 567/1184 [00:37<00:30, 20.47it/s]
+Loading weights:  48%|████▊     | 571/1184 [00:38<00:31, 19.28it/s]
+Loading weights:  48%|████▊     | 574/1184 [00:38<00:42, 14.47it/s]
+Loading weights:  49%|████▊     | 576/1184 [00:38<00:44, 13.81it/s]
+Loading weights:  49%|████▉     | 578/1184 [00:39<00:59, 10.14it/s]
+Loading weights:  49%|████▉     | 584/1184 [00:39<00:42, 14.14it/s]
+Loading weights:  50%|█████     | 592/1184 [00:39<00:28, 20.83it/s]
+Loading weights:  50%|█████     | 596/1184 [00:39<00:30, 19.43it/s]
+Loading weights:  51%|█████     | 599/1184 [00:40<00:39, 14.82it/s]
+Loading weights:  51%|█████     | 606/1184 [00:40<00:28, 20.18it/s]
+Loading weights:  52%|█████▏    | 610/1184 [00:40<00:30, 18.86it/s]
+Loading weights:  52%|█████▏    | 613/1184 [00:40<00:39, 14.28it/s]
+Loading weights:  52%|█████▏    | 620/1184 [00:41<00:28, 19.64it/s]
+Loading weights:  53%|█████▎    | 624/1184 [00:41<00:30, 18.56it/s]
+Loading weights:  53%|█████▎    | 627/1184 [00:41<00:39, 14.14it/s]
+Loading weights:  53%|█████▎    | 629/1184 [00:41<00:41, 13.52it/s]
+Loading weights:  53%|█████▎    | 631/1184 [00:42<00:54, 10.14it/s]
+Loading weights:  54%|█████▍    | 637/1184 [00:42<00:38, 14.37it/s]
+Loading weights:  54%|█████▍    | 645/1184 [00:42<00:23, 23.11it/s]
+Loading weights:  55%|█████▍    | 649/1184 [00:42<00:28, 18.98it/s]
+Loading weights:  55%|█████▌    | 652/1184 [00:43<00:36, 14.48it/s]
+Loading weights:  56%|█████▌    | 660/1184 [00:43<00:24, 21.25it/s]
+Loading weights:  56%|█████▌    | 664/1184 [00:43<00:32, 15.98it/s]
+Loading weights:  56%|█████▋    | 667/1184 [00:44<00:32, 15.91it/s]
+Loading weights:  57%|█████▋    | 671/1184 [00:44<00:27, 18.70it/s]
+Loading weights:  57%|█████▋    | 676/1184 [00:44<00:22, 22.84it/s]
+Loading weights:  57%|█████▋    | 680/1184 [00:44<00:37, 13.61it/s]
+Loading weights:  58%|█████▊    | 683/1184 [00:45<00:49, 10.07it/s]
+Loading weights:  58%|█████▊    | 689/1184 [00:45<00:36, 13.47it/s]
+Loading weights:  59%|█████▉    | 697/1184 [00:45<00:25, 19.27it/s]
+Loading weights:  59%|█████▉    | 702/1184 [00:46<00:24, 19.52it/s]
+Loading weights:  60%|█████▉    | 705/1184 [00:46<00:31, 15.13it/s]
+Loading weights:  60%|█████▉    | 709/1184 [00:46<00:26, 18.13it/s]
+Loading weights:  60%|██████    | 715/1184 [00:46<00:25, 18.39it/s]
+Loading weights:  61%|██████    | 718/1184 [00:47<00:32, 14.35it/s]
+Loading weights:  61%|██████▏   | 726/1184 [00:47<00:22, 20.48it/s]
+Loading weights:  62%|██████▏   | 730/1184 [00:47<00:23, 19.36it/s]
+Loading weights:  62%|██████▏   | 733/1184 [00:48<00:30, 14.69it/s]
+Loading weights:  62%|██████▏   | 735/1184 [00:48<00:32, 14.00it/s]
+Loading weights:  62%|██████▏   | 737/1184 [00:48<00:41, 10.66it/s]
+Loading weights:  63%|██████▎   | 743/1184 [00:48<00:30, 14.55it/s]
+Loading weights:  63%|██████▎   | 749/1184 [00:49<00:21, 19.93it/s]
+Loading weights:  64%|██████▎   | 754/1184 [00:49<00:17, 23.99it/s]
+Loading weights:  64%|██████▍   | 758/1184 [00:49<00:29, 14.41it/s]
+Loading weights:  64%|██████▍   | 762/1184 [00:49<00:24, 17.41it/s]
+Loading weights:  65%|██████▍   | 767/1184 [00:49<00:19, 21.79it/s]
+Loading weights:  65%|██████▌   | 771/1184 [00:50<00:29, 13.84it/s]
+Loading weights:  66%|██████▌   | 780/1184 [00:50<00:18, 21.59it/s]
+Loading weights:  66%|██████▌   | 784/1184 [00:51<00:24, 16.31it/s]
+Loading weights:  66%|██████▋   | 787/1184 [00:51<00:24, 16.30it/s]
+Loading weights:  67%|██████▋   | 790/1184 [00:51<00:35, 11.13it/s]
+Loading weights:  67%|██████▋   | 796/1184 [00:52<00:26, 14.85it/s]
+Loading weights:  68%|██████▊   | 801/1184 [00:52<00:20, 18.77it/s]
+Loading weights:  68%|██████▊   | 806/1184 [00:52<00:20, 18.18it/s]
+Loading weights:  68%|██████▊   | 809/1184 [00:52<00:21, 17.51it/s]
+Loading weights:  69%|██████▊   | 812/1184 [00:52<00:22, 16.90it/s]
+Loading weights:  69%|██████▉   | 819/1184 [00:53<00:15, 23.36it/s]
+Loading weights:  69%|██████▉   | 822/1184 [00:53<00:18, 19.58it/s]
+Loading weights:  70%|██████▉   | 825/1184 [00:53<00:24, 14.61it/s]
+Loading weights:  70%|███████   | 832/1184 [00:54<00:22, 15.47it/s]
+Loading weights:  71%|███████   | 837/1184 [00:54<00:19, 17.70it/s]
+Loading weights:  71%|███████   | 840/1184 [00:54<00:20, 16.99it/s]
+Loading weights:  71%|███████   | 842/1184 [00:54<00:27, 12.60it/s]
+Loading weights:  71%|███████▏  | 844/1184 [00:55<00:28, 11.98it/s]
+Loading weights:  71%|███████▏  | 846/1184 [00:55<00:29, 11.56it/s]
+Loading weights:  74%|███████▍  | 882/1184 [00:55<00:04, 62.94it/s]
+Loading weights:  77%|███████▋  | 916/1184 [00:55<00:02, 110.43it/s]
+Loading weights:  80%|████████  | 948/1184 [00:55<00:01, 149.22it/s]
+Loading weights:  83%|████████▎ | 986/1184 [00:55<00:01, 192.56it/s]
+Loading weights:  86%|████████▌ | 1020/1184 [00:55<00:00, 222.54it/s]
+Loading weights:  89%|████████▉ | 1052/1184 [00:55<00:00, 240.08it/s]
+Loading weights:  92%|█████████▏| 1087/1184 [00:55<00:00, 254.98it/s]
+Loading weights:  95%|█████████▍| 1123/1184 [00:56<00:00, 275.97it/s]
+Loading weights:  98%|█████████▊| 1163/1184 [00:56<00:00, 305.30it/s]
+Loading weights: 100%|██████████| 1184/1184 [00:56<00:00, 21.01it/s] 
+adapter=models/qwen35-27b-sd-r1-all-r16/fold0/checkpoint-815 merged
+progress 10/2574 rate=0.303/s
+progress 20/2574 rate=0.309/s
+progress 30/2574 rate=0.312/s
+progress 40/2574 rate=0.317/s
+progress 50/2574 rate=0.314/s
+progress 60/2574 rate=0.317/s
+progress 70/2574 rate=0.317/s
+progress 80/2574 rate=0.314/s
+progress 90/2574 rate=0.315/s
+progress 100/2574 rate=0.317/s
+progress 110/2574 rate=0.319/s
+progress 120/2574 rate=0.320/s
+progress 130/2574 rate=0.323/s
+progress 140/2574 rate=0.324/s
+progress 150/2574 rate=0.322/s
+progress 160/2574 rate=0.319/s
+progress 170/2574 rate=0.314/s
+progress 180/2574 rate=0.312/s
+progress 190/2574 rate=0.310/s
+progress 200/2574 rate=0.308/s
+progress 210/2574 rate=0.306/s
+progress 220/2574 rate=0.304/s
+progress 230/2574 rate=0.303/s
+progress 240/2574 rate=0.302/s
+progress 250/2574 rate=0.302/s
+progress 260/2574 rate=0.302/s
+progress 270/2574 rate=0.301/s
+progress 280/2574 rate=0.300/s
+progress 290/2574 rate=0.300/s
+progress 300/2574 rate=0.300/s
+progress 310/2574 rate=0.300/s
+progress 320/2574 rate=0.301/s
+progress 330/2574 rate=0.301/s
+progress 340/2574 rate=0.300/s
+progress 350/2574 rate=0.300/s
+progress 360/2574 rate=0.300/s
+progress 370/2574 rate=0.300/s
+progress 380/2574 rate=0.301/s
+progress 390/2574 rate=0.301/s
+progress 400/2574 rate=0.302/s
+progress 410/2574 rate=0.302/s
+progress 420/2574 rate=0.302/s
+progress 430/2574 rate=0.303/s
+progress 440/2574 rate=0.303/s
+progress 450/2574 rate=0.303/s
+progress 460/2574 rate=0.304/s
+progress 470/2574 rate=0.304/s
+progress 480/2574 rate=0.305/s
+progress 490/2574 rate=0.305/s
+progress 500/2574 rate=0.306/s
+progress 510/2574 rate=0.307/s
+progress 520/2574 rate=0.307/s
+progress 530/2574 rate=0.308/s
+progress 540/2574 rate=0.308/s
+progress 550/2574 rate=0.309/s
+progress 560/2574 rate=0.309/s
+progress 570/2574 rate=0.310/s
+progress 580/2574 rate=0.310/s
+progress 590/2574 rate=0.311/s
+progress 600/2574 rate=0.311/s
+progress 610/2574 rate=0.312/s
+progress 620/2574 rate=0.312/s
+progress 630/2574 rate=0.313/s
+progress 640/2574 rate=0.313/s
+progress 650/2574 rate=0.314/s
+progress 660/2574 rate=0.314/s
+progress 670/2574 rate=0.314/s
+progress 680/2574 rate=0.315/s
+progress 690/2574 rate=0.315/s
+progress 700/2574 rate=0.315/s
+progress 710/2574 rate=0.316/s
+progress 720/2574 rate=0.316/s
+progress 730/2574 rate=0.316/s
+progress 740/2574 rate=0.316/s
+progress 750/2574 rate=0.317/s
+progress 760/2574 rate=0.317/s
+progress 770/2574 rate=0.317/s
+progress 780/2574 rate=0.317/s
+progress 790/2574 rate=0.318/s
+progress 800/2574 rate=0.318/s
+progress 810/2574 rate=0.318/s
+progress 820/2574 rate=0.319/s
+progress 830/2574 rate=0.319/s
+progress 840/2574 rate=0.319/s
+progress 850/2574 rate=0.319/s
+progress 860/2574 rate=0.320/s
+progress 870/2574 rate=0.320/s
+progress 880/2574 rate=0.320/s
+progress 890/2574 rate=0.320/s
+progress 900/2574 rate=0.321/s
+progress 910/2574 rate=0.321/s
+progress 920/2574 rate=0.321/s
+progress 930/2574 rate=0.321/s
+progress 940/2574 rate=0.321/s
+progress 950/2574 rate=0.322/s
+progress 960/2574 rate=0.322/s
+progress 970/2574 rate=0.322/s
+progress 980/2574 rate=0.322/s
+progress 990/2574 rate=0.322/s
+progress 1000/2574 rate=0.323/s
+progress 1010/2574 rate=0.323/s
+progress 1020/2574 rate=0.323/s
+progress 1030/2574 rate=0.323/s
+progress 1040/2574 rate=0.323/s
+progress 1050/2574 rate=0.323/s
+progress 1060/2574 rate=0.323/s
+progress 1070/2574 rate=0.323/s
+progress 1080/2574 rate=0.323/s
+progress 1090/2574 rate=0.323/s
+progress 1100/2574 rate=0.323/s
+progress 1110/2574 rate=0.323/s
+progress 1120/2574 rate=0.324/s
+progress 1130/2574 rate=0.324/s
+progress 1140/2574 rate=0.324/s
+progress 1150/2574 rate=0.324/s
+progress 1160/2574 rate=0.324/s
+progress 1170/2574 rate=0.325/s
+progress 1180/2574 rate=0.325/s
+progress 1190/2574 rate=0.324/s
+progress 1200/2574 rate=0.325/s
+progress 1210/2574 rate=0.325/s
+progress 1220/2574 rate=0.325/s
+progress 1230/2574 rate=0.325/s
+progress 1240/2574 rate=0.325/s
+progress 1250/2574 rate=0.325/s
+progress 1260/2574 rate=0.325/s
+progress 1270/2574 rate=0.325/s
+progress 1280/2574 rate=0.325/s
+progress 1290/2574 rate=0.325/s
+progress 1300/2574 rate=0.325/s
+progress 1310/2574 rate=0.325/s
+progress 1320/2574 rate=0.325/s
+progress 1330/2574 rate=0.325/s
+progress 1340/2574 rate=0.326/s
+progress 1350/2574 rate=0.326/s
+progress 1360/2574 rate=0.326/s
+progress 1370/2574 rate=0.326/s
+progress 1380/2574 rate=0.326/s
+progress 1390/2574 rate=0.326/s
+progress 1400/2574 rate=0.326/s
+progress 1410/2574 rate=0.326/s
+progress 1420/2574 rate=0.326/s
+progress 1430/2574 rate=0.326/s
+progress 1440/2574 rate=0.327/s
+progress 1450/2574 rate=0.327/s
+progress 1460/2574 rate=0.327/s
+progress 1470/2574 rate=0.327/s
+progress 1480/2574 rate=0.327/s
+progress 1490/2574 rate=0.327/s
+progress 1500/2574 rate=0.328/s
+progress 1510/2574 rate=0.328/s
+progress 1520/2574 rate=0.328/s
+progress 1530/2574 rate=0.328/s
+progress 1540/2574 rate=0.328/s
+progress 1550/2574 rate=0.328/s
+progress 1560/2574 rate=0.328/s
+progress 1570/2574 rate=0.329/s
+progress 1580/2574 rate=0.329/s
+progress 1590/2574 rate=0.329/s
+progress 1600/2574 rate=0.329/s
+progress 1610/2574 rate=0.329/s
+progress 1620/2574 rate=0.329/s
+progress 1630/2574 rate=0.329/s
+progress 1640/2574 rate=0.329/s
+progress 1650/2574 rate=0.329/s
+progress 1660/2574 rate=0.329/s
+progress 1670/2574 rate=0.329/s
+progress 1680/2574 rate=0.329/s
+progress 1690/2574 rate=0.329/s
+progress 1700/2574 rate=0.329/s
+progress 1710/2574 rate=0.329/s
+progress 1720/2574 rate=0.329/s
+progress 1730/2574 rate=0.329/s
+progress 1740/2574 rate=0.329/s
+progress 1750/2574 rate=0.329/s
+progress 1760/2574 rate=0.329/s
+progress 1770/2574 rate=0.329/s
+progress 1780/2574 rate=0.329/s
+progress 1790/2574 rate=0.330/s
+progress 1800/2574 rate=0.329/s
+progress 1810/2574 rate=0.329/s
+progress 1820/2574 rate=0.329/s
+progress 1830/2574 rate=0.330/s
+progress 1840/2574 rate=0.329/s
+progress 1850/2574 rate=0.330/s
+progress 1860/2574 rate=0.330/s
+progress 1870/2574 rate=0.330/s
+progress 1880/2574 rate=0.330/s
+progress 1890/2574 rate=0.330/s
+progress 1900/2574 rate=0.330/s
+progress 1910/2574 rate=0.330/s
+progress 1920/2574 rate=0.330/s
+progress 1930/2574 rate=0.330/s
+progress 1940/2574 rate=0.330/s
+progress 1950/2574 rate=0.330/s
+progress 1960/2574 rate=0.330/s
+progress 1970/2574 rate=0.330/s
+progress 1980/2574 rate=0.330/s
+progress 1990/2574 rate=0.331/s
+progress 2000/2574 rate=0.331/s
+progress 2010/2574 rate=0.331/s
+progress 2020/2574 rate=0.331/s
+progress 2030/2574 rate=0.331/s
+progress 2040/2574 rate=0.331/s
+progress 2050/2574 rate=0.331/s
+progress 2060/2574 rate=0.331/s
+progress 2070/2574 rate=0.331/s
+progress 2080/2574 rate=0.331/s
+progress 2090/2574 rate=0.331/s
+progress 2100/2574 rate=0.331/s
+progress 2110/2574 rate=0.332/s
+progress 2120/2574 rate=0.332/s
+progress 2130/2574 rate=0.331/s
+progress 2140/2574 rate=0.331/s
+progress 2150/2574 rate=0.331/s
+progress 2160/2574 rate=0.331/s
+progress 2170/2574 rate=0.331/s
+progress 2180/2574 rate=0.332/s
+progress 2190/2574 rate=0.332/s
+progress 2200/2574 rate=0.332/s
+progress 2210/2574 rate=0.332/s
+progress 2220/2574 rate=0.332/s
+progress 2230/2574 rate=0.332/s
+progress 2240/2574 rate=0.332/s
+progress 2250/2574 rate=0.332/s
+progress 2260/2574 rate=0.332/s
+progress 2270/2574 rate=0.332/s
+progress 2280/2574 rate=0.332/s
+progress 2290/2574 rate=0.332/s
+progress 2300/2574 rate=0.332/s
+progress 2310/2574 rate=0.332/s
+progress 2320/2574 rate=0.333/s
+progress 2330/2574 rate=0.333/s
+progress 2340/2574 rate=0.333/s
+progress 2350/2574 rate=0.333/s
+progress 2360/2574 rate=0.333/s
+progress 2370/2574 rate=0.333/s
+progress 2380/2574 rate=0.333/s
+progress 2390/2574 rate=0.333/s
+progress 2400/2574 rate=0.333/s
+progress 2410/2574 rate=0.333/s
+progress 2420/2574 rate=0.333/s
+progress 2430/2574 rate=0.333/s
+progress 2440/2574 rate=0.333/s
+progress 2450/2574 rate=0.333/s
+progress 2460/2574 rate=0.334/s
+progress 2470/2574 rate=0.334/s
+progress 2480/2574 rate=0.334/s
+progress 2490/2574 rate=0.334/s
+progress 2500/2574 rate=0.334/s
+progress 2510/2574 rate=0.334/s
+progress 2520/2574 rate=0.334/s
+progress 2530/2574 rate=0.334/s
+progress 2540/2574 rate=0.334/s
+progress 2550/2574 rate=0.334/s
+progress 2560/2574 rate=0.334/s
+progress 2570/2574 rate=0.334/s
+DONE n=2574 elapsed=7699s
+mode=crop done=0 todo=2574
+
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/1184 [00:00<07:48,  2.52it/s]
+Loading weights:   0%|          | 2/1184 [00:00<08:48,  2.24it/s]
+Loading weights:   1%|          | 10/1184 [00:01<01:25, 13.75it/s]
+Loading weights:   2%|▏         | 28/1184 [00:01<00:28, 40.92it/s]
+Loading weights:   3%|▎         | 37/1184 [00:01<00:26, 43.91it/s]
+Loading weights:   4%|▍         | 48/1184 [00:01<00:20, 54.98it/s]
+Loading weights:   5%|▌         | 61/1184 [00:01<00:18, 60.97it/s]
+Loading weights:   7%|▋         | 80/1184 [00:01<00:14, 77.77it/s]
+Loading weights:   8%|▊         | 89/1184 [00:02<00:17, 62.59it/s]
+Loading weights:  10%|█         | 119/1184 [00:02<00:10, 103.63it/s]
+Loading weights:  11%|█         | 132/1184 [00:02<00:09, 106.24it/s]
+Loading weights:  12%|█▏        | 145/1184 [00:02<00:14, 73.64it/s] 
+Loading weights:  14%|█▍        | 168/1184 [00:02<00:11, 89.59it/s]
+Loading weights:  16%|█▌        | 187/1184 [00:02<00:09, 103.02it/s]
+Loading weights:  17%|█▋        | 200/1184 [00:03<00:11, 85.43it/s] 
+Loading weights:  19%|█▊        | 220/1184 [00:03<00:10, 88.32it/s]
+Loading weights:  20%|██        | 237/1184 [00:03<00:09, 95.76it/s]
+Loading weights:  21%|██        | 250/1184 [00:03<00:11, 81.00it/s]
+Loading weights:  23%|██▎       | 278/1184 [00:03<00:08, 113.14it/s]
+Loading weights:  25%|██▍       | 292/1184 [00:04<00:09, 96.52it/s] 
+Loading weights:  26%|██▌       | 307/1184 [00:04<00:08, 103.32it/s]
+Loading weights:  27%|██▋       | 319/1184 [00:04<00:09, 93.49it/s] 
+Loading weights:  28%|██▊       | 332/1184 [00:04<00:09, 92.46it/s]
+Loading weights:  29%|██▉       | 346/1184 [00:04<00:08, 99.53it/s]
+Loading weights:  30%|███       | 359/1184 [00:04<00:07, 103.19it/s]
+Loading weights:  31%|███▏      | 370/1184 [00:04<00:09, 83.73it/s] 
+Loading weights:  32%|███▏      | 380/1184 [00:05<00:09, 82.15it/s]
+Loading weights:  33%|███▎      | 393/1184 [00:05<00:09, 83.54it/s]
+Loading weights:  35%|███▍      | 413/1184 [00:05<00:07, 106.41it/s]
+Loading weights:  36%|███▌      | 425/1184 [00:05<00:08, 93.66it/s] 
+Loading weights:  37%|███▋      | 436/1184 [00:05<00:07, 95.55it/s]
+Loading weights:  38%|███▊      | 450/1184 [00:05<00:07, 96.47it/s]
+Loading weights:  39%|███▉      | 461/1184 [00:05<00:08, 85.63it/s]
+Loading weights:  40%|███▉      | 472/1184 [00:06<00:08, 84.59it/s]
+Loading weights:  41%|████▏     | 489/1184 [00:06<00:07, 95.06it/s]
+Loading weights:  43%|████▎     | 505/1184 [00:06<00:06, 107.46it/s]
+Loading weights:  44%|████▎     | 517/1184 [00:06<00:06, 99.74it/s] 
+Loading weights:  45%|████▍     | 528/1184 [00:06<00:08, 74.19it/s]
+Loading weights:  47%|████▋     | 552/1184 [00:06<00:06, 91.05it/s]
+Loading weights:  48%|████▊     | 565/1184 [00:06<00:06, 91.43it/s]
+Loading weights:  49%|████▉     | 582/1184 [00:07<00:05, 105.86it/s]
+Loading weights:  50%|█████     | 595/1184 [00:07<00:06, 96.48it/s] 
+Loading weights:  51%|█████▏    | 609/1184 [00:07<00:05, 104.56it/s]
+Loading weights:  52%|█████▏    | 621/1184 [00:07<00:05, 99.10it/s] 
+Loading weights:  53%|█████▎    | 632/1184 [00:07<00:05, 95.28it/s]
+Loading weights:  54%|█████▍    | 645/1184 [00:07<00:05, 90.48it/s]
+Loading weights:  56%|█████▌    | 660/1184 [00:07<00:05, 96.53it/s]
+Loading weights:  57%|█████▋    | 672/1184 [00:08<00:05, 94.02it/s]
+Loading weights:  58%|█████▊    | 684/1184 [00:08<00:05, 95.41it/s]
+Loading weights:  59%|█████▉    | 699/1184 [00:08<00:05, 91.28it/s]
+Loading weights:  60%|██████    | 714/1184 [00:08<00:04, 95.85it/s]
+Loading weights:  62%|██████▏   | 730/1184 [00:08<00:05, 84.93it/s]
+Loading weights:  64%|██████▍   | 755/1184 [00:08<00:03, 113.68it/s]
+Loading weights:  65%|██████▍   | 768/1184 [00:08<00:03, 112.89it/s]
+Loading weights:  66%|██████▌   | 781/1184 [00:09<00:04, 89.64it/s] 
+Loading weights:  67%|██████▋   | 794/1184 [00:09<00:04, 95.84it/s]
+Loading weights:  68%|██████▊   | 805/1184 [00:09<00:04, 89.00it/s]
+Loading weights:  69%|██████▉   | 817/1184 [00:09<00:04, 86.90it/s]
+Loading weights:  71%|███████   | 837/1184 [00:09<00:03, 109.38it/s]
+Loading weights:  72%|███████▏  | 849/1184 [00:09<00:03, 95.87it/s] 
+Loading weights:  90%|████████▉ | 1063/1184 [00:10<00:00, 552.43it/s]
+Loading weights: 100%|██████████| 1184/1184 [00:10<00:00, 117.50it/s]
+progress 10/2574 rate=0.533/s
+progress 20/2574 rate=0.448/s
+progress 30/2574 rate=0.414/s
+progress 40/2574 rate=0.412/s
+progress 50/2574 rate=0.403/s
+progress 60/2574 rate=0.416/s
+progress 70/2574 rate=0.419/s
+progress 80/2574 rate=0.423/s
+progress 90/2574 rate=0.415/s
+progress 100/2574 rate=0.414/s
+progress 110/2574 rate=0.417/s
+progress 120/2574 rate=0.420/s
+progress 130/2574 rate=0.415/s
+progress 140/2574 rate=0.415/s
+progress 150/2574 rate=0.422/s
+progress 160/2574 rate=0.414/s
+progress 170/2574 rate=0.410/s
+progress 180/2574 rate=0.407/s
+progress 190/2574 rate=0.411/s
+progress 200/2574 rate=0.411/s
+progress 210/2574 rate=0.411/s
+progress 220/2574 rate=0.413/s
+progress 230/2574 rate=0.419/s
+progress 240/2574 rate=0.418/s
+progress 250/2574 rate=0.420/s
+progress 260/2574 rate=0.421/s
+progress 270/2574 rate=0.424/s
+progress 280/2574 rate=0.424/s
+progress 290/2574 rate=0.427/s
+progress 300/2574 rate=0.430/s
+progress 310/2574 rate=0.432/s
+progress 320/2574 rate=0.432/s
+progress 330/2574 rate=0.434/s
+progress 340/2574 rate=0.432/s
+progress 350/2574 rate=0.429/s
+progress 360/2574 rate=0.430/s
+progress 370/2574 rate=0.430/s
+progress 380/2574 rate=0.430/s
+progress 390/2574 rate=0.429/s
+progress 400/2574 rate=0.429/s
+progress 410/2574 rate=0.429/s
+progress 420/2574 rate=0.429/s
+progress 430/2574 rate=0.428/s
+progress 440/2574 rate=0.425/s
+progress 450/2574 rate=0.425/s
+progress 460/2574 rate=0.425/s
+progress 470/2574 rate=0.424/s
+progress 480/2574 rate=0.424/s
+progress 490/2574 rate=0.425/s
+progress 500/2574 rate=0.425/s
+progress 510/2574 rate=0.426/s
+progress 520/2574 rate=0.425/s
+progress 530/2574 rate=0.426/s
+progress 540/2574 rate=0.426/s
+progress 550/2574 rate=0.428/s
+progress 560/2574 rate=0.429/s
+progress 570/2574 rate=0.430/s
+progress 580/2574 rate=0.430/s
+progress 590/2574 rate=0.429/s
+progress 600/2574 rate=0.430/s
+progress 610/2574 rate=0.431/s
+progress 620/2574 rate=0.431/s
+progress 630/2574 rate=0.430/s
+progress 640/2574 rate=0.431/s
+progress 650/2574 rate=0.431/s
+progress 660/2574 rate=0.432/s
+progress 670/2574 rate=0.432/s
+progress 680/2574 rate=0.433/s
+progress 690/2574 rate=0.433/s
+progress 700/2574 rate=0.434/s
+progress 710/2574 rate=0.434/s
+progress 720/2574 rate=0.435/s
+progress 730/2574 rate=0.435/s
+progress 740/2574 rate=0.435/s
+progress 750/2574 rate=0.436/s
+progress 760/2574 rate=0.436/s
+progress 770/2574 rate=0.437/s
+progress 780/2574 rate=0.436/s
+progress 790/2574 rate=0.436/s
+progress 800/2574 rate=0.435/s
+progress 810/2574 rate=0.434/s
+progress 820/2574 rate=0.433/s
+progress 830/2574 rate=0.434/s
+progress 840/2574 rate=0.433/s
+progress 850/2574 rate=0.433/s
+progress 860/2574 rate=0.432/s
+progress 870/2574 rate=0.431/s
+progress 880/2574 rate=0.431/s
+progress 890/2574 rate=0.430/s
+progress 900/2574 rate=0.430/s
+progress 910/2574 rate=0.429/s
+progress 920/2574 rate=0.430/s
+progress 930/2574 rate=0.429/s
+progress 940/2574 rate=0.430/s
+progress 950/2574 rate=0.430/s
+progress 960/2574 rate=0.431/s
+progress 970/2574 rate=0.431/s
+progress 980/2574 rate=0.431/s
+progress 990/2574 rate=0.431/s
+progress 1000/2574 rate=0.432/s
+progress 1010/2574 rate=0.431/s
+progress 1020/2574 rate=0.430/s
+progress 1030/2574 rate=0.431/s
+progress 1040/2574 rate=0.430/s
+progress 1050/2574 rate=0.431/s
+progress 1060/2574 rate=0.430/s
+progress 1070/2574 rate=0.429/s
+progress 1080/2574 rate=0.428/s
+progress 1090/2574 rate=0.428/s
+progress 1100/2574 rate=0.428/s
+progress 1110/2574 rate=0.428/s
+progress 1120/2574 rate=0.428/s
+progress 1130/2574 rate=0.428/s
+progress 1140/2574 rate=0.428/s
+progress 1150/2574 rate=0.428/s
+progress 1160/2574 rate=0.428/s
+progress 1170/2574 rate=0.428/s
+progress 1180/2574 rate=0.429/s
+progress 1190/2574 rate=0.429/s
+progress 1200/2574 rate=0.429/s
+progress 1210/2574 rate=0.429/s
+progress 1220/2574 rate=0.429/s
+progress 1230/2574 rate=0.429/s
+progress 1240/2574 rate=0.429/s
+progress 1250/2574 rate=0.430/s
+progress 1260/2574 rate=0.430/s
+progress 1270/2574 rate=0.429/s
+progress 1280/2574 rate=0.429/s
+progress 1290/2574 rate=0.428/s
+progress 1300/2574 rate=0.428/s
+progress 1310/2574 rate=0.428/s
+progress 1320/2574 rate=0.428/s
+progress 1330/2574 rate=0.428/s
+progress 1340/2574 rate=0.428/s
+progress 1350/2574 rate=0.429/s
+progress 1360/2574 rate=0.428/s
+progress 1370/2574 rate=0.428/s
+progress 1380/2574 rate=0.429/s
+progress 1390/2574 rate=0.429/s
+progress 1400/2574 rate=0.430/s
+progress 1410/2574 rate=0.430/s
+progress 1420/2574 rate=0.430/s
+progress 1430/2574 rate=0.430/s
+progress 1440/2574 rate=0.430/s
+progress 1450/2574 rate=0.430/s
+progress 1460/2574 rate=0.430/s
+progress 1470/2574 rate=0.430/s
+progress 1480/2574 rate=0.430/s
+progress 1490/2574 rate=0.430/s
+progress 1500/2574 rate=0.430/s
+progress 1510/2574 rate=0.430/s
+progress 1520/2574 rate=0.430/s
+progress 1530/2574 rate=0.430/s
+progress 1540/2574 rate=0.430/s
+progress 1550/2574 rate=0.430/s
+progress 1560/2574 rate=0.431/s
+progress 1570/2574 rate=0.431/s
+progress 1580/2574 rate=0.431/s
+progress 1590/2574 rate=0.431/s
+progress 1600/2574 rate=0.431/s
+progress 1610/2574 rate=0.431/s
+progress 1620/2574 rate=0.431/s
+progress 1630/2574 rate=0.430/s
+progress 1640/2574 rate=0.430/s
+progress 1650/2574 rate=0.430/s
+progress 1660/2574 rate=0.430/s
+progress 1670/2574 rate=0.430/s
+progress 1680/2574 rate=0.430/s
+progress 1690/2574 rate=0.430/s
+progress 1700/2574 rate=0.430/s
+progress 1710/2574 rate=0.430/s
+progress 1720/2574 rate=0.431/s
+progress 1730/2574 rate=0.431/s
+progress 1740/2574 rate=0.431/s
+progress 1750/2574 rate=0.431/s
+progress 1760/2574 rate=0.431/s
+progress 1770/2574 rate=0.431/s
+progress 1780/2574 rate=0.430/s
+progress 1790/2574 rate=0.431/s
+progress 1800/2574 rate=0.431/s
+progress 1810/2574 rate=0.431/s
+progress 1820/2574 rate=0.431/s
+progress 1830/2574 rate=0.431/s
+progress 1840/2574 rate=0.432/s
+progress 1850/2574 rate=0.432/s
+progress 1860/2574 rate=0.432/s
+progress 1870/2574 rate=0.433/s
+progress 1880/2574 rate=0.433/s
+progress 1890/2574 rate=0.432/s
+progress 1900/2574 rate=0.432/s
+progress 1910/2574 rate=0.432/s
+progress 1920/2574 rate=0.433/s
+progress 1930/2574 rate=0.433/s
+progress 1940/2574 rate=0.432/s
+progress 1950/2574 rate=0.432/s
+progress 1960/2574 rate=0.432/s
+progress 1970/2574 rate=0.432/s
+progress 1980/2574 rate=0.432/s
+progress 1990/2574 rate=0.432/s
+progress 2000/2574 rate=0.432/s
+progress 2010/2574 rate=0.432/s
+progress 2020/2574 rate=0.431/s
+progress 2030/2574 rate=0.431/s
+progress 2040/2574 rate=0.430/s
+progress 2050/2574 rate=0.430/s
+progress 2060/2574 rate=0.430/s
+progress 2070/2574 rate=0.430/s
+progress 2080/2574 rate=0.430/s
+progress 2090/2574 rate=0.429/s
+progress 2100/2574 rate=0.429/s
+progress 2110/2574 rate=0.429/s
+progress 2120/2574 rate=0.429/s
+progress 2130/2574 rate=0.429/s
+progress 2140/2574 rate=0.429/s
+progress 2150/2574 rate=0.429/s
+progress 2160/2574 rate=0.429/s
+progress 2170/2574 rate=0.429/s
+progress 2180/2574 rate=0.429/s
+progress 2190/2574 rate=0.429/s
+progress 2200/2574 rate=0.429/s
+progress 2210/2574 rate=0.429/s
+progress 2220/2574 rate=0.429/s
+progress 2230/2574 rate=0.429/s
+progress 2240/2574 rate=0.429/s
+progress 2250/2574 rate=0.429/s
+progress 2260/2574 rate=0.429/s
+progress 2270/2574 rate=0.429/s
+progress 2280/2574 rate=0.429/s
+progress 2290/2574 rate=0.429/s
+progress 2300/2574 rate=0.429/s
+progress 2310/2574 rate=0.429/s
+progress 2320/2574 rate=0.429/s
+progress 2330/2574 rate=0.429/s
+progress 2340/2574 rate=0.429/s
+progress 2350/2574 rate=0.429/s
+progress 2360/2574 rate=0.429/s
+progress 2370/2574 rate=0.429/s
+progress 2380/2574 rate=0.429/s
+progress 2390/2574 rate=0.429/s
+progress 2400/2574 rate=0.430/s
+progress 2410/2574 rate=0.430/s
+progress 2420/2574 rate=0.430/s
+progress 2430/2574 rate=0.430/s
+progress 2440/2574 rate=0.430/s
+progress 2450/2574 rate=0.430/s
+progress 2460/2574 rate=0.431/s
+progress 2470/2574 rate=0.430/s
+progress 2480/2574 rate=0.430/s
+progress 2490/2574 rate=0.430/s
+progress 2500/2574 rate=0.430/s
+progress 2510/2574 rate=0.431/s
+progress 2520/2574 rate=0.431/s
+progress 2530/2574 rate=0.431/s
+progress 2540/2574 rate=0.431/s
+progress 2550/2574 rate=0.431/s
+progress 2560/2574 rate=0.431/s
+progress 2570/2574 rate=0.431/s
+DONE n=2574 elapsed=5974s
+mode=rgb_ir select=thermal total=137 todo=137
+
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/1184 [00:00<07:34,  2.61it/s]
+Loading weights:   0%|          | 2/1184 [00:00<08:30,  2.31it/s]
+Loading weights:   1%|          | 9/1184 [00:00<01:29, 13.08it/s]
+Loading weights:   2%|▏         | 24/1184 [00:01<00:34, 33.81it/s]
+Loading weights:   3%|▎         | 37/1184 [00:01<00:27, 42.06it/s]
+Loading weights:   5%|▌         | 63/1184 [00:01<00:13, 80.30it/s]
+Loading weights:   6%|▋         | 75/1184 [00:01<00:13, 83.33it/s]
+Loading weights:   7%|▋         | 87/1184 [00:01<00:12, 86.63it/s]
+Loading weights:   8%|▊         | 98/1184 [00:01<00:12, 84.15it/s]
+Loading weights:   9%|▉         | 108/1184 [00:02<00:13, 79.91it/s]
+Loading weights:  10%|▉         | 117/1184 [00:02<00:14, 75.82it/s]
+Loading weights:  11%|█         | 132/1184 [00:02<00:12, 84.45it/s]
+Loading weights:  12%|█▏        | 146/1184 [00:02<00:10, 94.92it/s]
+Loading weights:  13%|█▎        | 157/1184 [00:02<00:12, 84.95it/s]
+Loading weights:  14%|█▍        | 171/1184 [00:02<00:13, 75.19it/s]
+Loading weights:  17%|█▋        | 198/1184 [00:02<00:09, 100.18it/s]
+Loading weights:  18%|█▊        | 209/1184 [00:03<00:09, 97.65it/s] 
+Loading weights:  19%|█▉        | 222/1184 [00:03<00:09, 100.08it/s]
+Loading weights:  20%|█▉        | 236/1184 [00:03<00:10, 94.03it/s] 
+Loading weights:  21%|██▏       | 252/1184 [00:03<00:08, 103.61it/s]
+Loading weights:  22%|██▏       | 263/1184 [00:03<00:09, 97.63it/s] 
+Loading weights:  23%|██▎       | 278/1184 [00:03<00:08, 105.94it/s]
+Loading weights:  24%|██▍       | 289/1184 [00:03<00:08, 106.88it/s]
+Loading weights:  25%|██▌       | 300/1184 [00:03<00:08, 103.79it/s]
+Loading weights:  26%|██▋       | 311/1184 [00:04<00:11, 78.08it/s] 
+Loading weights:  28%|██▊       | 326/1184 [00:04<00:10, 79.52it/s]
+Loading weights:  29%|██▊       | 340/1184 [00:04<00:09, 85.63it/s]
+Loading weights:  30%|███       | 356/1184 [00:04<00:08, 93.06it/s]
+Loading weights:  31%|███       | 366/1184 [00:04<00:08, 94.30it/s]
+Loading weights:  32%|███▏      | 380/1184 [00:04<00:08, 89.92it/s]
+Loading weights:  33%|███▎      | 395/1184 [00:05<00:08, 91.91it/s]
+Loading weights:  35%|███▍      | 410/1184 [00:05<00:07, 97.30it/s]
+Loading weights:  35%|███▌      | 420/1184 [00:05<00:08, 93.93it/s]
+Loading weights:  36%|███▋      | 431/1184 [00:05<00:09, 82.97it/s]
+Loading weights:  38%|███▊      | 447/1184 [00:05<00:08, 89.99it/s]
+Loading weights:  39%|███▉      | 461/1184 [00:05<00:07, 90.85it/s]
+Loading weights:  40%|███▉      | 471/1184 [00:05<00:07, 90.96it/s]
+Loading weights:  41%|████      | 486/1184 [00:06<00:07, 89.38it/s]
+Loading weights:  42%|████▏     | 501/1184 [00:06<00:07, 93.81it/s]
+Loading weights:  43%|████▎     | 515/1184 [00:06<00:07, 94.22it/s]
+Loading weights:  44%|████▍     | 525/1184 [00:06<00:07, 85.77it/s]
+Loading weights:  46%|████▌     | 542/1184 [00:06<00:06, 101.78it/s]
+Loading weights:  47%|████▋     | 553/1184 [00:06<00:06, 96.00it/s] 
+Loading weights:  48%|████▊     | 568/1184 [00:06<00:06, 92.15it/s]
+Loading weights:  49%|████▉     | 578/1184 [00:07<00:06, 92.25it/s]
+Loading weights:  50%|████▉     | 590/1184 [00:07<00:07, 80.57it/s]
+Loading weights:  51%|█████▏    | 609/1184 [00:07<00:05, 102.50it/s]
+Loading weights:  52%|█████▏    | 621/1184 [00:07<00:07, 77.19it/s] 
+Loading weights:  55%|█████▍    | 646/1184 [00:07<00:05, 97.33it/s]
+Loading weights:  56%|█████▌    | 664/1184 [00:07<00:04, 107.72it/s]
+Loading weights:  57%|█████▋    | 676/1184 [00:08<00:05, 85.17it/s] 
+Loading weights:  59%|█████▉    | 698/1184 [00:08<00:04, 108.39it/s]
+Loading weights:  60%|██████    | 711/1184 [00:08<00:05, 85.74it/s] 
+Loading weights:  61%|██████▏   | 726/1184 [00:08<00:05, 89.93it/s]
+Loading weights:  62%|██████▏   | 737/1184 [00:08<00:04, 92.76it/s]
+Loading weights:  64%|██████▍   | 755/1184 [00:08<00:04, 106.60it/s]
+Loading weights:  65%|██████▍   | 768/1184 [00:09<00:03, 108.93it/s]
+Loading weights:  66%|██████▌   | 780/1184 [00:09<00:03, 103.61it/s]
+Loading weights:  67%|██████▋   | 791/1184 [00:09<00:05, 78.57it/s] 
+Loading weights:  68%|██████▊   | 803/1184 [00:09<00:04, 80.39it/s]
+Loading weights:  69%|██████▉   | 815/1184 [00:09<00:04, 83.67it/s]
+Loading weights:  71%|███████   | 835/1184 [00:09<00:03, 104.43it/s]
+Loading weights:  72%|███████▏  | 847/1184 [00:09<00:03, 93.29it/s] 
+Loading weights:  88%|████████▊ | 1037/1184 [00:10<00:00, 494.99it/s]
+Loading weights: 100%|██████████| 1184/1184 [00:10<00:00, 116.72it/s]
+progress 10/137 rate=0.272/s
+progress 20/137 rate=0.290/s
+progress 30/137 rate=0.312/s
+progress 40/137 rate=0.295/s
+progress 50/137 rate=0.292/s
+progress 60/137 rate=0.289/s
+progress 70/137 rate=0.287/s
+progress 80/137 rate=0.288/s
+progress 90/137 rate=0.286/s
+progress 100/137 rate=0.286/s
+progress 110/137 rate=0.284/s
+progress 120/137 rate=0.283/s
+progress 130/137 rate=0.282/s
+DONE n=137 elapsed=482s

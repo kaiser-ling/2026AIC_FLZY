@@ -1,0 +1,44 @@
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:12,  1.03it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:10,  1.09it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.13it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.15it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.17it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.21it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.23it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.24it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.25it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.26it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.26it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.27it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.42it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.26it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "real_acc_05": 0.8172043010752689,
+  "real_mean_iou": 0.6987491564672731,
+  "real_valid_rate": 1.0,
+  "sequence_macro_acc_05": 0.8410416666666667,
+  "sequence_macro_mean_iou": 0.7271660376743068,
+  "image_macro_acc_05": 0.8434108527131783,
+  "image_macro_mean_iou": 0.7293938624078169,
+  "small_acc_05": 0.75,
+  "medium_acc_05": 0.875,
+  "large_acc_05": 1.0,
+  "small_count": 52,
+  "medium_count": 32,
+  "large_count": 9,
+  "mosaic_acc_05": 0.0,
+  "mosaic_mean_iou": 0.0,
+  "mosaic_collapse_rate": 0.0,
+  "selection_score": 0.5720430107526882,
+  "robust_score": 0.6919096102150538,
+  "multitarget_score": 0.8434229416729182,
+  "peak_memory_gib": 65.21433687210083,
+  "model_path": "/root/autodl-tmp/AIC_QWENVL/models/Qwen3-VL-32B-Instruct",
+  "split_path": "/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset/queries/sequence_split_multi_v1.json",
+  "eval_samples": 93,
+  "mosaic_eval_pairs": 0
+}
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:12,  1.02it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:10,  1.10it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.14it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.15it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.17it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.20it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.22it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.23it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.24it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.25it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.25it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.26it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.27it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.40it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.25it/s]
+stage=eval records=808 train=715 val=93 train_adapters=['query'] trainable_params=1634304 total_steps=90
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"image_macro_acc_05": 0.8434108527131783, "image_macro_mean_iou": 0.7355816411981029, "large_acc_05": 1.0, "large_count": 9, "medium_acc_05": 0.875, "medium_count": 32, "mosaic_acc_05": 0.0, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.0, "multitarget_score": 0.8434229416729182, "real_acc_05": 0.8172043010752689, "real_mean_iou": 0.7027231865753891, "real_valid_rate": 1.0, "robust_score": 0.6919096102150538, "selection_score": 0.5720430107526882, "sequence_macro_acc_05": 0.8410416666666667, "sequence_macro_mean_iou": 0.7340071995732818, "small_acc_05": 0.75, "small_count": 52}
+done stage=eval adapters=['query'] best_score=0.572043
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:12,  1.01it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:11,  1.08it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.11it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.14it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.15it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.18it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:05,  1.20it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.21it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.22it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.23it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.23it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.24it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.36it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.22it/s]
+stage=eval records=808 train=715 val=93 train_adapters=['query'] trainable_params=6553600 total_steps=90
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"image_macro_acc_05": 0.8569767441860465, "image_macro_mean_iou": 0.7556319841263455, "large_acc_05": 1.0, "large_count": 9, "medium_acc_05": 0.875, "medium_count": 32, "mosaic_acc_05": 0.0, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.0, "multitarget_score": 0.8589905415055685, "real_acc_05": 0.8387096774193549, "real_mean_iou": 0.7148051657880059, "real_valid_rate": 1.0, "robust_score": 0.702773185483871, "selection_score": 0.5870967741935483, "sequence_macro_acc_05": 0.8556250000000001, "sequence_macro_mean_iou": 0.7566622998187664, "small_acc_05": 0.7884615384615384, "small_count": 52}
+done stage=eval adapters=['query'] best_score=0.587097
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:12,  1.04it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:10,  1.10it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.15it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.18it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.19it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.22it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.24it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.24it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:03,  1.25it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.26it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.27it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.27it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.41it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.26it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=6553600 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"image_macro_acc_05": 0.8582278481012658, "image_macro_mean_iou": 0.7857411925765421, "large_acc_05": 0.9814814814814815, "large_count": 54, "medium_acc_05": 0.9098360655737705, "medium_count": 122, "mosaic_acc_05": 0.0, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.0, "multitarget_score": 0.8653680755131814, "real_acc_05": 0.8582278481012658, "real_mean_iou": 0.7857411925765421, "real_valid_rate": 1.0, "robust_score": 0.7049927918424754, "selection_score": 0.6007594936708861, "sequence_macro_acc_05": 0.8580555555555556, "sequence_macro_mean_iou": 0.784205374142274, "small_acc_05": 0.7990867579908676, "small_count": 219}
+done stage=eval adapters=['query'] best_score=0.600759
+ALL_MULTITARGET_JOINT_EVAL_DONE

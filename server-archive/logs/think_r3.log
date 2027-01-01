@@ -1,0 +1,13 @@
+[2026-10-26T20:41:13+08:00] waiting for init chain
+[2026-10-27T00:17:20+08:00]   gpu_clean used=0MiB
+[2026-10-27T00:17:20+08:00] THINK1 base thinking on finals hard set (temp 0.6, 1 answer)
+[2026-10-27T01:01:54+08:00]   gpu_clean used=0MiB
+[2026-10-27T01:01:54+08:00] THINK2 base thinking pass@9 on 300 subset (main + 8 samples)
+[2026-10-27T02:00:22+08:00]   gpu_clean used=0MiB
+[2026-10-27T02:00:22+08:00] THINK3 base non-thinking reference on hard set (vLLM greedy)
+[2026-10-27T02:10:35+08:00]   gpu_clean used=0MiB
+[2026-10-27T02:10:35+08:00] TRAIN build r3_train
+{'F:base': 4927, 'F:os': 1667, 'F:src=A': 640, 'F:src=B': 869, 'F:src=M': 158, 'F:src=e': 3260, 'I:base': 8333, 'I:os': 2827, 'I:src=A': 1201, 'I:src=B': 1498, 'I:src=M': 128, 'I:src=e': 5506, 'S:base': 4912, 'S:os': 4912, 'S:src=A': 684, 'S:src=B': 940, 'S:src=M': 152, 'S:src=e': 3136}
+records=27578 images=8025
+[2026-10-27T02:10:36+08:00] TRAIN r3 (from base, 808 fold0 646 train / 162 val, 1 epoch)
+[2026-10-27T07:54:08+08:00] ALL DONE

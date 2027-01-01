@@ -1,0 +1,11 @@
+import json
+d = json.load(open('/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-8b-depth-lora-v1/sequence_split.json'))
+j = json.load(open('/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-8b-qid-joint-v1/sequence_split.json'))
+dv = set(d.get('val_ids', d.get('val', [])))
+jv = set(j.get('val_ids', j.get('val', [])))
+print('depth val count:', len(dv))
+print('joint val count:', len(jv))
+print('overlap:', len(dv & jv))
+print('depth only:', len(dv - jv))
+print('joint only:', len(jv - dv))
+print('same split:', dv == jv)

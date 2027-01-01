@@ -1,0 +1,154 @@
+v7 total=9555 done=0 pending=9555
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:17,  1.33s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:15,  1.30s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:14,  1.30s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:05<00:12,  1.30s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:06<00:11,  1.29s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:10,  1.28s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:09<00:08,  1.28s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:10<00:07,  1.27s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:11<00:06,  1.27s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:12<00:05,  1.27s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:14<00:03,  1.28s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:15<00:02,  1.28s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:16<00:01,  1.28s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.16s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:17<00:00,  1.25s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[64/9555] rate=0.269q/s eta=588.0min parse_fail=0 peak=65.3GiB
+[128/9555] rate=0.277q/s eta=566.7min parse_fail=0 peak=65.3GiB
+[192/9555] rate=0.285q/s eta=546.8min parse_fail=0 peak=65.3GiB
+[256/9555] rate=0.290q/s eta=534.3min parse_fail=0 peak=65.3GiB
+[320/9555] rate=0.293q/s eta=525.4min parse_fail=0 peak=65.3GiB
+[384/9555] rate=0.290q/s eta=526.3min parse_fail=0 peak=65.3GiB
+[448/9555] rate=0.288q/s eta=526.5min parse_fail=0 peak=65.3GiB
+[512/9555] rate=0.285q/s eta=527.9min parse_fail=0 peak=65.3GiB
+[576/9555] rate=0.284q/s eta=527.1min parse_fail=0 peak=65.3GiB
+[640/9555] rate=0.286q/s eta=520.0min parse_fail=0 peak=65.3GiB
+[704/9555] rate=0.287q/s eta=513.2min parse_fail=0 peak=65.3GiB
+[768/9555] rate=0.289q/s eta=507.0min parse_fail=0 peak=65.3GiB
+[832/9555] rate=0.290q/s eta=501.4min parse_fail=0 peak=65.3GiB
+[896/9555] rate=0.291q/s eta=496.0min parse_fail=0 peak=65.3GiB
+[960/9555] rate=0.292q/s eta=490.6min parse_fail=0 peak=65.3GiB
+[1024/9555] rate=0.293q/s eta=485.6min parse_fail=0 peak=65.3GiB
+[1088/9555] rate=0.293q/s eta=481.4min parse_fail=0 peak=65.3GiB
+[1152/9555] rate=0.293q/s eta=478.8min parse_fail=0 peak=65.3GiB
+[1216/9555] rate=0.292q/s eta=475.8min parse_fail=0 peak=65.3GiB
+[1280/9555] rate=0.291q/s eta=473.8min parse_fail=0 peak=65.3GiB
+[1344/9555] rate=0.290q/s eta=471.3min parse_fail=0 peak=65.3GiB
+[1408/9555] rate=0.291q/s eta=466.6min parse_fail=0 peak=65.3GiB
+[1472/9555] rate=0.292q/s eta=461.9min parse_fail=0 peak=65.3GiB
+[1536/9555] rate=0.292q/s eta=457.3min parse_fail=0 peak=65.3GiB
+[1600/9555] rate=0.293q/s eta=452.9min parse_fail=0 peak=65.3GiB
+[1664/9555] rate=0.293q/s eta=448.5min parse_fail=0 peak=65.3GiB
+[1728/9555] rate=0.294q/s eta=444.1min parse_fail=0 peak=65.3GiB
+[1792/9555] rate=0.294q/s eta=439.7min parse_fail=0 peak=65.3GiB
+[1856/9555] rate=0.295q/s eta=435.5min parse_fail=0 peak=65.3GiB
+[1920/9555] rate=0.295q/s eta=431.2min parse_fail=0 peak=65.3GiB
+[1984/9555] rate=0.295q/s eta=427.1min parse_fail=0 peak=65.3GiB
+[2048/9555] rate=0.296q/s eta=423.1min parse_fail=0 peak=65.3GiB
+[2112/9555] rate=0.296q/s eta=419.0min parse_fail=0 peak=65.3GiB
+[2176/9555] rate=0.296q/s eta=415.0min parse_fail=0 peak=65.3GiB
+[2240/9555] rate=0.297q/s eta=411.0min parse_fail=0 peak=65.3GiB
+[2304/9555] rate=0.297q/s eta=407.0min parse_fail=0 peak=65.3GiB
+[2368/9555] rate=0.297q/s eta=403.0min parse_fail=0 peak=65.3GiB
+[2432/9555] rate=0.297q/s eta=399.1min parse_fail=0 peak=65.3GiB
+[2496/9555] rate=0.297q/s eta=395.7min parse_fail=0 peak=65.3GiB
+[2560/9555] rate=0.297q/s eta=392.8min parse_fail=0 peak=65.3GiB
+[2624/9555] rate=0.297q/s eta=389.1min parse_fail=0 peak=65.3GiB
+[2688/9555] rate=0.297q/s eta=385.3min parse_fail=0 peak=65.3GiB
+[2752/9555] rate=0.297q/s eta=381.4min parse_fail=0 peak=65.3GiB
+[2816/9555] rate=0.297q/s eta=377.6min parse_fail=0 peak=65.3GiB
+[2880/9555] rate=0.298q/s eta=373.8min parse_fail=0 peak=65.3GiB
+[2944/9555] rate=0.298q/s eta=370.0min parse_fail=0 peak=65.3GiB
+[3008/9555] rate=0.301q/s eta=362.3min parse_fail=0 peak=65.3GiB
+[3072/9555] rate=0.305q/s eta=354.2min parse_fail=1 peak=65.3GiB
+[3136/9555] rate=0.308q/s eta=347.5min parse_fail=1 peak=65.3GiB
+[3200/9555] rate=0.308q/s eta=344.2min parse_fail=1 peak=65.3GiB
+[3264/9555] rate=0.307q/s eta=341.3min parse_fail=1 peak=65.3GiB
+[3328/9555] rate=0.307q/s eta=338.3min parse_fail=1 peak=65.3GiB
+[3392/9555] rate=0.306q/s eta=335.4min parse_fail=1 peak=65.3GiB
+[3456/9555] rate=0.306q/s eta=332.6min parse_fail=1 peak=65.3GiB
+[3520/9555] rate=0.306q/s eta=329.1min parse_fail=1 peak=65.3GiB
+[3584/9555] rate=0.305q/s eta=326.0min parse_fail=1 peak=65.3GiB
+[3648/9555] rate=0.305q/s eta=323.2min parse_fail=1 peak=65.3GiB
+[3712/9555] rate=0.304q/s eta=320.2min parse_fail=1 peak=65.3GiB
+[3776/9555] rate=0.304q/s eta=317.2min parse_fail=1 peak=65.3GiB
+[3840/9555] rate=0.303q/s eta=313.9min parse_fail=1 peak=65.3GiB
+[3904/9555] rate=0.304q/s eta=310.3min parse_fail=1 peak=65.3GiB
+[3968/9555] rate=0.304q/s eta=306.8min parse_fail=1 peak=65.3GiB
+[4032/9555] rate=0.303q/s eta=303.4min parse_fail=1 peak=65.3GiB
+[4096/9555] rate=0.303q/s eta=300.1min parse_fail=1 peak=65.3GiB
+[4160/9555] rate=0.303q/s eta=297.1min parse_fail=1 peak=65.3GiB
+[4224/9555] rate=0.302q/s eta=294.0min parse_fail=1 peak=65.3GiB
+[4288/9555] rate=0.302q/s eta=290.9min parse_fail=1 peak=65.3GiB
+[4352/9555] rate=0.302q/s eta=287.5min parse_fail=1 peak=65.3GiB
+[4416/9555] rate=0.301q/s eta=284.1min parse_fail=1 peak=65.3GiB
+[4480/9555] rate=0.301q/s eta=280.7min parse_fail=1 peak=65.3GiB
+[4544/9555] rate=0.301q/s eta=277.1min parse_fail=1 peak=65.3GiB
+[4608/9555] rate=0.301q/s eta=273.5min parse_fail=1 peak=65.3GiB
+[4672/9555] rate=0.301q/s eta=270.0min parse_fail=1 peak=65.3GiB
+[4736/9555] rate=0.302q/s eta=266.4min parse_fail=1 peak=65.3GiB
+[4800/9555] rate=0.302q/s eta=262.8min parse_fail=1 peak=65.3GiB
+[4864/9555] rate=0.302q/s eta=259.3min parse_fail=1 peak=65.3GiB
+[4928/9555] rate=0.302q/s eta=255.7min parse_fail=1 peak=65.3GiB
+[4992/9555] rate=0.302q/s eta=252.1min parse_fail=1 peak=65.3GiB
+[5056/9555] rate=0.302q/s eta=248.6min parse_fail=1 peak=65.3GiB
+[5120/9555] rate=0.302q/s eta=245.0min parse_fail=1 peak=65.3GiB
+[5184/9555] rate=0.302q/s eta=241.5min parse_fail=1 peak=65.3GiB
+[5248/9555] rate=0.302q/s eta=238.0min parse_fail=1 peak=65.3GiB
+[5312/9555] rate=0.302q/s eta=234.4min parse_fail=1 peak=65.3GiB
+[5376/9555] rate=0.302q/s eta=230.9min parse_fail=1 peak=65.3GiB
+[5440/9555] rate=0.302q/s eta=227.3min parse_fail=1 peak=65.3GiB
+[5504/9555] rate=0.302q/s eta=223.7min parse_fail=1 peak=65.3GiB
+[5568/9555] rate=0.302q/s eta=220.3min parse_fail=1 peak=65.3GiB
+[5632/9555] rate=0.301q/s eta=217.0min parse_fail=1 peak=65.3GiB
+[5696/9555] rate=0.301q/s eta=213.5min parse_fail=1 peak=65.3GiB
+[5760/9555] rate=0.301q/s eta=210.2min parse_fail=1 peak=65.3GiB
+[5824/9555] rate=0.301q/s eta=206.8min parse_fail=1 peak=65.3GiB
+[5888/9555] rate=0.301q/s eta=203.2min parse_fail=1 peak=65.3GiB
+[5952/9555] rate=0.301q/s eta=199.6min parse_fail=1 peak=65.3GiB
+[6016/9555] rate=0.301q/s eta=196.0min parse_fail=1 peak=65.3GiB
+[6080/9555] rate=0.301q/s eta=192.5min parse_fail=1 peak=65.3GiB
+[6144/9555] rate=0.301q/s eta=188.9min parse_fail=1 peak=65.3GiB
+[6208/9555] rate=0.301q/s eta=185.3min parse_fail=1 peak=65.3GiB
+[6272/9555] rate=0.301q/s eta=181.8min parse_fail=1 peak=65.3GiB
+[6336/9555] rate=0.301q/s eta=178.2min parse_fail=1 peak=65.3GiB
+[6400/9555] rate=0.301q/s eta=174.7min parse_fail=1 peak=65.3GiB
+[6464/9555] rate=0.301q/s eta=171.2min parse_fail=1 peak=65.3GiB
+[6528/9555] rate=0.301q/s eta=167.7min parse_fail=1 peak=65.3GiB
+[6592/9555] rate=0.301q/s eta=164.1min parse_fail=1 peak=65.3GiB
+[6656/9555] rate=0.301q/s eta=160.6min parse_fail=1 peak=65.3GiB
+[6720/9555] rate=0.301q/s eta=157.0min parse_fail=1 peak=65.3GiB
+[6784/9555] rate=0.301q/s eta=153.5min parse_fail=1 peak=65.3GiB
+[6848/9555] rate=0.301q/s eta=149.9min parse_fail=1 peak=65.3GiB
+[6912/9555] rate=0.301q/s eta=146.4min parse_fail=1 peak=65.3GiB
+[6976/9555] rate=0.301q/s eta=142.8min parse_fail=1 peak=65.3GiB
+[7040/9555] rate=0.301q/s eta=139.3min parse_fail=1 peak=65.3GiB
+[7104/9555] rate=0.301q/s eta=135.7min parse_fail=1 peak=65.3GiB
+[7168/9555] rate=0.301q/s eta=132.1min parse_fail=1 peak=65.3GiB
+[7232/9555] rate=0.301q/s eta=128.6min parse_fail=1 peak=65.3GiB
+[7296/9555] rate=0.301q/s eta=125.0min parse_fail=1 peak=65.3GiB
+[7360/9555] rate=0.301q/s eta=121.5min parse_fail=1 peak=65.3GiB
+[7424/9555] rate=0.301q/s eta=117.9min parse_fail=1 peak=65.3GiB
+[7488/9555] rate=0.301q/s eta=114.4min parse_fail=1 peak=65.3GiB
+[7552/9555] rate=0.301q/s eta=110.8min parse_fail=1 peak=65.3GiB
+[7616/9555] rate=0.301q/s eta=107.3min parse_fail=1 peak=65.3GiB
+[7680/9555] rate=0.301q/s eta=103.7min parse_fail=1 peak=65.3GiB
+[7744/9555] rate=0.301q/s eta=100.2min parse_fail=1 peak=65.3GiB
+[7808/9555] rate=0.301q/s eta=96.6min parse_fail=1 peak=65.3GiB
+[7872/9555] rate=0.301q/s eta=93.1min parse_fail=1 peak=65.3GiB
+[7936/9555] rate=0.301q/s eta=89.5min parse_fail=1 peak=65.3GiB
+[8000/9555] rate=0.301q/s eta=86.0min parse_fail=1 peak=65.3GiB
+[8064/9555] rate=0.302q/s eta=82.4min parse_fail=1 peak=65.3GiB
+[8128/9555] rate=0.302q/s eta=78.9min parse_fail=1 peak=65.3GiB
+[8192/9555] rate=0.302q/s eta=75.3min parse_fail=1 peak=65.3GiB
+[8256/9555] rate=0.301q/s eta=71.8min parse_fail=1 peak=65.3GiB
+[8320/9555] rate=0.301q/s eta=68.4min parse_fail=1 peak=65.3GiB
+[8384/9555] rate=0.301q/s eta=64.9min parse_fail=1 peak=65.3GiB
+[8448/9555] rate=0.301q/s eta=61.4min parse_fail=1 peak=65.3GiB
+[8512/9555] rate=0.300q/s eta=57.9min parse_fail=1 peak=65.3GiB
+[8576/9555] rate=0.300q/s eta=54.4min parse_fail=1 peak=65.3GiB
+[8640/9555] rate=0.300q/s eta=50.8min parse_fail=1 peak=65.3GiB
+[8704/9555] rate=0.300q/s eta=47.3min parse_fail=1 peak=65.3GiB
+[8768/9555] rate=0.300q/s eta=43.8min parse_fail=1 peak=65.3GiB
+[8832/9555] rate=0.299q/s eta=40.2min parse_fail=1 peak=65.3GiB
+[8896/9555] rate=0.299q/s eta=36.7min parse_fail=1 peak=65.3GiB
+[8960/9555] rate=0.299q/s eta=33.1min parse_fail=1 peak=65.3GiB
+[9024/9555] rate=0.299q/s eta=29.6min parse_fail=1 peak=65.3GiB
+[9088/9555] rate=0.299q/s eta=26.0min parse_fail=1 peak=65.3GiB
+[9152/9555] rate=0.299q/s eta=22.4min parse_fail=1 peak=65.3GiB
+[9216/9555] rate=0.299q/s eta=18.9min parse_fail=1 peak=65.3GiB
+[9280/9555] rate=0.299q/s eta=15.3min parse_fail=1 peak=65.3GiB
+[9344/9555] rate=0.299q/s eta=11.7min parse_fail=1 peak=65.3GiB
+[9408/9555] rate=0.299q/s eta=8.2min parse_fail=1 peak=65.3GiB
+[9472/9555] rate=0.299q/s eta=4.6min parse_fail=1 peak=65.3GiB
+[9536/9555] rate=0.299q/s eta=1.1min parse_fail=1 peak=65.3GiB
+[9555/9555] rate=0.299q/s eta=0.0min parse_fail=1 peak=65.3GiB
+DONE processed=9555 parse_failures=1

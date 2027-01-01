@@ -1,0 +1,10 @@
+[2026-10-27T14:00:10+08:00]   gpu_clean used=0MiB
+[2026-10-27T14:00:10+08:00] finals infer ckpt-1045
+[2026-10-27T14:30:01+08:00]   gpu_clean used=0MiB
+[2026-10-27T14:30:01+08:00] finals infer ckpt-900
+[2026-10-27T14:59:58+08:00]   gpu_clean used=0MiB
+[2026-10-27T14:59:58+08:00] finals infer ckpt-600
+[2026-10-27T15:30:16+08:00]   gpu_clean used=0MiB
+[2026-10-27T15:30:16+08:00] finals infer ckpt-300
+[2026-10-27T16:01:03+08:00]   gpu_clean used=0MiB
+[2026-10-27T16:01:03+08:00] R3 EVAL DONE

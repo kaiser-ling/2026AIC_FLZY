@@ -1,0 +1,31 @@
+=== Run 1: Query + IR + Depth (repeat joint initial) ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.32s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.30s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.32s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.11s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.18s/it]
+stage=eval records=3903 train=3508 val=395 train_adapters=['depth', 'ir', 'query'] trainable_params=1053696 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6489537345862606, "real_acc_05": 0.875, "real_mean_iou": 0.7764541160721062, "real_valid_rate": 1.0, "selection_score": 0.8674999999999999}
+done stage=eval adapters=['depth', 'ir', 'query'] best_score=0.867500
+=== Run 2: Query + IR + Depth (same config, test determinism) ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.22s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.21s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.22s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.03s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.10s/it]
+stage=eval records=3903 train=3508 val=395 train_adapters=['depth', 'ir', 'query'] trainable_params=1053696 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6489537345862606, "real_acc_05": 0.875, "real_mean_iou": 0.7764541160721062, "real_valid_rate": 1.0, "selection_score": 0.8674999999999999}
+done stage=eval adapters=['depth', 'ir', 'query'] best_score=0.867500
+=== Run 3: Query + Depth (no IR) ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.01it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.02it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['depth', 'query'] trainable_params=777216 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6505024042442, "real_acc_05": 0.875, "real_mean_iou": 0.775292257593512, "real_valid_rate": 1.0, "selection_score": 0.8674999999999999}
+done stage=eval adapters=['depth', 'query'] best_score=0.867500
+=== Run 4: Query only (baseline) ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.00s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.01it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.01s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.09it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=638976 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.8, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.648346920477975, "real_acc_05": 0.875, "real_mean_iou": 0.7771501546062136, "real_valid_rate": 1.0, "selection_score": 0.8524999999999999}
+done stage=eval adapters=['query'] best_score=0.852500
+=== Run 5: Query + IR + Depth (200 samples, reduce noise) ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.01it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.02it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['depth', 'ir', 'query'] trainable_params=1053696 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.775, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6986192567064964, "real_acc_05": 0.82, "real_mean_iou": 0.7550085889598749, "real_valid_rate": 1.0, "selection_score": 0.8065}
+done stage=eval adapters=['depth', 'ir', 'query'] best_score=0.806500
+ALL_DONE

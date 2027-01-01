@@ -1,0 +1,3 @@
+#!/bin/bash
+/root/autodl-tmp/AIC_QWENVL/runtime35/bin/python /root/autodl-tmp/AIC_QWENVL/p0/src/run_local_qwen35.py --data-root /root/autodl-tmp/AIC_QWENVL/data/finals --queries queries/queries.json --prompt-variant fewshot_rgb --exemplar-queries /root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset/queries/queries.json --exemplar-fullres --exemplar-count 3 --output /root/autodl-tmp/AIC_QWENVL/output/local_qwen35_finals5690_fewshot_fullres.jsonl >> /root/autodl-tmp/AIC_QWENVL/logs/infer_finals_fewshot.log 2>&1
+echo done_finals_fewshot >> /root/autodl-tmp/AIC_QWENVL/logs/fewshot_s.log

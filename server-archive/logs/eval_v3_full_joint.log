@@ -1,0 +1,28 @@
+name=v3_full_new93 prompt_variant=full total=93 completed=0 pending=93
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:09,  1.31it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:08,  1.38it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.21it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.21it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.23it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:06,  1.24it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.23it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:05,  1.20it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.16it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.11it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.07it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.06it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.16it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+v3_full_new93 [25/93] rate=0.274q/s acc_05=0.8000 valid=1.0000
+v3_full_new93 [50/93] rate=0.276q/s acc_05=0.8800 valid=1.0000
+v3_full_new93 [75/93] rate=0.276q/s acc_05=0.8133 valid=1.0000
+v3_full_new93 [93/93] rate=0.276q/s acc_05=0.8387 valid=1.0000
+DONE name=v3_full_new93 total=93 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/v3_full_new93.jsonl
+name=v3_full_old395 prompt_variant=full total=395 completed=0 pending=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:09,  1.34it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:08,  1.39it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.21it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.22it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:03<00:07,  1.24it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:06,  1.25it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.23it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.20it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.16it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.11it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.07it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.06it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.17it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+v3_full_old395 [25/395] rate=0.274q/s acc_05=0.9200 valid=1.0000
+v3_full_old395 [50/395] rate=0.275q/s acc_05=0.8200 valid=1.0000
+v3_full_old395 [75/395] rate=0.276q/s acc_05=0.8800 valid=1.0000
+v3_full_old395 [100/395] rate=0.276q/s acc_05=0.9100 valid=1.0000
+v3_full_old395 [125/395] rate=0.276q/s acc_05=0.9280 valid=1.0000
+v3_full_old395 [150/395] rate=0.277q/s acc_05=0.9400 valid=1.0000
+v3_full_old395 [175/395] rate=0.277q/s acc_05=0.9486 valid=1.0000
+v3_full_old395 [200/395] rate=0.277q/s acc_05=0.9250 valid=1.0000
+v3_full_old395 [225/395] rate=0.277q/s acc_05=0.9333 valid=1.0000
+v3_full_old395 [250/395] rate=0.278q/s acc_05=0.9400 valid=1.0000
+v3_full_old395 [275/395] rate=0.278q/s acc_05=0.9091 valid=1.0000
+v3_full_old395 [300/395] rate=0.278q/s acc_05=0.8933 valid=1.0000
+v3_full_old395 [325/395] rate=0.278q/s acc_05=0.8615 valid=1.0000
+v3_full_old395 [350/395] rate=0.278q/s acc_05=0.8686 valid=1.0000
+v3_full_old395 [375/395] rate=0.278q/s acc_05=0.8773 valid=1.0000
+v3_full_old395 [395/395] rate=0.278q/s acc_05=0.8684 valid=1.0000
+DONE name=v3_full_old395 total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/v3_full_old395.jsonl

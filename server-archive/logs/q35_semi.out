@@ -1,0 +1,10 @@
+[2026-10-29T22:23:58+08:00] waiting for q36 chain PID=210839
+[2026-10-29T22:28:28+08:00] q36 chain done:
+[2026-10-29T22:07:22+08:00]   gpu_clean used=0MiB
+[2026-10-29T22:07:22+08:00] EVAL finals q36 base (greedy, 96 tok) -> finals_q36_base.jsonl
+[2026-10-29T22:28:12+08:00]   finals rows=5690
+[2026-10-29T22:28:12+08:00] ALL DONE
+[2026-10-29T22:28:34+08:00]   gpu_clean used=0MiB
+[2026-10-29T22:28:34+08:00] EVAL semifinal q35 base (greedy, 96 tok) -> semi_q35_base.jsonl
+[2026-10-29T22:56:39+08:00]   semifinal rows=5691
+[2026-10-29T22:56:39+08:00] ALL DONE

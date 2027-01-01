@@ -1,0 +1,5 @@
+[Sat Oct  3 22:00:21 CST 2026] crop st2 start
+[Sat Oct  3 23:28:53 CST 2026] relaunch after reboot
+[Sat Oct  3 23:28:53 CST 2026] crop st2 start
+[Sat Oct  3 23:45:35 CST 2026] crop st2 done rc=0; crop base2 start
+[Sun Oct  4 00:44:31 CST 2026] crop base2 done rc=0; ab5 all done

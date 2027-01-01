@@ -1,0 +1,80 @@
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:15,  1.23s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:14,  1.20s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:13,  1.19s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:11,  1.19s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:05<00:10,  1.19s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:07<00:09,  1.18s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:08<00:08,  1.19s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:09<00:07,  1.18s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:10<00:05,  1.18s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:11<00:04,  1.18s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:13<00:03,  1.18s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:14<00:02,  1.18s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:15<00:01,  1.18s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:19<00:00,  2.01s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:19<00:00,  1.38s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+base32 [25/395] rate=0.262q/s acc_05=0.9200 valid=1.0000
+base32 [50/395] rate=0.259q/s acc_05=0.8000 valid=1.0000
+base32 [75/395] rate=0.260q/s acc_05=0.8667 valid=1.0000
+base32 [100/395] rate=0.260q/s acc_05=0.9000 valid=1.0000
+base32 [125/395] rate=0.260q/s acc_05=0.9200 valid=1.0000
+base32 [150/395] rate=0.260q/s acc_05=0.9333 valid=1.0000
+base32 [175/395] rate=0.260q/s acc_05=0.9314 valid=1.0000
+base32 [200/395] rate=0.261q/s acc_05=0.9100 valid=1.0000
+base32 [225/395] rate=0.261q/s acc_05=0.9156 valid=1.0000
+base32 [250/395] rate=0.261q/s acc_05=0.9240 valid=1.0000
+base32 [275/395] rate=0.261q/s acc_05=0.8945 valid=1.0000
+base32 [300/395] rate=0.261q/s acc_05=0.8767 valid=1.0000
+base32 [325/395] rate=0.262q/s acc_05=0.8338 valid=1.0000
+base32 [350/395] rate=0.262q/s acc_05=0.8400 valid=1.0000
+base32 [375/395] rate=0.262q/s acc_05=0.8507 valid=1.0000
+base32 [395/395] rate=0.261q/s acc_05=0.8329 valid=1.0000
+DONE name=base32 total=395 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample_32b/base32.jsonl
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:13,  1.00s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:11,  1.01it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:10,  1.02it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:09,  1.03it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:08,  1.04it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:07,  1.04it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:06,  1.04it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:07<00:05,  1.04it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:08<00:04,  1.04it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:09<00:03,  1.03it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:10<00:02,  1.03it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:11<00:01,  1.03it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:12<00:00,  1.03it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:13<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:13<00:00,  1.05it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+stage1 [25/395] rate=0.287q/s acc_05=0.9200 valid=1.0000
+stage1 [50/395] rate=0.286q/s acc_05=0.8000 valid=1.0000
+stage1 [75/395] rate=0.286q/s acc_05=0.8667 valid=1.0000
+stage1 [100/395] rate=0.286q/s acc_05=0.8900 valid=1.0000
+stage1 [125/395] rate=0.286q/s acc_05=0.9120 valid=1.0000
+stage1 [150/395] rate=0.286q/s acc_05=0.9267 valid=1.0000
+stage1 [175/395] rate=0.287q/s acc_05=0.9371 valid=1.0000
+stage1 [200/395] rate=0.287q/s acc_05=0.9200 valid=1.0000
+stage1 [225/395] rate=0.287q/s acc_05=0.9200 valid=1.0000
+stage1 [250/395] rate=0.287q/s acc_05=0.9240 valid=1.0000
+stage1 [275/395] rate=0.287q/s acc_05=0.8945 valid=1.0000
+stage1 [300/395] rate=0.288q/s acc_05=0.8833 valid=1.0000
+stage1 [325/395] rate=0.288q/s acc_05=0.8708 valid=1.0000
+stage1 [350/395] rate=0.288q/s acc_05=0.8800 valid=1.0000
+stage1 [375/395] rate=0.288q/s acc_05=0.8880 valid=1.0000
+stage1 [395/395] rate=0.289q/s acc_05=0.8785 valid=1.0000
+DONE name=stage1 total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample_32b/stage1.jsonl
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:13,  1.03s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.01s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:11,  1.01s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:10,  1.00s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:08,  1.01it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:07,  1.01it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:06,  1.01it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:07<00:05,  1.00it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:08<00:04,  1.00it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:10<00:04,  1.01s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:10<00:02,  1.00it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:11<00:01,  1.01it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:12<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:13<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:13<00:00,  1.03it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+stage2 [25/395] rate=0.285q/s acc_05=0.9200 valid=1.0000
+stage2 [50/395] rate=0.286q/s acc_05=0.8200 valid=1.0000
+stage2 [75/395] rate=0.286q/s acc_05=0.8800 valid=1.0000
+stage2 [100/395] rate=0.286q/s acc_05=0.9000 valid=1.0000
+stage2 [125/395] rate=0.286q/s acc_05=0.9200 valid=1.0000
+stage2 [150/395] rate=0.286q/s acc_05=0.9333 valid=1.0000
+stage2 [175/395] rate=0.287q/s acc_05=0.9429 valid=1.0000
+stage2 [200/395] rate=0.288q/s acc_05=0.9250 valid=1.0000
+stage2 [225/395] rate=0.288q/s acc_05=0.9244 valid=1.0000
+stage2 [250/395] rate=0.289q/s acc_05=0.9280 valid=1.0000
+stage2 [275/395] rate=0.289q/s acc_05=0.8982 valid=1.0000
+stage2 [300/395] rate=0.289q/s acc_05=0.8867 valid=1.0000
+stage2 [325/395] rate=0.289q/s acc_05=0.8738 valid=1.0000
+stage2 [350/395] rate=0.290q/s acc_05=0.8829 valid=1.0000
+stage2 [375/395] rate=0.290q/s acc_05=0.8907 valid=1.0000
+stage2 [395/395] rate=0.289q/s acc_05=0.8810 valid=1.0000
+DONE name=stage2 total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample_32b/stage2.jsonl
+{
+  "base32": {
+    "count": 395,
+    "acc_05": 0.8329113924050633,
+    "mean_iou": 0.7428974646632804,
+    "valid_rate": 1.0
+  },
+  "stage1": {
+    "count": 395,
+    "acc_05": 0.8784810126582279,
+    "mean_iou": 0.8137551797090784,
+    "valid_rate": 1.0
+  },
+  "stage2": {
+    "count": 395,
+    "acc_05": 0.8810126582278481,
+    "mean_iou": 0.8143213239826078,
+    "valid_rate": 1.0
+  }
+}
+stage1: mean_delta=0.070858 rescued=21 harmed=3 improved_005=172 worsened_005=13
+stage2: mean_delta=0.071424 rescued=23 harmed=4 improved_005=172 worsened_005=14
+ALL_32B_PER_SAMPLE_ANALYSIS_DONE

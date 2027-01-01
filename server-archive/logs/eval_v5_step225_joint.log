@@ -1,0 +1,66 @@
+name=v5_step225_full_new93 prompt_variant=full total=93 completed=0 pending=93
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:04<01:00,  4.67s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:10<01:01,  5.09s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:14<00:54,  4.98s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:20<00:50,  5.07s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:25<00:45,  5.09s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:30<00:41,  5.13s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:31<00:25,  3.69s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:31<00:16,  2.76s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:32<00:10,  2.17s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:33<00:07,  1.77s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:34<00:04,  1.51s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:35<00:02,  1.35s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:36<00:01,  1.24s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:37<00:00,  1.08s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:37<00:00,  2.66s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+v5_step225_full_new93 [25/93] rate=0.276q/s acc_05=0.8400 valid=1.0000
+v5_step225_full_new93 [50/93] rate=0.276q/s acc_05=0.9000 valid=1.0000
+v5_step225_full_new93 [75/93] rate=0.277q/s acc_05=0.8267 valid=1.0000
+v5_step225_full_new93 [93/93] rate=0.277q/s acc_05=0.8495 valid=1.0000
+DONE name=v5_step225_full_new93 total=93 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/v5_step225_full_new93.jsonl
+name=v5_step225_full_old395 prompt_variant=full total=395 completed=0 pending=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:15,  1.16s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:11,  1.02it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:11,  1.04s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:10,  1.00s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:08,  1.04it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:07,  1.05it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:06,  1.16it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:07<00:04,  1.23it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:08<00:03,  1.25it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.24it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.15it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.10it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.12it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+v5_step225_full_old395 [25/395] rate=0.277q/s acc_05=0.9200 valid=1.0000
+v5_step225_full_old395 [50/395] rate=0.278q/s acc_05=0.8000 valid=1.0000
+v5_step225_full_old395 [75/395] rate=0.277q/s acc_05=0.8667 valid=1.0000
+v5_step225_full_old395 [100/395] rate=0.277q/s acc_05=0.9000 valid=1.0000
+v5_step225_full_old395 [125/395] rate=0.277q/s acc_05=0.9200 valid=1.0000
+v5_step225_full_old395 [150/395] rate=0.278q/s acc_05=0.9333 valid=1.0000
+v5_step225_full_old395 [175/395] rate=0.278q/s acc_05=0.9429 valid=1.0000
+v5_step225_full_old395 [200/395] rate=0.278q/s acc_05=0.9250 valid=1.0000
+v5_step225_full_old395 [225/395] rate=0.278q/s acc_05=0.9333 valid=1.0000
+v5_step225_full_old395 [250/395] rate=0.278q/s acc_05=0.9400 valid=1.0000
+v5_step225_full_old395 [275/395] rate=0.278q/s acc_05=0.9091 valid=1.0000
+v5_step225_full_old395 [300/395] rate=0.278q/s acc_05=0.8900 valid=1.0000
+v5_step225_full_old395 [325/395] rate=0.278q/s acc_05=0.8646 valid=1.0000
+v5_step225_full_old395 [350/395] rate=0.278q/s acc_05=0.8743 valid=1.0000
+v5_step225_full_old395 [375/395] rate=0.278q/s acc_05=0.8827 valid=1.0000
+v5_step225_full_old395 [395/395] rate=0.277q/s acc_05=0.8734 valid=1.0000
+DONE name=v5_step225_full_old395 total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/v5_step225_full_old395.jsonl
+{
+  "base_full": {
+    "count": 93,
+    "acc_05": 0.8387096774193549,
+    "mean_iou": 0.7165212072078163,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8525,
+    "image_macro_acc_05": 0.8569767441860465
+  },
+  "v5": {
+    "count": 93,
+    "acc_05": 0.8494623655913979,
+    "mean_iou": 0.7302260286062257,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.85875,
+    "image_macro_acc_05": 0.8627906976744186
+  }
+}
+v5: mean_delta=0.013705 rescued=2 harmed=1 improved_005=22 worsened_005=15
+{
+  "base_full": {
+    "count": 395,
+    "acc_05": 0.8531645569620253,
+    "mean_iou": 0.7549734426921916,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8530555555555555,
+    "image_macro_acc_05": 0.8531645569620253
+  },
+  "v5": {
+    "count": 395,
+    "acc_05": 0.8734177215189873,
+    "mean_iou": 0.8063975877752372,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8736111111111111,
+    "image_macro_acc_05": 0.8734177215189873
+  }
+}
+v5: mean_delta=0.051424 rescued=10 harmed=2 improved_005=148 worsened_005=15

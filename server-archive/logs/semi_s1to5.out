@@ -1,0 +1,15 @@
+[2026-10-26T07:45:07+08:00] === RESTART s1-5 (lf chunked vLLM) ===
+[2026-10-26T07:45:12+08:00]   gpu_clean used=0MiB
+[2026-10-26T07:45:12+08:00] STEP1 lf fewshot vLLM (chunked, resumable)
+run_semi_s1to5.sh: line 31: output/semi/out_semi_local27b_fewshot_fullres.jsonl: No such file or directory
+[2026-10-26T08:14:06+08:00]   gpu_clean used=0MiB
+[2026-10-26T08:14:06+08:00]   lf attempt 1 rows=5691
+[2026-10-26T08:14:06+08:00] STEP2 fuse e
+[2026-10-26T08:14:06+08:00]   EFILE=output/semi/fused_semi_sd_r1_e.jsonl
+[2026-10-26T08:14:06+08:00] STEP3 A/Bv/M
+[2026-10-26T08:14:11+08:00]   gpu_clean used=0MiB
+[2026-10-26T12:25:03+08:00] STEP4 apply_ab + apply_modality + zip
+[2026-10-26T12:25:03+08:00]   submission/validate FAILED
+[2026-10-26T12:25:03+08:00] STEP5 build r3_semi
+[2026-10-26T12:25:03+08:00]   FINAL=output/semi/fused_semi_sd_r1_e_ABvM.jsonl
+[2026-10-26T12:25:04+08:00] STOP after STEP5 (by request)

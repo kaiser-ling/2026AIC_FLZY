@@ -1,0 +1,18 @@
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:09,  1.31it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:08,  1.36it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.16it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.21it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:03<00:07,  1.26it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:06,  1.29it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.28it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.24it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.20it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.13it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.10it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.08it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.19it/s]
+lowres_patch pending=177 routes={'single': 177} unique_images=97 size=(1920, 1080)
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[32/177] route=single rate=0.285q/s parse_fail=0 peak=65.3GiB
+[64/177] route=single rate=0.286q/s parse_fail=0 peak=65.3GiB
+[96/177] route=single rate=0.286q/s parse_fail=2 peak=65.3GiB
+[128/177] route=single rate=0.286q/s parse_fail=2 peak=65.3GiB
+[160/177] route=single rate=0.287q/s parse_fail=3 peak=65.3GiB
+[177/177] route=single rate=0.287q/s parse_fail=3 peak=65.3GiB
+DONE processed=177 parse_failures=3
+Wrote 9555 entries to output/submission_32b_multitarget_full_highres_v5_upsampled.json; sources={'patch': 174, 'base': 9374, 'fallback': 7}
+  adding: submission_32b_multitarget_full_highres_v5_upsampled.json (deflated 89%)
+Archive:  output/submission_32b_multitarget_full_highres_v5_upsampled.zip
+    testing: submission_32b_multitarget_full_highres_v5_upsampled.json   OK
+No errors detected in compressed data of output/submission_32b_multitarget_full_highres_v5_upsampled.zip.
+-rw-r--r-- 1 root root 2.7M Sep  1 09:44 output/submission_32b_multitarget_full_highres_v5_upsampled.json
+-rw-r--r-- 1 root root 311K Sep  1 09:44 output/submission_32b_multitarget_full_highres_v5_upsampled.zip
+ALL_32B_MULTITARGET_FULL_HIGHRES_V5_SUBMISSION_DONE

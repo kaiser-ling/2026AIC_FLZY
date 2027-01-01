@@ -1,0 +1,6 @@
+[Sat Oct  3 09:30:32 CST 2026] ab4 waiting for crop base
+[Sat Oct  3 10:24:33 CST 2026] modality runs start
+[Sat Oct  3 10:33:43 CST 2026] mod ir done rc=0
+[Sat Oct  3 10:44:47 CST 2026] mod rgb_ir done rc=0
+[Sat Oct  3 11:16:12 CST 2026] mod rgb_depth done rc=0
+[Sat Oct  3 11:16:12 CST 2026] ab4 all done

@@ -1,0 +1,77 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.02s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.00s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.02s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.10it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+q_only [25/395] rate=0.469q/s acc_05=0.7600 valid=1.0000
+q_only [50/395] rate=0.461q/s acc_05=0.6000 valid=1.0000
+q_only [75/395] rate=0.464q/s acc_05=0.7200 valid=1.0000
+q_only [100/395] rate=0.467q/s acc_05=0.7800 valid=1.0000
+q_only [125/395] rate=0.468q/s acc_05=0.8240 valid=1.0000
+q_only [150/395] rate=0.470q/s acc_05=0.8533 valid=1.0000
+q_only [175/395] rate=0.471q/s acc_05=0.8743 valid=1.0000
+q_only [200/395] rate=0.472q/s acc_05=0.8500 valid=1.0000
+q_only [225/395] rate=0.473q/s acc_05=0.8667 valid=1.0000
+q_only [250/395] rate=0.474q/s acc_05=0.8800 valid=1.0000
+q_only [275/395] rate=0.474q/s acc_05=0.8473 valid=1.0000
+q_only [300/395] rate=0.475q/s acc_05=0.8267 valid=1.0000
+q_only [325/395] rate=0.476q/s acc_05=0.8277 valid=1.0000
+q_only [350/395] rate=0.477q/s acc_05=0.8371 valid=1.0000
+q_only [375/395] rate=0.477q/s acc_05=0.8453 valid=1.0000
+q_only [395/395] rate=0.476q/s acc_05=0.8329 valid=1.0000
+DONE name=q_only total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample/q_only.jsonl
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.01it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.02it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+bbox_pilot [25/395] rate=0.530q/s acc_05=0.7600 valid=1.0000
+bbox_pilot [50/395] rate=0.537q/s acc_05=0.6000 valid=1.0000
+bbox_pilot [75/395] rate=0.537q/s acc_05=0.7200 valid=1.0000
+bbox_pilot [100/395] rate=0.538q/s acc_05=0.7800 valid=1.0000
+bbox_pilot [125/395] rate=0.541q/s acc_05=0.8240 valid=1.0000
+bbox_pilot [150/395] rate=0.544q/s acc_05=0.8533 valid=1.0000
+bbox_pilot [175/395] rate=0.546q/s acc_05=0.8743 valid=1.0000
+bbox_pilot [200/395] rate=0.547q/s acc_05=0.8550 valid=1.0000
+bbox_pilot [225/395] rate=0.548q/s acc_05=0.8711 valid=1.0000
+bbox_pilot [250/395] rate=0.548q/s acc_05=0.8840 valid=1.0000
+bbox_pilot [275/395] rate=0.549q/s acc_05=0.8509 valid=1.0000
+bbox_pilot [300/395] rate=0.550q/s acc_05=0.8300 valid=1.0000
+bbox_pilot [325/395] rate=0.550q/s acc_05=0.8308 valid=1.0000
+bbox_pilot [350/395] rate=0.550q/s acc_05=0.8400 valid=1.0000
+bbox_pilot [375/395] rate=0.550q/s acc_05=0.8480 valid=1.0000
+bbox_pilot [395/395] rate=0.551q/s acc_05=0.8380 valid=1.0000
+DONE name=bbox_pilot total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample/bbox_pilot.jsonl
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.04s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.03s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.04s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.06it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+bbox_stage2 [25/395] rate=0.534q/s acc_05=0.7600 valid=1.0000
+bbox_stage2 [50/395] rate=0.543q/s acc_05=0.6000 valid=1.0000
+bbox_stage2 [75/395] rate=0.547q/s acc_05=0.7333 valid=1.0000
+bbox_stage2 [100/395] rate=0.550q/s acc_05=0.7900 valid=1.0000
+bbox_stage2 [125/395] rate=0.552q/s acc_05=0.8320 valid=1.0000
+bbox_stage2 [150/395] rate=0.553q/s acc_05=0.8600 valid=1.0000
+bbox_stage2 [175/395] rate=0.555q/s acc_05=0.8800 valid=1.0000
+bbox_stage2 [200/395] rate=0.556q/s acc_05=0.8600 valid=1.0000
+bbox_stage2 [225/395] rate=0.556q/s acc_05=0.8756 valid=1.0000
+bbox_stage2 [250/395] rate=0.557q/s acc_05=0.8880 valid=1.0000
+bbox_stage2 [275/395] rate=0.557q/s acc_05=0.8545 valid=1.0000
+bbox_stage2 [300/395] rate=0.557q/s acc_05=0.8333 valid=1.0000
+bbox_stage2 [325/395] rate=0.557q/s acc_05=0.8369 valid=1.0000
+bbox_stage2 [350/395] rate=0.557q/s acc_05=0.8457 valid=1.0000
+bbox_stage2 [375/395] rate=0.556q/s acc_05=0.8533 valid=1.0000
+bbox_stage2 [395/395] rate=0.556q/s acc_05=0.8405 valid=1.0000
+DONE name=bbox_stage2 total=395 adapters=['query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample/bbox_stage2.jsonl
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.01s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.01it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+qid [25/395] rate=0.527q/s acc_05=0.7600 valid=1.0000
+qid [50/395] rate=0.530q/s acc_05=0.6200 valid=1.0000
+qid [75/395] rate=0.534q/s acc_05=0.7467 valid=1.0000
+qid [100/395] rate=0.539q/s acc_05=0.8000 valid=1.0000
+qid [125/395] rate=0.542q/s acc_05=0.8400 valid=1.0000
+qid [150/395] rate=0.544q/s acc_05=0.8667 valid=1.0000
+qid [175/395] rate=0.546q/s acc_05=0.8857 valid=1.0000
+qid [200/395] rate=0.548q/s acc_05=0.8700 valid=1.0000
+qid [225/395] rate=0.548q/s acc_05=0.8844 valid=1.0000
+qid [250/395] rate=0.549q/s acc_05=0.8960 valid=1.0000
+qid [275/395] rate=0.550q/s acc_05=0.8618 valid=1.0000
+qid [300/395] rate=0.550q/s acc_05=0.8367 valid=1.0000
+qid [325/395] rate=0.551q/s acc_05=0.8369 valid=1.0000
+qid [350/395] rate=0.551q/s acc_05=0.8457 valid=1.0000
+qid [375/395] rate=0.551q/s acc_05=0.8533 valid=1.0000
+qid [395/395] rate=0.552q/s acc_05=0.8405 valid=1.0000
+DONE name=qid total=395 adapters=['depth', 'ir', 'query'] output=/root/autodl-tmp/AIC_QWENVL/analysis/per_sample/qid.jsonl
+ALL_DONE

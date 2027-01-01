@@ -1,0 +1,23 @@
+[2026-10-28T01:04:24+08:00] === phase finals verify (GLM) ===
+[2026-10-28T06:55:10+08:00] === phase finals fbq ===
+fbq wrote data/finals/queries/queries_vp_finals.json n=1112
+[2026-10-28T06:55:15+08:00]   gpu_clean used=0MiB
+[2026-10-28T06:55:15+08:00] === phase finals redraw r3 ===
+[2026-10-28T07:06:43+08:00]   gpu_clean used=0MiB
+[2026-10-28T07:06:43+08:00] === phase finals reverify (GLM) ===
+[2026-10-28T08:38:36+08:00] === phase finals apply ===
+apply: n=5690 flagged=1112 replaced=485
+score: n=5680 base=0.7917 patched=0.7996 fix=84 break=39
+[2026-10-28T08:38:36+08:00] === phase semi verify (GLM) ===
+[2026-10-28T14:08:39+08:00] === phase semi fbq ===
+fbq wrote data/semifinal/queries/queries_vp_semi.json n=1083
+[2026-10-28T14:08:44+08:00]   gpu_clean used=0MiB
+[2026-10-28T14:08:44+08:00] === phase semi redraw r3 ===
+[2026-10-28T14:19:09+08:00]   gpu_clean used=0MiB
+[2026-10-28T14:19:09+08:00] === phase semi reverify (GLM) ===
+[2026-10-28T15:54:00+08:00] === phase semi apply ===
+apply: n=5691 flagged=1083 replaced=471
+[2026-10-28T15:54:00+08:00] === build semi submission ===
+sub wrote output/vpatch/sub_V/submission.json n=5691 missing=0
+zip entries=['submission.json'] queries=5691 all_bbox4=True
+[2026-10-28T15:54:01+08:00] VPATCH DONE

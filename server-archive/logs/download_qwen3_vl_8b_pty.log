@@ -1,0 +1,19 @@
+2026-08-10 19:00:10,761 | INFO    | modelscope_hub.download | Downloading 17 files from Qwen/Qwen3-VL-8B-Instruct@master
+Downloading:   0%|          | 0/17 [00:00<?, ?file/s]
+model-00002-of-00004.safetensors:   0%|          | 0.00/4.92G [00:00<?, ?B/s][A
+model-00002-of-00004.safetensors:   0%|          | 1.05M/4.92G [00:00<15:52, 5.16MB/s][A
+
+model-00004-of-00004.safetensors:   0%|          | 8.39M/2.72G [00:00<?, ?B/s][A[A
+
+
+model-00003-of-00004.safetensors:   0%|          | 8.39M/5.00G [00:00<?, ?B/s][A[A[A
+model-00002-of-00004.safetensors:   0%|          | 2.10M/4.92G [00:00<29:15, 2.80MB/s][A
+
+model-00004-of-00004.safetensors:   0%|          | 9.44M/2.72G [00:01<1:05:25, 690kB/s][A[A
+
+
+model-00003-of-00004.safetensors:   0%|          | 9.44M/5.00G [00:01<2:00:31, 690kB/s][A[A[A
+model-00002-of-00004.safetensors:   0%|          | 3.15M/4.92G [00:02<1:10:29, 1.16MB/s][A
+
+model-00004-of-00004.safetensors:   0%|          | 10.5M/2.72G [00:02<1:02:22, 723kB/s][A[A
+model-00002-of-00004.safetensors:   0%|          | 4.19M/4.92G [00:03<1:27:53, 931kB/s] [A

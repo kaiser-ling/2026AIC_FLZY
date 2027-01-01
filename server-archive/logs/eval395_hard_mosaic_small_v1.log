@@ -1,0 +1,5 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.02s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.02s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.01s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.11it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=638976 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.71, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6423368502266388, "real_acc_05": 0.8405063291139241, "real_mean_iou": 0.7653864350149291, "real_valid_rate": 1.0, "selection_score": 0.8013544303797467}
+done stage=eval adapters=['query'] best_score=0.801354

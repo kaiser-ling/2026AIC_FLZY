@@ -1,0 +1,25 @@
+dataset_root=/root/autodl-tmp/AIC_QWENVL/data/external/rgbdt_training_dataset/rgbdt_training_dataset
+records=3903 train=3508 val=395
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.01it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.00it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.01s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.10it/s]
+trainable params: 638,976 || all params: 8,767,762,672 || trainable%: 0.0073
+trainable_params=638976 total_steps=100 init_adapter=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-8b-bbox-loss-pilot-v1/best init_mode=load projections=('q_proj', 'v_proj') layers=24-35 hard_mosaic_ratio=0.7 small_object_threshold=0.01 small_object_weight=3.0 bbox_l1_weight=0.05 bbox_giou_weight=0.05 bbox_temperature=2.0
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.7333333333333333, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6648213907171127, "real_acc_05": 0.82, "real_mean_iou": 0.7592198962860697, "real_valid_rate": 1.0, "selection_score": 0.7939999999999999}
+epoch=1 blocks=600 hard_mosaic=135 sampled_small=591/800
+/root/miniconda3/lib/python3.12/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+first_bbox_aux token=0.494707 l1=0.029416 giou=0.851880 prediction=[0.24682289361953735, 0.3766927123069763, 0.27353981137275696, 0.511364758014679] target=[0.143229, 0.376852, 0.267708, 0.519444]
+first_gradient_max=2.763322e-02
+step=10/100 loss=0.5006 token=0.4566 l1=0.0249 giou=0.8546 lr=4.966e-06 examples=80 skipped=0 examples_per_second=0.513 memory_gib=32.78
+step=20/100 loss=0.5107 token=0.4656 l1=0.0259 giou=0.8764 lr=4.699e-06 examples=160 skipped=0 examples_per_second=0.515 memory_gib=32.78
+step=30/100 loss=0.4987 token=0.4560 l1=0.0243 giou=0.8303 lr=4.193e-06 examples=240 skipped=0 examples_per_second=0.515 memory_gib=32.78
+step=40/100 loss=0.5095 token=0.4658 l1=0.0258 giou=0.8487 lr=3.504e-06 examples=320 skipped=0 examples_per_second=0.524 memory_gib=32.78
+step=50/100 loss=0.5137 token=0.4700 l1=0.0262 giou=0.8474 lr=2.706e-06 examples=400 skipped=0 examples_per_second=0.530 memory_gib=32.78
+step=60/100 loss=0.5223 token=0.4784 l1=0.0298 giou=0.8498 lr=1.886e-06 examples=480 skipped=0 examples_per_second=0.533 memory_gib=32.78
+step=70/100 loss=0.5290 token=0.4846 l1=0.0297 giou=0.8584 lr=1.133e-06 examples=560 skipped=0 examples_per_second=0.538 memory_gib=32.78
+step=80/100 loss=0.5298 token=0.4848 l1=0.0297 giou=0.8694 lr=5.271e-07 examples=640 skipped=0 examples_per_second=0.540 memory_gib=32.78
+step=90/100 loss=0.5299 token=0.4852 l1=0.0292 giou=0.8638 lr=1.355e-07 examples=720 skipped=0 examples_per_second=0.543 memory_gib=32.78
+step=100/100 loss=0.5302 token=0.4852 l1=0.0291 giou=0.8710 lr=0.000e+00 examples=800 skipped=0 examples_per_second=0.544 memory_gib=32.78
+metrics={"mosaic_acc_05": 0.75, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.662013539835953, "real_acc_05": 0.82, "real_mean_iou": 0.7559947579117048, "real_valid_rate": 1.0, "selection_score": 0.7989999999999999}
+best_score=0.799000 saved=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-8b-hard-mosaic-small-v1/best
+done steps=100 examples=800 skipped=0 final=/root/autodl-tmp/AIC_QWENVL/models/qwen3vl-8b-hard-mosaic-small-v1/final

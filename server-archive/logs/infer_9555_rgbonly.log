@@ -1,0 +1,387 @@
+total=9555 done=0 todo=9555 model=local/Qwen3.5-27B/rgbonly
+max_pixels=2088960 size=SizeDict(height=None, width=None, longest_edge=2088960, shortest_edge=65536, max_height=None, max_width=None, min_pixels=None, max_pixels=None) probe_image=(1920, 1080) grid_thw=[1, 68, 120]
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<05:00,  3.94it/s]Loading weights:   0%|          | 2/1184 [00:00<05:44,  3.43it/s]Loading weights:   1%|          | 12/1184 [00:00<00:46, 24.97it/s]Loading weights:   2%|▏         | 27/1184 [00:00<00:21, 54.80it/s]Loading weights:   3%|▎         | 36/1184 [00:00<00:21, 53.61it/s]Loading weights:   4%|▍         | 50/1184 [00:01<00:16, 69.33it/s]Loading weights:   6%|▌         | 68/1184 [00:01<00:12, 92.97it/s]Loading weights:   7%|▋         | 79/1184 [00:01<00:11, 95.21it/s]Loading weights:   8%|▊         | 92/1184 [00:01<00:10, 102.74it/s]Loading weights:   9%|▉         | 107/1184 [00:01<00:09, 114.45it/s]Loading weights:  10%|█         | 120/1184 [00:01<00:09, 111.67it/s]Loading weights:  11%|█         | 132/1184 [00:01<00:09, 105.91it/s]Loading weights:  13%|█▎        | 149/1184 [00:01<00:09, 113.93it/s]Loading weights:  14%|█▎        | 161/1184 [00:02<00:09, 105.49it/s]Loading weights:  15%|█▍        | 172/1184 [00:02<00:10, 100.79it/s]Loading weights:  16%|█▌        | 187/1184 [00:02<00:08, 112.29it/s]Loading weights:  17%|█▋        | 200/1184 [00:02<00:08, 116.17it/s]Loading weights:  18%|█▊        | 212/1184 [00:02<00:09, 102.99it/s]Loading weights:  19%|█▉        | 223/1184 [00:02<00:09, 99.52it/s] Loading weights:  20%|██        | 241/1184 [00:02<00:08, 114.07it/s]Loading weights:  22%|██▏       | 255/1184 [00:02<00:07, 117.41it/s]Loading weights:  23%|██▎       | 267/1184 [00:02<00:07, 115.96it/s]Loading weights:  24%|██▎       | 279/1184 [00:03<00:07, 114.98it/s]Loading weights:  25%|██▍       | 294/1184 [00:03<00:07, 121.24it/s]Loading weights:  26%|██▌       | 307/1184 [00:03<00:07, 121.21it/s]Loading weights:  27%|██▋       | 320/1184 [00:03<00:07, 119.57it/s]Loading weights:  28%|██▊       | 333/1184 [00:03<00:07, 118.34it/s]Loading weights:  29%|██▉       | 347/1184 [00:03<00:06, 120.07it/s]Loading weights:  30%|███       | 360/1184 [00:03<00:06, 121.46it/s]Loading weights:  32%|███▏      | 373/1184 [00:03<00:07, 114.99it/s]Loading weights:  33%|███▎      | 385/1184 [00:03<00:07, 108.09it/s]Loading weights:  34%|███▎      | 399/1184 [00:04<00:06, 115.84it/s]Loading weights:  35%|███▍      | 411/1184 [00:04<00:07, 106.16it/s]Loading weights:  36%|███▌      | 425/1184 [00:04<00:06, 113.90it/s]Loading weights:  37%|███▋      | 439/1184 [00:04<00:06, 120.07it/s]Loading weights:  38%|███▊      | 452/1184 [00:04<00:06, 116.27it/s]Loading weights:  39%|███▉      | 467/1184 [00:04<00:05, 124.14it/s]Loading weights:  41%|████      | 480/1184 [00:04<00:05, 122.89it/s]Loading weights:  42%|████▏     | 493/1184 [00:04<00:05, 123.34it/s]Loading weights:  43%|████▎     | 506/1184 [00:04<00:05, 121.46it/s]Loading weights:  44%|████▍     | 519/1184 [00:05<00:06, 109.06it/s]Loading weights:  46%|████▌     | 542/1184 [00:05<00:04, 131.92it/s]Loading weights:  47%|████▋     | 556/1184 [00:05<00:05, 118.46it/s]Loading weights:  48%|████▊     | 573/1184 [00:05<00:04, 128.70it/s]Loading weights:  50%|████▉     | 587/1184 [00:05<00:04, 128.59it/s]Loading weights:  51%|█████     | 601/1184 [00:05<00:04, 128.87it/s]Loading weights:  52%|█████▏    | 615/1184 [00:05<00:04, 131.18it/s]Loading weights:  53%|█████▎    | 629/1184 [00:05<00:04, 123.75it/s]Loading weights:  55%|█████▍    | 646/1184 [00:06<00:04, 109.98it/s]Loading weights:  56%|█████▌    | 665/1184 [00:06<00:04, 126.73it/s]Loading weights:  57%|█████▋    | 679/1184 [00:06<00:03, 127.80it/s]Loading weights:  59%|█████▊    | 693/1184 [00:06<00:03, 127.47it/s]Loading weights:  60%|█████▉    | 707/1184 [00:06<00:03, 126.47it/s]Loading weights:  61%|██████    | 720/1184 [00:06<00:03, 125.74it/s]Loading weights:  62%|██████▏   | 735/1184 [00:06<00:03, 125.03it/s]Loading weights:  64%|██████▎   | 752/1184 [00:06<00:03, 134.61it/s]Loading weights:  65%|██████▍   | 766/1184 [00:07<00:03, 133.67it/s]Loading weights:  66%|██████▌   | 780/1184 [00:07<00:03, 114.68it/s]Loading weights:  67%|██████▋   | 792/1184 [00:07<00:03, 112.49it/s]Loading weights:  68%|██████▊   | 808/1184 [00:07<00:03, 124.56it/s]Loading weights:  70%|██████▉   | 824/1184 [00:07<00:02, 128.69it/s]Loading weights:  71%|███████   | 838/1184 [00:07<00:02, 116.32it/s]Loading weights:  81%|████████  | 955/1184 [00:07<00:00, 383.31it/s]Loading weights: 100%|██████████| 1184/1184 [00:07<00:00, 150.76it/s]
+device_map=cuda:0
+progress ok=25 fail=0 rate=0.43/s
+progress ok=50 fail=0 rate=0.40/s
+progress ok=75 fail=0 rate=0.40/s
+progress ok=100 fail=0 rate=0.39/s
+progress ok=125 fail=0 rate=0.38/s
+progress ok=150 fail=0 rate=0.38/s
+progress ok=175 fail=0 rate=0.39/s
+progress ok=200 fail=0 rate=0.39/s
+progress ok=225 fail=0 rate=0.39/s
+progress ok=250 fail=0 rate=0.39/s
+progress ok=275 fail=0 rate=0.39/s
+progress ok=300 fail=0 rate=0.39/s
+progress ok=325 fail=0 rate=0.39/s
+progress ok=350 fail=0 rate=0.39/s
+progress ok=375 fail=0 rate=0.39/s
+progress ok=400 fail=0 rate=0.39/s
+progress ok=425 fail=0 rate=0.39/s
+progress ok=450 fail=0 rate=0.39/s
+progress ok=475 fail=0 rate=0.39/s
+progress ok=500 fail=0 rate=0.39/s
+progress ok=525 fail=0 rate=0.38/s
+progress ok=550 fail=0 rate=0.38/s
+progress ok=575 fail=0 rate=0.38/s
+progress ok=600 fail=0 rate=0.38/s
+progress ok=625 fail=0 rate=0.38/s
+progress ok=650 fail=0 rate=0.38/s
+progress ok=675 fail=0 rate=0.38/s
+progress ok=700 fail=0 rate=0.38/s
+progress ok=725 fail=0 rate=0.38/s
+progress ok=750 fail=0 rate=0.38/s
+progress ok=775 fail=0 rate=0.38/s
+progress ok=800 fail=0 rate=0.38/s
+progress ok=825 fail=0 rate=0.38/s
+progress ok=850 fail=0 rate=0.38/s
+progress ok=875 fail=0 rate=0.38/s
+progress ok=900 fail=0 rate=0.38/s
+progress ok=925 fail=0 rate=0.38/s
+progress ok=950 fail=0 rate=0.38/s
+progress ok=975 fail=0 rate=0.38/s
+progress ok=1000 fail=0 rate=0.38/s
+progress ok=1025 fail=0 rate=0.38/s
+progress ok=1050 fail=0 rate=0.38/s
+progress ok=1075 fail=0 rate=0.39/s
+progress ok=1100 fail=0 rate=0.39/s
+progress ok=1125 fail=0 rate=0.39/s
+progress ok=1150 fail=0 rate=0.39/s
+progress ok=1175 fail=0 rate=0.38/s
+progress ok=1200 fail=0 rate=0.38/s
+progress ok=1225 fail=0 rate=0.38/s
+progress ok=1250 fail=0 rate=0.38/s
+progress ok=1275 fail=0 rate=0.38/s
+progress ok=1300 fail=0 rate=0.38/s
+progress ok=1325 fail=0 rate=0.38/s
+progress ok=1350 fail=0 rate=0.38/s
+progress ok=1375 fail=0 rate=0.38/s
+progress ok=1400 fail=0 rate=0.38/s
+progress ok=1425 fail=0 rate=0.38/s
+progress ok=1450 fail=0 rate=0.38/s
+progress ok=1475 fail=0 rate=0.38/s
+progress ok=1500 fail=0 rate=0.38/s
+progress ok=1525 fail=0 rate=0.38/s
+progress ok=1550 fail=0 rate=0.38/s
+progress ok=1575 fail=0 rate=0.38/s
+progress ok=1600 fail=0 rate=0.38/s
+progress ok=1625 fail=0 rate=0.38/s
+progress ok=1650 fail=0 rate=0.38/s
+progress ok=1675 fail=0 rate=0.38/s
+progress ok=1700 fail=0 rate=0.38/s
+progress ok=1725 fail=0 rate=0.38/s
+progress ok=1750 fail=0 rate=0.38/s
+progress ok=1775 fail=0 rate=0.38/s
+progress ok=1800 fail=0 rate=0.38/s
+progress ok=1825 fail=0 rate=0.38/s
+progress ok=1850 fail=0 rate=0.38/s
+progress ok=1875 fail=0 rate=0.38/s
+progress ok=1900 fail=0 rate=0.38/s
+progress ok=1925 fail=0 rate=0.38/s
+progress ok=1950 fail=0 rate=0.38/s
+progress ok=1975 fail=0 rate=0.38/s
+progress ok=2000 fail=0 rate=0.38/s
+progress ok=2025 fail=0 rate=0.38/s
+progress ok=2050 fail=0 rate=0.38/s
+progress ok=2075 fail=0 rate=0.38/s
+progress ok=2100 fail=0 rate=0.38/s
+progress ok=2125 fail=0 rate=0.38/s
+progress ok=2150 fail=0 rate=0.38/s
+progress ok=2175 fail=0 rate=0.38/s
+progress ok=2200 fail=0 rate=0.38/s
+progress ok=2225 fail=0 rate=0.38/s
+progress ok=2250 fail=0 rate=0.38/s
+progress ok=2275 fail=0 rate=0.38/s
+progress ok=2300 fail=0 rate=0.38/s
+progress ok=2325 fail=0 rate=0.38/s
+progress ok=2350 fail=0 rate=0.38/s
+progress ok=2375 fail=0 rate=0.38/s
+progress ok=2400 fail=0 rate=0.38/s
+progress ok=2425 fail=0 rate=0.38/s
+progress ok=2450 fail=0 rate=0.38/s
+progress ok=2475 fail=0 rate=0.38/s
+progress ok=2500 fail=0 rate=0.38/s
+progress ok=2525 fail=0 rate=0.38/s
+progress ok=2550 fail=0 rate=0.38/s
+progress ok=2575 fail=0 rate=0.38/s
+progress ok=2600 fail=0 rate=0.38/s
+progress ok=2625 fail=0 rate=0.38/s
+progress ok=2650 fail=0 rate=0.38/s
+progress ok=2675 fail=0 rate=0.38/s
+progress ok=2700 fail=0 rate=0.38/s
+progress ok=2725 fail=0 rate=0.38/s
+progress ok=2750 fail=0 rate=0.38/s
+progress ok=2775 fail=0 rate=0.39/s
+progress ok=2800 fail=0 rate=0.38/s
+progress ok=2825 fail=0 rate=0.38/s
+progress ok=2850 fail=0 rate=0.38/s
+progress ok=2875 fail=0 rate=0.38/s
+progress ok=2900 fail=0 rate=0.38/s
+progress ok=2925 fail=0 rate=0.38/s
+progress ok=2950 fail=0 rate=0.38/s
+progress ok=2975 fail=0 rate=0.39/s
+progress ok=3000 fail=0 rate=0.39/s
+progress ok=3025 fail=0 rate=0.39/s
+progress ok=3050 fail=0 rate=0.39/s
+progress ok=3075 fail=0 rate=0.39/s
+progress ok=3100 fail=0 rate=0.39/s
+progress ok=3125 fail=0 rate=0.39/s
+progress ok=3150 fail=0 rate=0.39/s
+progress ok=3175 fail=0 rate=0.39/s
+progress ok=3200 fail=0 rate=0.39/s
+progress ok=3225 fail=0 rate=0.39/s
+progress ok=3250 fail=0 rate=0.39/s
+progress ok=3275 fail=0 rate=0.39/s
+progress ok=3300 fail=0 rate=0.39/s
+progress ok=3325 fail=0 rate=0.38/s
+progress ok=3350 fail=0 rate=0.38/s
+progress ok=3375 fail=0 rate=0.38/s
+progress ok=3400 fail=0 rate=0.38/s
+progress ok=3425 fail=0 rate=0.38/s
+progress ok=3450 fail=0 rate=0.39/s
+progress ok=3475 fail=0 rate=0.39/s
+progress ok=3500 fail=0 rate=0.39/s
+progress ok=3525 fail=0 rate=0.39/s
+progress ok=3550 fail=0 rate=0.39/s
+progress ok=3575 fail=0 rate=0.39/s
+progress ok=3600 fail=0 rate=0.39/s
+progress ok=3625 fail=0 rate=0.39/s
+progress ok=3650 fail=0 rate=0.39/s
+progress ok=3675 fail=0 rate=0.39/s
+progress ok=3700 fail=0 rate=0.39/s
+progress ok=3725 fail=0 rate=0.39/s
+progress ok=3750 fail=0 rate=0.39/s
+progress ok=3775 fail=0 rate=0.39/s
+progress ok=3800 fail=0 rate=0.39/s
+progress ok=3825 fail=0 rate=0.39/s
+progress ok=3850 fail=0 rate=0.38/s
+progress ok=3875 fail=0 rate=0.38/s
+progress ok=3900 fail=0 rate=0.38/s
+progress ok=3925 fail=0 rate=0.38/s
+progress ok=3950 fail=0 rate=0.38/s
+progress ok=3975 fail=0 rate=0.38/s
+progress ok=4000 fail=0 rate=0.38/s
+progress ok=4025 fail=0 rate=0.38/s
+progress ok=4050 fail=0 rate=0.38/s
+progress ok=4075 fail=0 rate=0.38/s
+progress ok=4100 fail=0 rate=0.38/s
+progress ok=4125 fail=0 rate=0.38/s
+progress ok=4150 fail=0 rate=0.38/s
+progress ok=4175 fail=0 rate=0.38/s
+progress ok=4200 fail=0 rate=0.38/s
+progress ok=4225 fail=0 rate=0.38/s
+progress ok=4250 fail=0 rate=0.38/s
+progress ok=4275 fail=0 rate=0.38/s
+progress ok=4300 fail=0 rate=0.38/s
+progress ok=4325 fail=0 rate=0.38/s
+progress ok=4350 fail=0 rate=0.38/s
+progress ok=4375 fail=0 rate=0.38/s
+progress ok=4400 fail=0 rate=0.38/s
+progress ok=4425 fail=0 rate=0.38/s
+progress ok=4450 fail=0 rate=0.38/s
+progress ok=4475 fail=0 rate=0.38/s
+progress ok=4500 fail=0 rate=0.38/s
+progress ok=4525 fail=0 rate=0.38/s
+progress ok=4550 fail=0 rate=0.38/s
+progress ok=4575 fail=0 rate=0.38/s
+progress ok=4600 fail=0 rate=0.38/s
+progress ok=4625 fail=0 rate=0.38/s
+progress ok=4650 fail=0 rate=0.38/s
+progress ok=4675 fail=0 rate=0.38/s
+progress ok=4700 fail=0 rate=0.38/s
+progress ok=4725 fail=0 rate=0.38/s
+progress ok=4750 fail=0 rate=0.38/s
+progress ok=4775 fail=0 rate=0.38/s
+progress ok=4800 fail=0 rate=0.38/s
+progress ok=4825 fail=0 rate=0.38/s
+progress ok=4850 fail=0 rate=0.38/s
+progress ok=4875 fail=0 rate=0.38/s
+progress ok=4900 fail=0 rate=0.38/s
+progress ok=4925 fail=0 rate=0.38/s
+progress ok=4950 fail=0 rate=0.38/s
+progress ok=4975 fail=0 rate=0.38/s
+progress ok=5000 fail=0 rate=0.38/s
+progress ok=5025 fail=0 rate=0.38/s
+progress ok=5050 fail=0 rate=0.38/s
+progress ok=5075 fail=0 rate=0.38/s
+progress ok=5100 fail=0 rate=0.38/s
+progress ok=5125 fail=0 rate=0.38/s
+progress ok=5150 fail=0 rate=0.38/s
+progress ok=5175 fail=0 rate=0.38/s
+progress ok=5200 fail=0 rate=0.38/s
+progress ok=5225 fail=0 rate=0.38/s
+progress ok=5250 fail=0 rate=0.38/s
+progress ok=5275 fail=0 rate=0.38/s
+progress ok=5300 fail=0 rate=0.38/s
+progress ok=5325 fail=0 rate=0.38/s
+progress ok=5350 fail=0 rate=0.38/s
+progress ok=5375 fail=0 rate=0.38/s
+progress ok=5400 fail=0 rate=0.39/s
+progress ok=5425 fail=0 rate=0.39/s
+progress ok=5450 fail=0 rate=0.38/s
+progress ok=5475 fail=0 rate=0.38/s
+progress ok=5500 fail=0 rate=0.38/s
+progress ok=5525 fail=0 rate=0.39/s
+progress ok=5550 fail=0 rate=0.39/s
+progress ok=5575 fail=0 rate=0.39/s
+progress ok=5600 fail=0 rate=0.39/s
+progress ok=5625 fail=0 rate=0.39/s
+progress ok=5650 fail=0 rate=0.39/s
+progress ok=5675 fail=0 rate=0.39/s
+progress ok=5700 fail=0 rate=0.39/s
+progress ok=5725 fail=0 rate=0.39/s
+progress ok=5750 fail=0 rate=0.39/s
+progress ok=5775 fail=0 rate=0.39/s
+progress ok=5800 fail=0 rate=0.39/s
+progress ok=5825 fail=0 rate=0.39/s
+progress ok=5850 fail=0 rate=0.39/s
+progress ok=5875 fail=0 rate=0.39/s
+progress ok=5900 fail=0 rate=0.39/s
+progress ok=5925 fail=0 rate=0.39/s
+progress ok=5950 fail=0 rate=0.39/s
+progress ok=5975 fail=0 rate=0.39/s
+progress ok=6000 fail=0 rate=0.39/s
+progress ok=6025 fail=0 rate=0.39/s
+progress ok=6050 fail=0 rate=0.39/s
+progress ok=6075 fail=0 rate=0.39/s
+progress ok=6100 fail=0 rate=0.39/s
+progress ok=6125 fail=0 rate=0.39/s
+progress ok=6150 fail=0 rate=0.39/s
+progress ok=6175 fail=0 rate=0.39/s
+progress ok=6200 fail=0 rate=0.39/s
+progress ok=6225 fail=0 rate=0.39/s
+progress ok=6250 fail=0 rate=0.39/s
+progress ok=6275 fail=0 rate=0.39/s
+progress ok=6300 fail=0 rate=0.39/s
+progress ok=6325 fail=0 rate=0.39/s
+progress ok=6350 fail=0 rate=0.39/s
+progress ok=6375 fail=0 rate=0.39/s
+progress ok=6400 fail=0 rate=0.39/s
+progress ok=6425 fail=0 rate=0.39/s
+progress ok=6450 fail=0 rate=0.39/s
+progress ok=6475 fail=0 rate=0.39/s
+progress ok=6500 fail=0 rate=0.39/s
+progress ok=6525 fail=0 rate=0.39/s
+progress ok=6550 fail=0 rate=0.39/s
+progress ok=6575 fail=0 rate=0.39/s
+progress ok=6600 fail=0 rate=0.39/s
+progress ok=6625 fail=0 rate=0.39/s
+progress ok=6650 fail=0 rate=0.39/s
+progress ok=6675 fail=0 rate=0.39/s
+progress ok=6700 fail=0 rate=0.39/s
+progress ok=6725 fail=0 rate=0.39/s
+progress ok=6750 fail=0 rate=0.39/s
+progress ok=6775 fail=0 rate=0.39/s
+progress ok=6800 fail=0 rate=0.39/s
+progress ok=6825 fail=0 rate=0.39/s
+progress ok=6850 fail=0 rate=0.39/s
+progress ok=6875 fail=0 rate=0.39/s
+progress ok=6900 fail=0 rate=0.39/s
+progress ok=6925 fail=0 rate=0.39/s
+progress ok=6950 fail=0 rate=0.39/s
+progress ok=6975 fail=0 rate=0.39/s
+progress ok=7000 fail=0 rate=0.39/s
+progress ok=7025 fail=0 rate=0.39/s
+progress ok=7050 fail=0 rate=0.39/s
+progress ok=7075 fail=0 rate=0.39/s
+progress ok=7100 fail=0 rate=0.39/s
+progress ok=7125 fail=0 rate=0.39/s
+progress ok=7150 fail=0 rate=0.39/s
+progress ok=7175 fail=0 rate=0.39/s
+progress ok=7200 fail=0 rate=0.39/s
+progress ok=7225 fail=0 rate=0.39/s
+progress ok=7250 fail=0 rate=0.39/s
+progress ok=7275 fail=0 rate=0.39/s
+progress ok=7300 fail=0 rate=0.39/s
+progress ok=7325 fail=0 rate=0.39/s
+progress ok=7350 fail=0 rate=0.39/s
+progress ok=7375 fail=0 rate=0.39/s
+progress ok=7400 fail=0 rate=0.39/s
+progress ok=7425 fail=0 rate=0.39/s
+progress ok=7450 fail=0 rate=0.39/s
+progress ok=7475 fail=0 rate=0.39/s
+progress ok=7500 fail=0 rate=0.39/s
+progress ok=7525 fail=0 rate=0.39/s
+progress ok=7550 fail=0 rate=0.39/s
+progress ok=7575 fail=0 rate=0.39/s
+progress ok=7600 fail=0 rate=0.39/s
+progress ok=7625 fail=0 rate=0.39/s
+progress ok=7650 fail=0 rate=0.39/s
+progress ok=7675 fail=0 rate=0.39/s
+progress ok=7700 fail=0 rate=0.39/s
+progress ok=7725 fail=0 rate=0.39/s
+progress ok=7750 fail=0 rate=0.39/s
+progress ok=7775 fail=0 rate=0.39/s
+progress ok=7800 fail=0 rate=0.39/s
+progress ok=7825 fail=0 rate=0.39/s
+progress ok=7850 fail=0 rate=0.39/s
+progress ok=7875 fail=0 rate=0.39/s
+progress ok=7900 fail=0 rate=0.39/s
+progress ok=7925 fail=0 rate=0.39/s
+progress ok=7950 fail=0 rate=0.39/s
+progress ok=7975 fail=0 rate=0.39/s
+progress ok=8000 fail=0 rate=0.39/s
+progress ok=8025 fail=0 rate=0.39/s
+progress ok=8050 fail=0 rate=0.39/s
+progress ok=8075 fail=0 rate=0.39/s
+progress ok=8100 fail=0 rate=0.39/s
+progress ok=8125 fail=0 rate=0.39/s
+progress ok=8150 fail=0 rate=0.39/s
+progress ok=8175 fail=0 rate=0.39/s
+progress ok=8200 fail=0 rate=0.39/s
+progress ok=8225 fail=0 rate=0.39/s
+progress ok=8250 fail=0 rate=0.39/s
+progress ok=8275 fail=0 rate=0.39/s
+progress ok=8300 fail=0 rate=0.39/s
+progress ok=8325 fail=0 rate=0.39/s
+progress ok=8350 fail=0 rate=0.39/s
+progress ok=8375 fail=0 rate=0.39/s
+progress ok=8400 fail=0 rate=0.39/s
+progress ok=8425 fail=0 rate=0.39/s
+progress ok=8450 fail=0 rate=0.39/s
+progress ok=8475 fail=0 rate=0.39/s
+progress ok=8500 fail=0 rate=0.39/s
+progress ok=8525 fail=0 rate=0.39/s
+progress ok=8550 fail=0 rate=0.39/s
+progress ok=8575 fail=0 rate=0.39/s
+progress ok=8600 fail=0 rate=0.39/s
+progress ok=8625 fail=0 rate=0.39/s
+progress ok=8650 fail=0 rate=0.39/s
+progress ok=8675 fail=0 rate=0.39/s
+progress ok=8700 fail=0 rate=0.39/s
+progress ok=8725 fail=0 rate=0.39/s
+progress ok=8750 fail=0 rate=0.39/s
+progress ok=8775 fail=0 rate=0.39/s
+progress ok=8800 fail=0 rate=0.39/s
+progress ok=8825 fail=0 rate=0.39/s
+progress ok=8850 fail=0 rate=0.39/s
+progress ok=8875 fail=0 rate=0.39/s
+progress ok=8900 fail=0 rate=0.39/s
+progress ok=8925 fail=0 rate=0.39/s
+progress ok=8950 fail=0 rate=0.39/s
+progress ok=8975 fail=0 rate=0.39/s
+progress ok=9000 fail=0 rate=0.39/s
+progress ok=9025 fail=0 rate=0.39/s
+progress ok=9050 fail=0 rate=0.39/s
+progress ok=9075 fail=0 rate=0.39/s
+progress ok=9100 fail=0 rate=0.39/s
+progress ok=9125 fail=0 rate=0.39/s
+progress ok=9150 fail=0 rate=0.39/s
+progress ok=9175 fail=0 rate=0.39/s
+progress ok=9200 fail=0 rate=0.39/s
+progress ok=9225 fail=0 rate=0.39/s
+progress ok=9250 fail=0 rate=0.39/s
+progress ok=9275 fail=0 rate=0.39/s
+progress ok=9300 fail=0 rate=0.39/s
+progress ok=9325 fail=0 rate=0.39/s
+progress ok=9350 fail=0 rate=0.39/s
+progress ok=9375 fail=0 rate=0.39/s
+progress ok=9400 fail=0 rate=0.39/s
+progress ok=9425 fail=0 rate=0.39/s
+progress ok=9450 fail=0 rate=0.39/s
+progress ok=9475 fail=0 rate=0.39/s
+progress ok=9500 fail=0 rate=0.39/s
+progress ok=9525 fail=0 rate=0.39/s
+progress ok=9550 fail=0 rate=0.39/s
+DONE ok=9555 fail=0 elapsed=24657s peak_gib=51.76

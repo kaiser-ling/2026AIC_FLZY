@@ -1,0 +1,38 @@
+mode=crop done=1191 todo=341
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<07:26,  2.65it/s]Loading weights:   0%|          | 2/1184 [00:00<08:07,  2.42it/s]Loading weights:   1%|          | 14/1184 [00:00<00:53, 21.79it/s]Loading weights:   2%|▏         | 27/1184 [00:01<00:27, 41.46it/s]Loading weights:   3%|▎         | 37/1184 [00:01<00:25, 45.09it/s]Loading weights:   4%|▍         | 46/1184 [00:01<00:21, 53.24it/s]Loading weights:   5%|▌         | 64/1184 [00:01<00:15, 70.99it/s]Loading weights:   7%|▋         | 81/1184 [00:01<00:12, 88.17it/s]Loading weights:   8%|▊         | 94/1184 [00:01<00:11, 94.89it/s]Loading weights:   9%|▉         | 105/1184 [00:01<00:13, 78.97it/s]Loading weights:  10%|▉         | 116/1184 [00:02<00:13, 81.57it/s]Loading weights:  11%|█         | 130/1184 [00:02<00:12, 87.50it/s]Loading weights:  12%|█▎        | 148/1184 [00:02<00:10, 102.61it/s]Loading weights:  13%|█▎        | 159/1184 [00:02<00:10, 94.71it/s] Loading weights:  15%|█▍        | 172/1184 [00:02<00:09, 102.48it/s]Loading weights:  15%|█▌        | 183/1184 [00:02<00:11, 85.22it/s] Loading weights:  17%|█▋        | 199/1184 [00:02<00:11, 84.01it/s]Loading weights:  19%|█▊        | 220/1184 [00:03<00:09, 105.31it/s]Loading weights:  20%|█▉        | 232/1184 [00:03<00:09, 105.49it/s]Loading weights:  21%|██        | 244/1184 [00:03<00:09, 99.03it/s] Loading weights:  22%|██▏       | 255/1184 [00:03<00:12, 72.58it/s]Loading weights:  24%|██▎       | 279/1184 [00:03<00:09, 96.52it/s]Loading weights:  25%|██▍       | 291/1184 [00:03<00:08, 99.41it/s]Loading weights:  26%|██▌       | 302/1184 [00:04<00:11, 74.96it/s]Loading weights:  27%|██▋       | 325/1184 [00:04<00:09, 91.10it/s]Loading weights:  29%|██▊       | 340/1184 [00:04<00:08, 96.20it/s]Loading weights:  30%|██▉       | 355/1184 [00:04<00:09, 85.56it/s]Loading weights:  32%|███▏      | 380/1184 [00:04<00:07, 109.36it/s]Loading weights:  33%|███▎      | 395/1184 [00:04<00:07, 100.38it/s]Loading weights:  35%|███▍      | 410/1184 [00:05<00:07, 104.42it/s]Loading weights:  36%|███▌      | 422/1184 [00:05<00:07, 98.07it/s] Loading weights:  37%|███▋      | 438/1184 [00:05<00:06, 109.52it/s]Loading weights:  38%|███▊      | 451/1184 [00:05<00:06, 111.29it/s]Loading weights:  39%|███▉      | 463/1184 [00:05<00:07, 97.17it/s] Loading weights:  40%|████      | 474/1184 [00:05<00:07, 94.63it/s]Loading weights:  41%|████▏     | 490/1184 [00:05<00:06, 104.65it/s]Loading weights:  42%|████▏     | 501/1184 [00:06<00:07, 89.81it/s] Loading weights:  44%|████▎     | 516/1184 [00:06<00:07, 88.83it/s]Loading weights:  45%|████▍     | 529/1184 [00:06<00:06, 95.99it/s]Loading weights:  46%|████▌     | 540/1184 [00:06<00:07, 87.44it/s]Loading weights:  47%|████▋     | 557/1184 [00:06<00:06, 97.81it/s]Loading weights:  48%|████▊     | 568/1184 [00:06<00:06, 93.12it/s]Loading weights:  49%|████▉     | 580/1184 [00:06<00:06, 93.46it/s]Loading weights:  50%|█████     | 592/1184 [00:07<00:06, 90.07it/s]Loading weights:  52%|█████▏    | 611/1184 [00:07<00:05, 110.88it/s]Loading weights:  53%|█████▎    | 623/1184 [00:07<00:05, 96.91it/s] Loading weights:  54%|█████▎    | 635/1184 [00:07<00:05, 99.86it/s]Loading weights:  55%|█████▍    | 648/1184 [00:07<00:05, 92.36it/s]Loading weights:  56%|█████▌    | 660/1184 [00:07<00:05, 93.56it/s]Loading weights:  57%|█████▋    | 678/1184 [00:07<00:04, 108.04it/s]Loading weights:  58%|█████▊    | 690/1184 [00:08<00:05, 95.42it/s] Loading weights:  59%|█████▉    | 703/1184 [00:08<00:04, 101.04it/s]Loading weights:  60%|██████    | 714/1184 [00:08<00:04, 94.14it/s] Loading weights:  62%|██████▏   | 729/1184 [00:08<00:04, 98.31it/s]Loading weights:  62%|██████▎   | 740/1184 [00:08<00:04, 94.11it/s]Loading weights:  64%|██████▎   | 753/1184 [00:08<00:04, 87.33it/s]Loading weights:  65%|██████▍   | 765/1184 [00:08<00:04, 84.57it/s]Loading weights:  66%|██████▌   | 780/1184 [00:08<00:04, 94.33it/s]Loading weights:  67%|██████▋   | 790/1184 [00:09<00:04, 93.73it/s]Loading weights:  68%|██████▊   | 806/1184 [00:09<00:03, 98.42it/s]Loading weights:  69%|██████▉   | 819/1184 [00:09<00:03, 96.93it/s]Loading weights:  70%|███████   | 831/1184 [00:09<00:04, 75.37it/s]Loading weights:  79%|███████▉  | 939/1184 [00:09<00:00, 273.93it/s]Loading weights:  97%|█████████▋| 1143/1184 [00:09<00:00, 662.01it/s]Loading weights: 100%|██████████| 1184/1184 [00:09<00:00, 119.93it/s]
+adapter=models/qwen35-27b-sd-r2-all-r16/fold0/checkpoint-900 merged
+progress 10/341 rate=0.338/s
+progress 20/341 rate=0.349/s
+progress 30/341 rate=0.351/s
+progress 40/341 rate=0.348/s
+progress 50/341 rate=0.350/s
+progress 60/341 rate=0.348/s
+progress 70/341 rate=0.348/s
+progress 80/341 rate=0.350/s
+progress 90/341 rate=0.352/s
+progress 100/341 rate=0.352/s
+progress 110/341 rate=0.350/s
+progress 120/341 rate=0.350/s
+progress 130/341 rate=0.351/s
+progress 140/341 rate=0.351/s
+progress 150/341 rate=0.350/s
+progress 160/341 rate=0.349/s
+progress 170/341 rate=0.349/s
+progress 180/341 rate=0.348/s
+progress 190/341 rate=0.348/s
+progress 200/341 rate=0.348/s
+progress 210/341 rate=0.348/s
+progress 220/341 rate=0.349/s
+progress 230/341 rate=0.349/s
+progress 240/341 rate=0.349/s
+progress 250/341 rate=0.348/s
+progress 260/341 rate=0.348/s
+progress 270/341 rate=0.349/s
+progress 280/341 rate=0.349/s
+progress 290/341 rate=0.349/s
+progress 300/341 rate=0.349/s
+progress 310/341 rate=0.350/s
+progress 320/341 rate=0.349/s
+progress 330/341 rate=0.349/s
+progress 340/341 rate=0.349/s
+DONE n=341 elapsed=977s

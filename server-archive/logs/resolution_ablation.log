@@ -1,0 +1,15 @@
+=== Query only: max_pixels=1003520 ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.02it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.02it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=638976 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.74, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6544147113086956, "real_acc_05": 0.8329113924050633, "real_mean_iou": 0.763312031287941, "real_valid_rate": 1.0, "selection_score": 0.8050379746835442}
+done stage=eval adapters=['query'] best_score=0.805038
+peak_memory_mib=19634 max_pixels=1003520
+=== Query only: max_pixels=1204224 ===
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.12s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.09s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.09s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.06it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.00it/s]
+stage=eval records=3903 train=3508 val=395 train_adapters=['query'] trainable_params=638976 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.74, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6544147113086956, "real_acc_05": 0.8329113924050633, "real_mean_iou": 0.763312031287941, "real_valid_rate": 1.0, "selection_score": 0.8050379746835442}
+done stage=eval adapters=['query'] best_score=0.805038
+peak_memory_mib=19634 max_pixels=1204224
+ALL_DONE

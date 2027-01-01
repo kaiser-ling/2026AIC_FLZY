@@ -1,0 +1,58 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.29s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.29s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.31s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.11s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.18s/it]
+stage=depth records=3903 train=3508 val=395 train_adapters=['depth'] trainable_params=138240 total_steps=439
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+initial_metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6468580586614536, "real_acc_05": 0.875, "real_mean_iou": 0.7755711610766736, "real_valid_rate": 1.0, "selection_score": 0.8674999999999999}
+epoch=1 blocks=2982
+first_gradient_max=5.073547e-04
+step=10/439 loss=0.4436 lr=2.273e-05 examples=80 skipped=0 examples_per_second=0.441 memory_gib=35.14
+step=20/439 loss=0.4378 lr=4.545e-05 examples=160 skipped=0 examples_per_second=0.442 memory_gib=35.14
+step=30/439 loss=0.4436 lr=4.995e-05 examples=240 skipped=0 examples_per_second=0.441 memory_gib=35.14
+step=40/439 loss=0.4502 lr=4.977e-05 examples=320 skipped=0 examples_per_second=0.437 memory_gib=35.14
+step=50/439 loss=0.4508 lr=4.945e-05 examples=400 skipped=0 examples_per_second=0.442 memory_gib=35.14
+step=60/439 loss=0.4553 lr=4.898e-05 examples=480 skipped=0 examples_per_second=0.444 memory_gib=35.15
+step=70/439 loss=0.4541 lr=4.838e-05 examples=560 skipped=0 examples_per_second=0.448 memory_gib=35.15
+step=80/439 loss=0.4577 lr=4.765e-05 examples=640 skipped=0 examples_per_second=0.450 memory_gib=35.15
+step=90/439 loss=0.4605 lr=4.679e-05 examples=720 skipped=0 examples_per_second=0.448 memory_gib=35.15
+step=100/439 loss=0.4599 lr=4.581e-05 examples=800 skipped=0 examples_per_second=0.447 memory_gib=35.15
+metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.653302453419073, "real_acc_05": 0.875, "real_mean_iou": 0.7755801050779547, "real_valid_rate": 1.0, "selection_score": 0.8674999999999999}
+early_stop_wait=1/3
+step=110/439 loss=0.4630 lr=4.470e-05 examples=880 skipped=0 examples_per_second=0.426 memory_gib=35.15
+step=120/439 loss=0.4639 lr=4.349e-05 examples=960 skipped=0 examples_per_second=0.429 memory_gib=35.15
+step=130/439 loss=0.4620 lr=4.217e-05 examples=1040 skipped=0 examples_per_second=0.430 memory_gib=35.15
+step=140/439 loss=0.4619 lr=4.075e-05 examples=1120 skipped=0 examples_per_second=0.431 memory_gib=35.15
+step=150/439 loss=0.4601 lr=3.925e-05 examples=1200 skipped=0 examples_per_second=0.432 memory_gib=35.15
+step=160/439 loss=0.4590 lr=3.766e-05 examples=1280 skipped=0 examples_per_second=0.434 memory_gib=35.15
+step=170/439 loss=0.4580 lr=3.600e-05 examples=1360 skipped=0 examples_per_second=0.436 memory_gib=35.15
+step=180/439 loss=0.4601 lr=3.428e-05 examples=1440 skipped=0 examples_per_second=0.438 memory_gib=35.15
+step=190/439 loss=0.4609 lr=3.251e-05 examples=1520 skipped=0 examples_per_second=0.439 memory_gib=35.15
+step=200/439 loss=0.4608 lr=3.069e-05 examples=1600 skipped=0 examples_per_second=0.441 memory_gib=35.15
+metrics={"mosaic_acc_05": 0.85, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6591650718481221, "real_acc_05": 0.9, "real_mean_iou": 0.7981559781649279, "real_valid_rate": 1.0, "selection_score": 0.885}
+best_score=0.885000
+step=210/439 loss=0.4594 lr=2.885e-05 examples=1680 skipped=0 examples_per_second=0.432 memory_gib=35.15
+step=220/439 loss=0.4586 lr=2.698e-05 examples=1760 skipped=0 examples_per_second=0.434 memory_gib=35.15
+step=230/439 loss=0.4585 lr=2.509e-05 examples=1840 skipped=0 examples_per_second=0.436 memory_gib=35.15
+step=240/439 loss=0.4583 lr=2.321e-05 examples=1920 skipped=0 examples_per_second=0.437 memory_gib=35.15
+step=250/439 loss=0.4584 lr=2.134e-05 examples=2000 skipped=0 examples_per_second=0.438 memory_gib=35.15
+step=260/439 loss=0.4578 lr=1.949e-05 examples=2080 skipped=0 examples_per_second=0.439 memory_gib=35.15
+step=270/439 loss=0.4584 lr=1.767e-05 examples=2160 skipped=0 examples_per_second=0.439 memory_gib=35.15
+step=280/439 loss=0.4597 lr=1.589e-05 examples=2240 skipped=0 examples_per_second=0.439 memory_gib=35.15
+step=290/439 loss=0.4598 lr=1.417e-05 examples=2320 skipped=0 examples_per_second=0.441 memory_gib=35.15
+step=300/439 loss=0.4605 lr=1.250e-05 examples=2400 skipped=0 examples_per_second=0.442 memory_gib=35.15
+metrics={"mosaic_acc_05": 0.8, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6463925740215142, "real_acc_05": 0.875, "real_mean_iou": 0.7775955563614425, "real_valid_rate": 1.0, "selection_score": 0.8524999999999999}
+early_stop_wait=1/3
+step=310/439 loss=0.4600 lr=1.091e-05 examples=2480 skipped=0 examples_per_second=0.435 memory_gib=35.15
+step=320/439 loss=0.4604 lr=9.392e-06 examples=2560 skipped=0 examples_per_second=0.436 memory_gib=35.15
+step=330/439 loss=0.4604 lr=7.966e-06 examples=2640 skipped=0 examples_per_second=0.437 memory_gib=35.15
+step=340/439 loss=0.4600 lr=6.637e-06 examples=2720 skipped=0 examples_per_second=0.437 memory_gib=35.15
+step=350/439 loss=0.4606 lr=5.412e-06 examples=2800 skipped=0 examples_per_second=0.439 memory_gib=35.15
+step=360/439 loss=0.4595 lr=4.299e-06 examples=2880 skipped=0 examples_per_second=0.440 memory_gib=35.15
+step=370/439 loss=0.4605 lr=3.302e-06 examples=2960 skipped=0 examples_per_second=0.441 memory_gib=35.15
+step=380/439 loss=0.4618 lr=2.429e-06 examples=3040 skipped=0 examples_per_second=0.442 memory_gib=35.15
+step=390/439 loss=0.4634 lr=1.684e-06 examples=3120 skipped=0 examples_per_second=0.443 memory_gib=35.15
+step=400/439 loss=0.4629 lr=1.071e-06 examples=3200 skipped=0 examples_per_second=0.444 memory_gib=35.15
+metrics={"mosaic_acc_05": 0.8, "mosaic_collapse_rate": 0.0, "mosaic_mean_iou": 0.6489718981415539, "real_acc_05": 0.875, "real_mean_iou": 0.7764176144148378, "real_valid_rate": 1.0, "selection_score": 0.8524999999999999}
+early_stop_wait=2/3
+step=410/439 loss=0.4629 lr=5.943e-07 examples=3280 skipped=0 examples_per_second=0.440 memory_gib=35.15
+step=420/439 loss=0.4637 lr=2.557e-07 examples=3360 skipped=0 examples_per_second=0.441 memory_gib=35.15
+step=430/439 loss=0.4636 lr=5.745e-08 examples=3440 skipped=0 examples_per_second=0.441 memory_gib=35.15
+done stage=depth steps=438 examples=3508 skipped=0 best_score=0.885000

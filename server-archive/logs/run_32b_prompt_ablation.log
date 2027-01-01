@@ -1,0 +1,141 @@
+name=new93_old prompt_variant=old total=93 completed=0 pending=93
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:15,  1.16s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.07s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:10,  1.01it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:09,  1.09it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.15it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.19it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:06<00:05,  1.19it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:07<00:05,  1.16it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:08<00:04,  1.12it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:09<00:03,  1.07it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:10<00:02,  1.03it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:11<00:01,  1.02it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:12<00:00,  1.02it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.09it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+new93_old [25/93] rate=0.260q/s acc_05=0.7600 valid=1.0000
+new93_old [50/93] rate=0.259q/s acc_05=0.8600 valid=1.0000
+new93_old [75/93] rate=0.261q/s acc_05=0.7867 valid=1.0000
+new93_old [93/93] rate=0.261q/s acc_05=0.8172 valid=1.0000
+DONE name=new93_old total=93 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/new93_old.jsonl
+name=new93_minimal prompt_variant=minimal total=93 completed=0 pending=93
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:17,  1.33s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:14,  1.21s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:12,  1.12s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:10,  1.03s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:05<00:08,  1.02it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:06<00:07,  1.06it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:07<00:06,  1.06it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:08<00:05,  1.03it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:09<00:04,  1.00it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:10<00:04,  1.05s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:11<00:03,  1.09s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:12<00:02,  1.10s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:13<00:01,  1.11s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:14<00:00,  1.02s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:14<00:00,  1.04s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+new93_minimal [25/93] rate=0.268q/s acc_05=0.8000 valid=1.0000
+new93_minimal [50/93] rate=0.269q/s acc_05=0.8800 valid=1.0000
+new93_minimal [75/93] rate=0.270q/s acc_05=0.7867 valid=1.0000
+new93_minimal [93/93] rate=0.270q/s acc_05=0.8172 valid=1.0000
+DONE name=new93_minimal total=93 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/new93_minimal.jsonl
+name=new93_full prompt_variant=full total=93 completed=0 pending=93
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:14,  1.15s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.06s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:10,  1.05it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.17it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.24it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.30it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.32it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.30it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:03,  1.27it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.23it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.20it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.13it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.18it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+new93_full [25/93] rate=0.261q/s acc_05=0.8400 valid=1.0000
+new93_full [50/93] rate=0.265q/s acc_05=0.9000 valid=1.0000
+new93_full [75/93] rate=0.266q/s acc_05=0.8133 valid=1.0000
+new93_full [93/93] rate=0.266q/s acc_05=0.8387 valid=1.0000
+DONE name=new93_full total=93 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/new93_full.jsonl
+name=old395_old prompt_variant=old total=395 completed=0 pending=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:13,  1.07s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:11,  1.04it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.17it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:07,  1.31it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:03<00:06,  1.41it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:05,  1.47it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:04,  1.49it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:05<00:04,  1.47it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:06<00:03,  1.44it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:07<00:02,  1.38it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:08<00:02,  1.26it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.17it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.27it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+old395_old [25/395] rate=0.260q/s acc_05=0.9200 valid=1.0000
+old395_old [50/395] rate=0.258q/s acc_05=0.8000 valid=1.0000
+old395_old [75/395] rate=0.258q/s acc_05=0.8667 valid=1.0000
+old395_old [100/395] rate=0.258q/s acc_05=0.9000 valid=1.0000
+old395_old [125/395] rate=0.258q/s acc_05=0.9200 valid=1.0000
+old395_old [150/395] rate=0.258q/s acc_05=0.9333 valid=1.0000
+old395_old [175/395] rate=0.258q/s acc_05=0.9371 valid=1.0000
+old395_old [200/395] rate=0.258q/s acc_05=0.9150 valid=1.0000
+old395_old [225/395] rate=0.258q/s acc_05=0.9200 valid=1.0000
+old395_old [250/395] rate=0.258q/s acc_05=0.9280 valid=1.0000
+old395_old [275/395] rate=0.259q/s acc_05=0.8982 valid=1.0000
+old395_old [300/395] rate=0.259q/s acc_05=0.8800 valid=1.0000
+old395_old [325/395] rate=0.259q/s acc_05=0.8369 valid=1.0000
+old395_old [350/395] rate=0.259q/s acc_05=0.8429 valid=1.0000
+old395_old [375/395] rate=0.259q/s acc_05=0.8533 valid=1.0000
+old395_old [395/395] rate=0.259q/s acc_05=0.8405 valid=1.0000
+DONE name=old395_old total=395 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/old395_old.jsonl
+name=old395_minimal prompt_variant=minimal total=395 completed=0 pending=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:14,  1.15s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.06s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:10,  1.02it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.11it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.18it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:05<00:06,  1.29it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.28it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.23it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:04,  1.18it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.12it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.08it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.06it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:12<00:00,  1.13it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+old395_minimal [25/395] rate=0.269q/s acc_05=0.8800 valid=1.0000
+old395_minimal [50/395] rate=0.270q/s acc_05=0.8000 valid=1.0000
+old395_minimal [75/395] rate=0.269q/s acc_05=0.8667 valid=1.0000
+old395_minimal [100/395] rate=0.269q/s acc_05=0.9000 valid=1.0000
+old395_minimal [125/395] rate=0.269q/s acc_05=0.9200 valid=1.0000
+old395_minimal [150/395] rate=0.269q/s acc_05=0.9333 valid=1.0000
+old395_minimal [175/395] rate=0.269q/s acc_05=0.9429 valid=1.0000
+old395_minimal [200/395] rate=0.269q/s acc_05=0.9200 valid=1.0000
+old395_minimal [225/395] rate=0.269q/s acc_05=0.9244 valid=1.0000
+old395_minimal [250/395] rate=0.269q/s acc_05=0.9320 valid=1.0000
+old395_minimal [275/395] rate=0.269q/s acc_05=0.9018 valid=1.0000
+old395_minimal [300/395] rate=0.270q/s acc_05=0.8833 valid=1.0000
+old395_minimal [325/395] rate=0.270q/s acc_05=0.8400 valid=1.0000
+old395_minimal [350/395] rate=0.270q/s acc_05=0.8457 valid=1.0000
+old395_minimal [375/395] rate=0.270q/s acc_05=0.8560 valid=1.0000
+old395_minimal [395/395] rate=0.270q/s acc_05=0.8405 valid=1.0000
+DONE name=old395_minimal total=395 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/old395_minimal.jsonl
+name=old395_full prompt_variant=full total=395 completed=0 pending=395
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:14,  1.14s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:12,  1.05s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:10,  1.06it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.18it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.26it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:05,  1.35it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.35it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.33it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:03,  1.30it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:08<00:03,  1.24it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:09<00:02,  1.18it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:10<00:01,  1.12it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:11<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:11<00:00,  1.19it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+old395_full [25/395] rate=0.269q/s acc_05=0.9200 valid=1.0000
+old395_full [50/395] rate=0.269q/s acc_05=0.8200 valid=1.0000
+old395_full [75/395] rate=0.269q/s acc_05=0.8800 valid=1.0000
+old395_full [100/395] rate=0.270q/s acc_05=0.9100 valid=1.0000
+old395_full [125/395] rate=0.269q/s acc_05=0.9280 valid=1.0000
+old395_full [150/395] rate=0.270q/s acc_05=0.9400 valid=1.0000
+old395_full [175/395] rate=0.270q/s acc_05=0.9486 valid=1.0000
+old395_full [200/395] rate=0.270q/s acc_05=0.9250 valid=1.0000
+old395_full [225/395] rate=0.270q/s acc_05=0.9289 valid=1.0000
+old395_full [250/395] rate=0.270q/s acc_05=0.9360 valid=1.0000
+old395_full [275/395] rate=0.269q/s acc_05=0.9055 valid=1.0000
+old395_full [300/395] rate=0.269q/s acc_05=0.8900 valid=1.0000
+old395_full [325/395] rate=0.269q/s acc_05=0.8492 valid=1.0000
+old395_full [350/395] rate=0.269q/s acc_05=0.8571 valid=1.0000
+old395_full [375/395] rate=0.269q/s acc_05=0.8667 valid=1.0000
+old395_full [395/395] rate=0.269q/s acc_05=0.8532 valid=1.0000
+DONE name=old395_full total=395 adapters=[] output=/root/autodl-tmp/AIC_QWENVL/analysis/prompt_ablation_32b/old395_full.jsonl
+{
+  "old": {
+    "count": 93,
+    "acc_05": 0.8172043010752689,
+    "mean_iou": 0.6987491564672731,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8410416666666667,
+    "image_macro_acc_05": 0.8434108527131783
+  },
+  "minimal": {
+    "count": 93,
+    "acc_05": 0.8172043010752689,
+    "mean_iou": 0.6976952778941685,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.843125,
+    "image_macro_acc_05": 0.8453488372093023
+  },
+  "full": {
+    "count": 93,
+    "acc_05": 0.8387096774193549,
+    "mean_iou": 0.7165212072078163,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8525,
+    "image_macro_acc_05": 0.8569767441860465
+  }
+}
+minimal: mean_delta=-0.001054 rescued=1 harmed=1 improved_005=2 worsened_005=6
+full: mean_delta=0.017772 rescued=2 harmed=0 improved_005=4 worsened_005=2
+{
+  "old": {
+    "count": 395,
+    "acc_05": 0.8405063291139241,
+    "mean_iou": 0.7412514414930663,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8402777777777779,
+    "image_macro_acc_05": 0.8405063291139241
+  },
+  "minimal": {
+    "count": 395,
+    "acc_05": 0.8405063291139241,
+    "mean_iou": 0.7482855547216632,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8402777777777779,
+    "image_macro_acc_05": 0.8405063291139241
+  },
+  "full": {
+    "count": 395,
+    "acc_05": 0.8531645569620253,
+    "mean_iou": 0.7549734426921916,
+    "valid_rate": 1.0,
+    "sequence_macro_acc_05": 0.8530555555555555,
+    "image_macro_acc_05": 0.8531645569620253
+  }
+}
+minimal: mean_delta=0.007034 rescued=3 harmed=3 improved_005=12 worsened_005=3
+full: mean_delta=0.013722 rescued=6 harmed=1 improved_005=17 worsened_005=2
+ALL_32B_PROMPT_ABLATION_DONE

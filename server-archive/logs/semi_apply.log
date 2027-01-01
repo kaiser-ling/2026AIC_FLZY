@@ -1,0 +1,16 @@
+A: 621 items -> 986 queries replaced
+B: 1157 queries replaced
+M: 168 queries replaced
+wrote output/semi/submission_semi_sd_r1_e_ABvM.json: 5691 entries, primary=5691 secondary=0 fallback=0
+wrote output/semi/submission_semi_sd_r1_e_ABvM.zip
+Traceback (most recent call last):
+  File "/root/autodl-tmp/AIC_QWENVL/v7code/src/validate_submission.py", line 35, in <module>
+    main()
+  File "/root/autodl-tmp/AIC_QWENVL/v7code/src/validate_submission.py", line 21, in main
+    prediction = json.load(handle)
+                 ^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+                 ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd0 in position 14: invalid continuation byte

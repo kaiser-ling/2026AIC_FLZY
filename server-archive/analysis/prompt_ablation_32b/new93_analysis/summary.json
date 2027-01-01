@@ -1,0 +1,1574 @@
+{
+  "overall": {
+    "old": {
+      "count": 93,
+      "acc_05": 0.8172043010752689,
+      "mean_iou": 0.6987491564672731,
+      "valid_rate": 1.0,
+      "sequence_macro_acc_05": 0.8410416666666667,
+      "image_macro_acc_05": 0.8434108527131783
+    },
+    "minimal": {
+      "count": 93,
+      "acc_05": 0.8172043010752689,
+      "mean_iou": 0.6976952778941685,
+      "valid_rate": 1.0,
+      "sequence_macro_acc_05": 0.843125,
+      "image_macro_acc_05": 0.8453488372093023
+    },
+    "full": {
+      "count": 93,
+      "acc_05": 0.8387096774193549,
+      "mean_iou": 0.7165212072078163,
+      "valid_rate": 1.0,
+      "sequence_macro_acc_05": 0.8525,
+      "image_macro_acc_05": 0.8569767441860465
+    }
+  },
+  "groups": {
+    "target_size": {
+      "large_>=5%": {
+        "old": {
+          "count": 9,
+          "acc_05": 1.0,
+          "mean_iou": 0.9104968521368018,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        },
+        "minimal": {
+          "count": 9,
+          "acc_05": 1.0,
+          "mean_iou": 0.8941409691881427,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        },
+        "full": {
+          "count": 9,
+          "acc_05": 1.0,
+          "mean_iou": 0.8930906983884557,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        }
+      },
+      "medium_1-5%": {
+        "old": {
+          "count": 32,
+          "acc_05": 0.875,
+          "mean_iou": 0.7845113764696415,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8777777777777778,
+          "image_macro_acc_05": 0.8796296296296297
+        },
+        "minimal": {
+          "count": 32,
+          "acc_05": 0.875,
+          "mean_iou": 0.7854787934819859,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8777777777777778,
+          "image_macro_acc_05": 0.8796296296296297
+        },
+        "full": {
+          "count": 32,
+          "acc_05": 0.90625,
+          "mean_iou": 0.8127308812947431,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.888888888888889,
+          "image_macro_acc_05": 0.8981481481481483
+        }
+      },
+      "small_<1%": {
+        "old": {
+          "count": 52,
+          "acc_05": 0.75,
+          "mean_iou": 0.6093237660614741,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8160714285714287,
+          "image_macro_acc_05": 0.8116666666666668
+        },
+        "minimal": {
+          "count": 52,
+          "acc_05": 0.75,
+          "mean_iou": 0.6096744371161699,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.819047619047619,
+          "image_macro_acc_05": 0.8144444444444444
+        },
+        "full": {
+          "count": 52,
+          "acc_05": 0.7692307692307693,
+          "mean_iou": 0.6267551496807509,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8279761904761905,
+          "image_macro_acc_05": 0.8227777777777778
+        }
+      }
+    },
+    "brightness": {
+      "high": {
+        "old": {
+          "count": 30,
+          "acc_05": 0.8333333333333334,
+          "mean_iou": 0.690564198633984,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9020833333333333,
+          "image_macro_acc_05": 0.9020833333333333
+        },
+        "minimal": {
+          "count": 30,
+          "acc_05": 0.8333333333333334,
+          "mean_iou": 0.690353017816956,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9020833333333333,
+          "image_macro_acc_05": 0.9020833333333333
+        },
+        "full": {
+          "count": 30,
+          "acc_05": 0.8333333333333334,
+          "mean_iou": 0.6948964847988139,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9020833333333333,
+          "image_macro_acc_05": 0.9020833333333333
+        }
+      },
+      "low": {
+        "old": {
+          "count": 35,
+          "acc_05": 0.8857142857142857,
+          "mean_iou": 0.7561847984811524,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9166666666666666,
+          "image_macro_acc_05": 0.9166666666666666
+        },
+        "minimal": {
+          "count": 35,
+          "acc_05": 0.8857142857142857,
+          "mean_iou": 0.7549458525856632,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9166666666666666,
+          "image_macro_acc_05": 0.9166666666666666
+        },
+        "full": {
+          "count": 35,
+          "acc_05": 0.9142857142857143,
+          "mean_iou": 0.7821288025764557,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9333333333333333,
+          "image_macro_acc_05": 0.9333333333333333
+        }
+      },
+      "medium": {
+        "old": {
+          "count": 28,
+          "acc_05": 0.7142857142857143,
+          "mean_iou": 0.635724201628448,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.6439393939393939,
+          "image_macro_acc_05": 0.6736111111111112
+        },
+        "minimal": {
+          "count": 28,
+          "acc_05": 0.7142857142857143,
+          "mean_iou": 0.6339987667553848,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.6515151515151515,
+          "image_macro_acc_05": 0.6805555555555555
+        },
+        "full": {
+          "count": 28,
+          "acc_05": 0.75,
+          "mean_iou": 0.6576810584352343,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.6742424242424243,
+          "image_macro_acc_05": 0.7013888888888888
+        }
+      }
+    },
+    "depth_validity": {
+      "high": {
+        "old": {
+          "count": 30,
+          "acc_05": 0.8,
+          "mean_iou": 0.6889994150077638,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.857843137254902,
+          "image_macro_acc_05": 0.857843137254902
+        },
+        "minimal": {
+          "count": 30,
+          "acc_05": 0.8,
+          "mean_iou": 0.7018545438350708,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8627450980392156,
+          "image_macro_acc_05": 0.8627450980392156
+        },
+        "full": {
+          "count": 30,
+          "acc_05": 0.8333333333333334,
+          "mean_iou": 0.72498635096859,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8774509803921569,
+          "image_macro_acc_05": 0.8774509803921569
+        }
+      },
+      "low": {
+        "old": {
+          "count": 34,
+          "acc_05": 0.7352941176470589,
+          "mean_iou": 0.6334572422046308,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8122222222222223,
+          "image_macro_acc_05": 0.8122222222222223
+        },
+        "minimal": {
+          "count": 34,
+          "acc_05": 0.7352941176470589,
+          "mean_iou": 0.626019180754664,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8122222222222223,
+          "image_macro_acc_05": 0.8122222222222223
+        },
+        "full": {
+          "count": 34,
+          "acc_05": 0.7647058823529411,
+          "mean_iou": 0.653012010037195,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8288888888888889,
+          "image_macro_acc_05": 0.8288888888888889
+        }
+      },
+      "medium": {
+        "old": {
+          "count": 29,
+          "acc_05": 0.9310344827586207,
+          "mean_iou": 0.7853842367677945,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8333333333333334,
+          "image_macro_acc_05": 0.8636363636363636
+        },
+        "minimal": {
+          "count": 29,
+          "acc_05": 0.9310344827586207,
+          "mean_iou": 0.7774266339119642,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8333333333333334,
+          "image_macro_acc_05": 0.8636363636363636
+        },
+        "full": {
+          "count": 29,
+          "acc_05": 0.9310344827586207,
+          "mean_iou": 0.7822232206898138,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8333333333333334,
+          "image_macro_acc_05": 0.8636363636363636
+        }
+      }
+    },
+    "query_tag": {
+      "color": {
+        "old": {
+          "count": 60,
+          "acc_05": 0.8166666666666667,
+          "mean_iou": 0.6853397018795164,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8350000000000001,
+          "image_macro_acc_05": 0.8409090909090909
+        },
+        "minimal": {
+          "count": 60,
+          "acc_05": 0.8,
+          "mean_iou": 0.6748705594580837,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8266666666666667,
+          "image_macro_acc_05": 0.8333333333333334
+        },
+        "full": {
+          "count": 60,
+          "acc_05": 0.8333333333333334,
+          "mean_iou": 0.6990175922432436,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8416666666666667,
+          "image_macro_acc_05": 0.8560606060606061
+        }
+      },
+      "ordinal": {
+        "old": {
+          "count": 23,
+          "acc_05": 0.7391304347826086,
+          "mean_iou": 0.6398729092708089,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.7515151515151515,
+          "image_macro_acc_05": 0.7435897435897435
+        },
+        "minimal": {
+          "count": 23,
+          "acc_05": 0.782608695652174,
+          "mean_iou": 0.6734445207247421,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.7969696969696969,
+          "image_macro_acc_05": 0.782051282051282
+        },
+        "full": {
+          "count": 23,
+          "acc_05": 0.8260869565217391,
+          "mean_iou": 0.709445743950631,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8151515151515152,
+          "image_macro_acc_05": 0.8205128205128205
+        }
+      },
+      "other": {
+        "old": {
+          "count": 9,
+          "acc_05": 0.8888888888888888,
+          "mean_iou": 0.7963871738858169,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.875,
+          "image_macro_acc_05": 0.875
+        },
+        "minimal": {
+          "count": 9,
+          "acc_05": 0.8888888888888888,
+          "mean_iou": 0.7926302356982377,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.875,
+          "image_macro_acc_05": 0.875
+        },
+        "full": {
+          "count": 9,
+          "acc_05": 0.8888888888888888,
+          "mean_iou": 0.79754866995555,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.875,
+          "image_macro_acc_05": 0.875
+        }
+      },
+      "person": {
+        "old": {
+          "count": 10,
+          "acc_05": 0.9,
+          "mean_iou": 0.699592082297088,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9444444444444444,
+          "image_macro_acc_05": 0.9444444444444444
+        },
+        "minimal": {
+          "count": 10,
+          "acc_05": 0.9,
+          "mean_iou": 0.6936784075365484,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9444444444444444,
+          "image_macro_acc_05": 0.9444444444444444
+        },
+        "full": {
+          "count": 10,
+          "acc_05": 0.9,
+          "mean_iou": 0.6987215572492382,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9444444444444444,
+          "image_macro_acc_05": 0.9444444444444444
+        }
+      },
+      "relation": {
+        "old": {
+          "count": 14,
+          "acc_05": 0.9285714285714286,
+          "mean_iou": 0.8012137916480964,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9230769230769231,
+          "image_macro_acc_05": 0.9285714285714286
+        },
+        "minimal": {
+          "count": 14,
+          "acc_05": 0.9285714285714286,
+          "mean_iou": 0.8008071088459211,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9230769230769231,
+          "image_macro_acc_05": 0.9285714285714286
+        },
+        "full": {
+          "count": 14,
+          "acc_05": 0.9285714285714286,
+          "mean_iou": 0.8005920681426512,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.9230769230769231,
+          "image_macro_acc_05": 0.9285714285714286
+        }
+      },
+      "spatial": {
+        "old": {
+          "count": 38,
+          "acc_05": 0.8157894736842105,
+          "mean_iou": 0.6824200487353899,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8395061728395062,
+          "image_macro_acc_05": 0.8388888888888889
+        },
+        "minimal": {
+          "count": 38,
+          "acc_05": 0.8157894736842105,
+          "mean_iou": 0.6904806230190282,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8580246913580247,
+          "image_macro_acc_05": 0.8555555555555556
+        },
+        "full": {
+          "count": 38,
+          "acc_05": 0.868421052631579,
+          "mean_iou": 0.7303440986132516,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8858024691358025,
+          "image_macro_acc_05": 0.888888888888889
+        }
+      },
+      "text_sign": {
+        "old": {
+          "count": 10,
+          "acc_05": 0.8,
+          "mean_iou": 0.7011979150884347,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8,
+          "image_macro_acc_05": 0.8
+        },
+        "minimal": {
+          "count": 10,
+          "acc_05": 0.8,
+          "mean_iou": 0.6866306364529493,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8,
+          "image_macro_acc_05": 0.8
+        },
+        "full": {
+          "count": 10,
+          "acc_05": 0.8,
+          "mean_iou": 0.6989806227342319,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8,
+          "image_macro_acc_05": 0.8
+        }
+      },
+      "vehicle": {
+        "old": {
+          "count": 1,
+          "acc_05": 1.0,
+          "mean_iou": 0.9499697633777788,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        },
+        "minimal": {
+          "count": 1,
+          "acc_05": 1.0,
+          "mean_iou": 0.9499697633777788,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        },
+        "full": {
+          "count": 1,
+          "acc_05": 1.0,
+          "mean_iou": 0.9499697633777788,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 1.0,
+          "image_macro_acc_05": 1.0
+        }
+      }
+    },
+    "query_length": {
+      "long_>10": {
+        "old": {
+          "count": 46,
+          "acc_05": 0.8260869565217391,
+          "mean_iou": 0.7198176318705376,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8627450980392156,
+          "image_macro_acc_05": 0.8666666666666666
+        },
+        "minimal": {
+          "count": 46,
+          "acc_05": 0.8478260869565217,
+          "mean_iou": 0.7349512528056878,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8725490196078431,
+          "image_macro_acc_05": 0.8761904761904762
+        },
+        "full": {
+          "count": 46,
+          "acc_05": 0.8478260869565217,
+          "mean_iou": 0.739714569727892,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8725490196078431,
+          "image_macro_acc_05": 0.8761904761904762
+        }
+      },
+      "medium_6-10": {
+        "old": {
+          "count": 39,
+          "acc_05": 0.7948717948717948,
+          "mean_iou": 0.6663718067449427,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8618421052631579,
+          "image_macro_acc_05": 0.8636363636363636
+        },
+        "minimal": {
+          "count": 39,
+          "acc_05": 0.7692307692307693,
+          "mean_iou": 0.6504456283905106,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8486842105263158,
+          "image_macro_acc_05": 0.8522727272727273
+        },
+        "full": {
+          "count": 39,
+          "acc_05": 0.8205128205128205,
+          "mean_iou": 0.6902517658739132,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.868421052631579,
+          "image_macro_acc_05": 0.875
+        }
+      },
+      "short_<=5": {
+        "old": {
+          "count": 8,
+          "acc_05": 0.875,
+          "mean_iou": 0.7354450027948626,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8,
+          "image_macro_acc_05": 0.8
+        },
+        "minimal": {
+          "count": 8,
+          "acc_05": 0.875,
+          "mean_iou": 0.7138154634832641,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8,
+          "image_macro_acc_05": 0.8
+        },
+        "full": {
+          "count": 8,
+          "acc_05": 0.875,
+          "mean_iou": 0.7112228992201607,
+          "valid_rate": 1.0,
+          "sequence_macro_acc_05": 0.8,
+          "image_macro_acc_05": 0.8
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "minimal": {
+      "mean_delta_iou": -0.0010538785731046554,
+      "median_delta_iou": 0.0,
+      "rescued_count": 1,
+      "harmed_count": 1,
+      "improved_005_count": 2,
+      "worsened_005_count": 6,
+      "rescued": [
+        {
+          "id": "044_005_a",
+          "query": "The crane closest to the camera, standing on the large rock beside the pool",
+          "target_area": 0.008873788703999998,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.8247395068294441,
+          "delta_iou": 0.8247395068294441
+        }
+      ],
+      "harmed": [
+        {
+          "id": "272_003_b",
+          "query": "The smallest pale green bud beside the blooming white tulip",
+          "target_area": 0.0010997729920000005,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6795486197757608,
+          "candidate_iou": 0.02916086843082147,
+          "delta_iou": -0.6503877513449393
+        }
+      ],
+      "top_improved": [
+        {
+          "id": "044_005_a",
+          "query": "The crane closest to the camera, standing on the large rock beside the pool",
+          "target_area": 0.008873788703999998,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.8247395068294441,
+          "delta_iou": 0.8247395068294441
+        },
+        {
+          "id": "199_001",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.005938458526000001,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6705576474706414,
+          "candidate_iou": 0.9109456137437795,
+          "delta_iou": 0.24038796627313808
+        },
+        {
+          "id": "010_009",
+          "query": "The orange safety ring mounted on the curved promenade barrier",
+          "target_area": 0.005193363098000001,
+          "query_tags": [
+            "color",
+            "relation"
+          ],
+          "baseline_iou": 0.825391465034965,
+          "candidate_iou": 0.8557197393310265,
+          "delta_iou": 0.030328274296061553
+        },
+        {
+          "id": "355_006_d",
+          "query": "The fawn lowering its head to search beside the thick green post",
+          "target_area": 0.0020919958160000003,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8636637160918043,
+          "candidate_iou": 0.8893209369109023,
+          "delta_iou": 0.025657220819098048
+        },
+        {
+          "id": "258_009_c",
+          "query": "The largest bridge arch in the middle",
+          "target_area": 0.016962729330000002,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.7849341098503113,
+          "candidate_iou": 0.8084988311950202,
+          "delta_iou": 0.023564721344708883
+        },
+        {
+          "id": "258_009",
+          "query": "The rectangular notice sign positioned before the stone bridge over the lake",
+          "target_area": 0.013867250000000005,
+          "query_tags": [
+            "relation",
+            "text_sign"
+          ],
+          "baseline_iou": 0.9420686141304353,
+          "candidate_iou": 0.9654170147591205,
+          "delta_iou": 0.02334840062868515
+        },
+        {
+          "id": "355_006_a",
+          "query": "The window closest to the blue metal door",
+          "target_area": 0.0017213784000000025,
+          "query_tags": [
+            "color",
+            "ordinal"
+          ],
+          "baseline_iou": 0.8273328655532527,
+          "candidate_iou": 0.849922456316633,
+          "delta_iou": 0.022589590763380296
+        },
+        {
+          "id": "191_001",
+          "query": "The small wheeled robot trailing behind the walking person connected by cables",
+          "target_area": 0.005421566937000003,
+          "query_tags": [
+            "relation",
+            "person"
+          ],
+          "baseline_iou": 0.8392518478328179,
+          "candidate_iou": 0.8504418724705891,
+          "delta_iou": 0.01119002463777119
+        },
+        {
+          "id": "355_001_b",
+          "query": "The yellow container house",
+          "target_area": 0.031857769883999985,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.8641604166877125,
+          "candidate_iou": 0.8743811623785103,
+          "delta_iou": 0.010220745690797783
+        },
+        {
+          "id": "039_003_c",
+          "query": "The longest dead branch lying horizontally on the dirt",
+          "target_area": 0.010906929599999983,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.632855156946041,
+          "candidate_iou": 0.6413458707673164,
+          "delta_iou": 0.00849071382127542
+        },
+        {
+          "id": "003_003_c",
+          "query": "The green-and-white business logo on the glass",
+          "target_area": 0.010848296983999998,
+          "query_tags": [
+            "color",
+            "text_sign"
+          ],
+          "baseline_iou": 0.8504507176670602,
+          "candidate_iou": 0.8570195375990523,
+          "delta_iou": 0.006568819931992098
+        },
+        {
+          "id": "368_010_a",
+          "query": "The deer with antlers",
+          "target_area": 0.02367456094000001,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.8248975937282235,
+          "candidate_iou": 0.8306863487719304,
+          "delta_iou": 0.005788755043706906
+        },
+        {
+          "id": "039_003",
+          "query": "The spotted deer positioned deepest in the image",
+          "target_area": 0.013961249999999991,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.9368287707699824,
+          "candidate_iou": 0.9417992110997971,
+          "delta_iou": 0.0049704403298147515
+        },
+        {
+          "id": "355_001",
+          "query": "The white deer standing in the middle of the open dirt enclosure",
+          "target_area": 0.027656293633999993,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.9249596533110366,
+          "candidate_iou": 0.9289987784346655,
+          "delta_iou": 0.004039125123628917
+        },
+        {
+          "id": "039_003_a",
+          "query": "The deer closest to the camera with its rear facing the camera",
+          "target_area": 0.026039336565000012,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.8418367784641986,
+          "candidate_iou": 0.8440596277169371,
+          "delta_iou": 0.0022228492527385235
+        },
+        {
+          "id": "252_002",
+          "query": "The blue traffic sign mounted on the metal pole along the tree-lined street",
+          "target_area": 0.0015278076390000022,
+          "query_tags": [
+            "color",
+            "relation",
+            "text_sign"
+          ],
+          "baseline_iou": 0.1358292708926033,
+          "candidate_iou": 0.13764032783783806,
+          "delta_iou": 0.001811056945234757
+        },
+        {
+          "id": "355_006_e",
+          "query": "The deer closest to the camera",
+          "target_area": 0.13065493492799998,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.9712606727784973,
+          "candidate_iou": 0.9729827661699478,
+          "delta_iou": 0.0017220933914505743
+        },
+        {
+          "id": "293_001",
+          "query": "The grey metal utility enclosure standing among the trees on the grassy hill",
+          "target_area": 0.03499913470300001,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.4747061456027563,
+          "candidate_iou": 0.4763601739846474,
+          "delta_iou": 0.001654028381891104
+        },
+        {
+          "id": "272_003",
+          "query": "The blossoming white tulip standing in the green leafy groundcover",
+          "target_area": 0.0026620312500000003,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.06608816410129095,
+          "candidate_iou": 0.06652583406222666,
+          "delta_iou": 0.00043766996093570765
+        },
+        {
+          "id": "003_003",
+          "query": "The second shortest pinkish-purple flower from the bottom",
+          "target_area": 0.036147114352,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.08281494051049353,
+          "candidate_iou": 0.08281494051049353,
+          "delta_iou": 0.0
+        }
+      ],
+      "top_worsened": [
+        {
+          "id": "272_003_b",
+          "query": "The smallest pale green bud beside the blooming white tulip",
+          "target_area": 0.0010997729920000005,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6795486197757608,
+          "candidate_iou": 0.02916086843082147,
+          "delta_iou": -0.6503877513449393
+        },
+        {
+          "id": "260_009_a",
+          "query": "The circular traffic sign indicating a speed limit of 30",
+          "target_area": 0.0007620575379999991,
+          "query_tags": [
+            "text_sign"
+          ],
+          "baseline_iou": 0.8103392183458125,
+          "candidate_iou": 0.632938154485048,
+          "delta_iou": -0.17740106386076449
+        },
+        {
+          "id": "355_001_c",
+          "query": "The green container house",
+          "target_area": 0.095333666986,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7106287899071307,
+          "candidate_iou": 0.574403584077403,
+          "delta_iou": -0.13622520582972775
+        },
+        {
+          "id": "355_006_c",
+          "query": "The animal standing in front of the stone trough",
+          "target_area": 0.0013448572410000006,
+          "query_tags": [
+            "relation"
+          ],
+          "baseline_iou": 0.7976131421583684,
+          "candidate_iou": 0.7427691334147386,
+          "delta_iou": -0.054844008743629824
+        },
+        {
+          "id": "365_001_a",
+          "query": "The second deer from near to far with clearly visible antlers",
+          "target_area": 0.02446995154799999,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.6172224464143652,
+          "candidate_iou": 0.5648432629351128,
+          "delta_iou": -0.05237918347925241
+        },
+        {
+          "id": "252_002_a",
+          "query": "The person in a pink top with someone's arm around their shoulders",
+          "target_area": 0.005809792044000004,
+          "query_tags": [
+            "color",
+            "spatial",
+            "person"
+          ],
+          "baseline_iou": 0.8040044270753391,
+          "candidate_iou": 0.7535729299484408,
+          "delta_iou": -0.05043149712689832
+        },
+        {
+          "id": "010_009_a",
+          "query": "The distant yellow trash bin",
+          "target_area": 0.0005738192900000016,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7170331555179326,
+          "candidate_iou": 0.667674502284785,
+          "delta_iou": -0.04935865323314759
+        },
+        {
+          "id": "044_005",
+          "query": "The crane standing on the rocks and positioned deeper in the image",
+          "target_area": 0.005206875405000001,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.8867527990035141,
+          "candidate_iou": 0.8375099961101264,
+          "delta_iou": -0.04924280289338767
+        },
+        {
+          "id": "245_003_a",
+          "query": "The distant tree blooming with pink cherry blossoms",
+          "target_area": 0.005379390449999997,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7206306131837835,
+          "candidate_iou": 0.6856689437595349,
+          "delta_iou": -0.03496166942424861
+        },
+        {
+          "id": "306_007_a",
+          "query": "The distant person in red beside the person in a gray coat",
+          "target_area": 0.0009324081120000016,
+          "query_tags": [
+            "color",
+            "spatial",
+            "person"
+          ],
+          "baseline_iou": 0.5290242695813834,
+          "candidate_iou": 0.5091420879230518,
+          "delta_iou": -0.019882181658331555
+        },
+        {
+          "id": "355_001_e",
+          "query": "The outdoor air-conditioning unit in front of the container house",
+          "target_area": 0.003765552803999999,
+          "query_tags": [
+            "relation"
+          ],
+          "baseline_iou": 0.7712015077614085,
+          "candidate_iou": 0.753674200766831,
+          "delta_iou": -0.017527306994577496
+        },
+        {
+          "id": "355_001_d",
+          "query": "The brown fawn peeking into view on the right side of the image",
+          "target_area": 0.0055646611320000015,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8928702868189701,
+          "candidate_iou": 0.8795472455716381,
+          "delta_iou": -0.013323041247331968
+        },
+        {
+          "id": "003_004_a",
+          "query": "The fourth stone bollard from left to right",
+          "target_area": 0.0035563638550000034,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.7479549642425438,
+          "candidate_iou": 0.7372698933247933,
+          "delta_iou": -0.010685070917750505
+        },
+        {
+          "id": "250_001_a",
+          "query": "The large green shrub on the dirt",
+          "target_area": 0.072620712152,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.8684218897940239,
+          "candidate_iou": 0.860229366578893,
+          "delta_iou": -0.008192523215130865
+        },
+        {
+          "id": "365_001",
+          "query": "The antlered deer standing closest to the camera and near the red visitor railing",
+          "target_area": 0.06385248483800003,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.948210348054649,
+          "candidate_iou": 0.9440606309953293,
+          "delta_iou": -0.0041497170593196575
+        },
+        {
+          "id": "039_003_b",
+          "query": "The deer farthest from the wall",
+          "target_area": 0.015307786391999997,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.8781698806801852,
+          "candidate_iou": 0.8740997651696384,
+          "delta_iou": -0.004070115510546812
+        },
+        {
+          "id": "260_009_c",
+          "query": "The highest-flying one of the three red balloons nearest the center of the image",
+          "target_area": 0.0007172859389999991,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.7663311314102557,
+          "candidate_iou": 0.7623201640173204,
+          "delta_iou": -0.004010967392935272
+        },
+        {
+          "id": "054_001",
+          "query": "From left to right, the first flamingo standing upright in the shallow pond",
+          "target_area": 0.008076795215999993,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.8505338973666076,
+          "candidate_iou": 0.8467019749298617,
+          "delta_iou": -0.003831922436745905
+        },
+        {
+          "id": "254_006_a",
+          "query": "The letter \"P\"",
+          "target_area": 0.013854748569999995,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.4015869150724636,
+          "candidate_iou": 0.3981249589080459,
+          "delta_iou": -0.00346195616441769
+        },
+        {
+          "id": "003_003_a",
+          "query": "The conical traffic bollard beside the stone bollard",
+          "target_area": 0.0014344612479999987,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.18878453403155518,
+          "candidate_iou": 0.18668589156547077,
+          "delta_iou": -0.002098642466084405
+        }
+      ]
+    },
+    "full": {
+      "mean_delta_iou": 0.017772050740543294,
+      "median_delta_iou": 0.0,
+      "rescued_count": 2,
+      "harmed_count": 0,
+      "improved_005_count": 4,
+      "worsened_005_count": 2,
+      "rescued": [
+        {
+          "id": "003_003",
+          "query": "The second shortest pinkish-purple flower from the bottom",
+          "target_area": 0.036147114352,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.08281494051049353,
+          "candidate_iou": 0.8478792823733798,
+          "delta_iou": 0.7650643418628863
+        },
+        {
+          "id": "044_005_a",
+          "query": "The crane closest to the camera, standing on the large rock beside the pool",
+          "target_area": 0.008873788703999998,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.790404863442738,
+          "delta_iou": 0.790404863442738
+        }
+      ],
+      "harmed": [],
+      "top_improved": [
+        {
+          "id": "044_005_a",
+          "query": "The crane closest to the camera, standing on the large rock beside the pool",
+          "target_area": 0.008873788703999998,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.0,
+          "candidate_iou": 0.790404863442738,
+          "delta_iou": 0.790404863442738
+        },
+        {
+          "id": "003_003",
+          "query": "The second shortest pinkish-purple flower from the bottom",
+          "target_area": 0.036147114352,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.08281494051049353,
+          "candidate_iou": 0.8478792823733798,
+          "delta_iou": 0.7650643418628863
+        },
+        {
+          "id": "199_001",
+          "query": "The white stuffed toy in the right hand",
+          "target_area": 0.005938458526000001,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6705576474706414,
+          "candidate_iou": 0.9063581388888889,
+          "delta_iou": 0.23580049141824755
+        },
+        {
+          "id": "365_001_a",
+          "query": "The second deer from near to far with clearly visible antlers",
+          "target_area": 0.02446995154799999,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.6172224464143652,
+          "candidate_iou": 0.7292042130286408,
+          "delta_iou": 0.11198176661427561
+        },
+        {
+          "id": "272_003_c",
+          "query": "The plant with purple leaves growing on the dirt",
+          "target_area": 0.0026896148399999987,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.4288288966836733,
+          "candidate_iou": 0.47021238461538445,
+          "delta_iou": 0.04138348793171115
+        },
+        {
+          "id": "260_009_d",
+          "query": "The lowest-flying one of the three red balloons nearest the center of the image",
+          "target_area": 0.0006574746450000014,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.7609660243055602,
+          "candidate_iou": 0.785513315412191,
+          "delta_iou": 0.024547291106630897
+        },
+        {
+          "id": "281_004",
+          "query": "The red sneaker on the right foot of the child on the wooden railing bench",
+          "target_area": 0.0039679023920000025,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8478423914529913,
+          "candidate_iou": 0.8695819399517861,
+          "delta_iou": 0.02173954849879478
+        },
+        {
+          "id": "210_001",
+          "query": "The white rabbit plush doll in a blue dress held in the lowered right hand",
+          "target_area": 0.007673640624999996,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.9175855774589811,
+          "candidate_iou": 0.9340293333385654,
+          "delta_iou": 0.016443755879584354
+        },
+        {
+          "id": "229_004",
+          "query": "The red macaw perched on the right rock formation beside the other macaws",
+          "target_area": 0.006230692553999993,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8558643618131867,
+          "candidate_iou": 0.8714255320279721,
+          "delta_iou": 0.015561170214785425
+        },
+        {
+          "id": "355_006_c",
+          "query": "The animal standing in front of the stone trough",
+          "target_area": 0.0013448572410000006,
+          "query_tags": [
+            "relation"
+          ],
+          "baseline_iou": 0.7976131421583684,
+          "candidate_iou": 0.8106462747585554,
+          "delta_iou": 0.013033132600187014
+        },
+        {
+          "id": "039_003_c",
+          "query": "The longest dead branch lying horizontally on the dirt",
+          "target_area": 0.010906929599999983,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.632855156946041,
+          "candidate_iou": 0.6446992838872845,
+          "delta_iou": 0.011844126941243482
+        },
+        {
+          "id": "191_001",
+          "query": "The small wheeled robot trailing behind the walking person connected by cables",
+          "target_area": 0.005421566937000003,
+          "query_tags": [
+            "relation",
+            "person"
+          ],
+          "baseline_iou": 0.8392518478328179,
+          "candidate_iou": 0.8504418724705891,
+          "delta_iou": 0.01119002463777119
+        },
+        {
+          "id": "355_001",
+          "query": "The white deer standing in the middle of the open dirt enclosure",
+          "target_area": 0.027656293633999993,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.9249596533110366,
+          "candidate_iou": 0.9330733344804317,
+          "delta_iou": 0.008113681169395148
+        },
+        {
+          "id": "035_001",
+          "query": "The small brown squirrel clinging to the thick tree trunk in the forest canopy",
+          "target_area": 0.007601179572000008,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.9403908910058146,
+          "candidate_iou": 0.9473055299102692,
+          "delta_iou": 0.00691463890445454
+        },
+        {
+          "id": "003_003_c",
+          "query": "The green-and-white business logo on the glass",
+          "target_area": 0.010848296983999998,
+          "query_tags": [
+            "color",
+            "text_sign"
+          ],
+          "baseline_iou": 0.8504507176670602,
+          "candidate_iou": 0.8570195375990523,
+          "delta_iou": 0.006568819931992098
+        },
+        {
+          "id": "003_004",
+          "query": "The purple flower decoration closest to the camera",
+          "target_area": 0.033738375,
+          "query_tags": [
+            "color",
+            "ordinal"
+          ],
+          "baseline_iou": 0.9152119954427078,
+          "candidate_iou": 0.9216120793269227,
+          "delta_iou": 0.006400083884214869
+        },
+        {
+          "id": "368_010_a",
+          "query": "The deer with antlers",
+          "target_area": 0.02367456094000001,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.8248975937282235,
+          "candidate_iou": 0.8306863487719304,
+          "delta_iou": 0.005788755043706906
+        },
+        {
+          "id": "039_003",
+          "query": "The spotted deer positioned deepest in the image",
+          "target_area": 0.013961249999999991,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.9368287707699824,
+          "candidate_iou": 0.9417992110997971,
+          "delta_iou": 0.0049704403298147515
+        },
+        {
+          "id": "355_001_b",
+          "query": "The yellow container house",
+          "target_area": 0.031857769883999985,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.8641604166877125,
+          "candidate_iou": 0.867251257506078,
+          "delta_iou": 0.0030908408183655256
+        },
+        {
+          "id": "306_007",
+          "query": "The dark baby stroller pushed past the bushes along the wooden trail",
+          "target_area": 0.19532678124999994,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.9454528705783264,
+          "candidate_iou": 0.9479673728936945,
+          "delta_iou": 0.0025145023153680945
+        }
+      ],
+      "top_worsened": [
+        {
+          "id": "355_001_c",
+          "query": "The green container house",
+          "target_area": 0.095333666986,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7106287899071307,
+          "candidate_iou": 0.5650889313626343,
+          "delta_iou": -0.14553985854449647
+        },
+        {
+          "id": "260_009_c",
+          "query": "The highest-flying one of the three red balloons nearest the center of the image",
+          "target_area": 0.0007172859389999991,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.7663311314102557,
+          "candidate_iou": 0.7128205104839765,
+          "delta_iou": -0.05351062092627912
+        },
+        {
+          "id": "010_009_a",
+          "query": "The distant yellow trash bin",
+          "target_area": 0.0005738192900000016,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7170331555179326,
+          "candidate_iou": 0.667674502284785,
+          "delta_iou": -0.04935865323314759
+        },
+        {
+          "id": "272_003_b",
+          "query": "The smallest pale green bud beside the blooming white tulip",
+          "target_area": 0.0010997729920000005,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.6795486197757608,
+          "candidate_iou": 0.6435834319159339,
+          "delta_iou": -0.03596518785982683
+        },
+        {
+          "id": "003_004_a",
+          "query": "The fourth stone bollard from left to right",
+          "target_area": 0.0035563638550000034,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.7479549642425438,
+          "candidate_iou": 0.7178680540267723,
+          "delta_iou": -0.03008691021577148
+        },
+        {
+          "id": "355_001_e",
+          "query": "The outdoor air-conditioning unit in front of the container house",
+          "target_area": 0.003765552803999999,
+          "query_tags": [
+            "relation"
+          ],
+          "baseline_iou": 0.7712015077614085,
+          "candidate_iou": 0.7422548946946064,
+          "delta_iou": -0.02894661306680213
+        },
+        {
+          "id": "260_009_a",
+          "query": "The circular traffic sign indicating a speed limit of 30",
+          "target_area": 0.0007620575379999991,
+          "query_tags": [
+            "text_sign"
+          ],
+          "baseline_iou": 0.8103392183458125,
+          "candidate_iou": 0.7815974748717927,
+          "delta_iou": -0.02874174347401981
+        },
+        {
+          "id": "306_007_a",
+          "query": "The distant person in red beside the person in a gray coat",
+          "target_area": 0.0009324081120000016,
+          "query_tags": [
+            "color",
+            "spatial",
+            "person"
+          ],
+          "baseline_iou": 0.5290242695813834,
+          "candidate_iou": 0.5091420879230518,
+          "delta_iou": -0.019882181658331555
+        },
+        {
+          "id": "355_001_d",
+          "query": "The brown fawn peeking into view on the right side of the image",
+          "target_area": 0.0055646611320000015,
+          "query_tags": [
+            "color",
+            "spatial"
+          ],
+          "baseline_iou": 0.8928702868189701,
+          "candidate_iou": 0.8784385991722519,
+          "delta_iou": -0.014431687646718205
+        },
+        {
+          "id": "078_002_a",
+          "query": "The yak with half of its body in the sunlight",
+          "target_area": 0.056160039807,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.8929976592859615,
+          "candidate_iou": 0.8817952554478432,
+          "delta_iou": -0.011202403838118324
+        },
+        {
+          "id": "100_001_a",
+          "query": "The white box viewed from the side",
+          "target_area": 0.018720093959000005,
+          "query_tags": [
+            "color"
+          ],
+          "baseline_iou": 0.7339653009024074,
+          "candidate_iou": 0.7277505463955899,
+          "delta_iou": -0.006214754506817521
+        },
+        {
+          "id": "258_009_c",
+          "query": "The largest bridge arch in the middle",
+          "target_area": 0.016962729330000002,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.7849341098503113,
+          "candidate_iou": 0.7802088787049506,
+          "delta_iou": -0.00472523114536072
+        },
+        {
+          "id": "258_009_a",
+          "query": "The leftmost bridge arch",
+          "target_area": 0.00545108069,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.9440238856604082,
+          "candidate_iou": 0.9397279291427824,
+          "delta_iou": -0.004295956517625821
+        },
+        {
+          "id": "365_001",
+          "query": "The antlered deer standing closest to the camera and near the red visitor railing",
+          "target_area": 0.06385248483800003,
+          "query_tags": [
+            "color",
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.948210348054649,
+          "candidate_iou": 0.9440606309953293,
+          "delta_iou": -0.0041497170593196575
+        },
+        {
+          "id": "039_003_b",
+          "query": "The deer farthest from the wall",
+          "target_area": 0.015307786391999997,
+          "query_tags": [
+            "ordinal"
+          ],
+          "baseline_iou": 0.8781698806801852,
+          "candidate_iou": 0.8740997651696384,
+          "delta_iou": -0.004070115510546812
+        },
+        {
+          "id": "078_002",
+          "query": "The black-and-white yak under the roofed pavilion facing the foreground",
+          "target_area": 0.026375302391999995,
+          "query_tags": [
+            "color",
+            "relation"
+          ],
+          "baseline_iou": 0.916034000538669,
+          "candidate_iou": 0.9120533272912782,
+          "delta_iou": -0.00398067324739082
+        },
+        {
+          "id": "054_001",
+          "query": "From left to right, the first flamingo standing upright in the shallow pond",
+          "target_area": 0.008076795215999993,
+          "query_tags": [
+            "spatial",
+            "ordinal"
+          ],
+          "baseline_iou": 0.8505338973666076,
+          "candidate_iou": 0.8467019749298617,
+          "delta_iou": -0.003831922436745905
+        },
+        {
+          "id": "254_006_a",
+          "query": "The letter \"P\"",
+          "target_area": 0.013854748569999995,
+          "query_tags": [
+            "other"
+          ],
+          "baseline_iou": 0.4015869150724636,
+          "candidate_iou": 0.3981249589080459,
+          "delta_iou": -0.00346195616441769
+        },
+        {
+          "id": "003_003_a",
+          "query": "The conical traffic bollard beside the stone bollard",
+          "target_area": 0.0014344612479999987,
+          "query_tags": [
+            "spatial"
+          ],
+          "baseline_iou": 0.18878453403155518,
+          "candidate_iou": 0.1868249781313105,
+          "delta_iou": -0.001959555900244686
+        },
+        {
+          "id": "306_007_b",
+          "query": "The distant person in a gray coat",
+          "target_area": 0.000878611145999998,
+          "query_tags": [
+            "color",
+            "person"
+          ],
+          "baseline_iou": 0.004144079437400941,
+          "candidate_iou": 0.004130985979462865,
+          "delta_iou": -1.309345793807596e-05
+        }
+      ]
+    }
+  }
+}

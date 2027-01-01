@@ -1,0 +1,16 @@
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:01<00:15,  1.15s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:02<00:13,  1.13s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:03<00:12,  1.12s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:04<00:11,  1.12s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [00:05<00:10,  1.12s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [00:06<00:08,  1.12s/it]Loading checkpoint shards:  50%|█████     | 7/14 [00:07<00:07,  1.12s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:08<00:06,  1.12s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:10<00:05,  1.12s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:11<00:04,  1.12s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:12<00:03,  1.12s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:13<00:02,  1.12s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:14<00:01,  1.13s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:15<00:00,  1.03s/it]Loading checkpoint shards: 100%|██████████| 14/14 [00:15<00:00,  1.10s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "real_acc_05": 0.8329113924050633,
+  "real_mean_iou": 0.7428974646632804,
+  "real_valid_rate": 1.0,
+  "mosaic_acc_05": 0.74,
+  "mosaic_mean_iou": 0.6331747829739577,
+  "mosaic_collapse_rate": 0.0,
+  "selection_score": 0.8050379746835442,
+  "peak_memory_gib": 65.23973417282104,
+  "model_path": "/root/autodl-tmp/AIC_QWENVL/models/Qwen3-VL-32B-Instruct",
+  "split_path": "/root/autodl-tmp/AIC_QWENVL/models/eval395_q_only/sequence_split.json",
+  "eval_samples": 395,
+  "mosaic_eval_pairs": 50
+}

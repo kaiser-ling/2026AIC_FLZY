@@ -1,0 +1,11 @@
+[2026-10-28T21:01:53+08:00] === prep: round-2 query files + init label boxes ===
+round2 finals: n=627
+round2 semi: n=612
+init label boxes: 8333
+[2026-10-28T21:01:54+08:00] === A: base redraw round 2 (GPU) ===
+[2026-10-28T21:01:59+08:00]   gpu_clean used=0MiB
+[2026-10-28T21:08:15+08:00]   gpu_clean used=0MiB
+[2026-10-28T21:08:15+08:00]   fb2_finals rows=627
+[2026-10-28T21:14:25+08:00]   gpu_clean used=0MiB
+[2026-10-28T21:14:25+08:00]   fb2_semi rows=612
+[2026-10-28T21:14:25+08:00] === API: A re-verify (finals+semi) || B init verify ===

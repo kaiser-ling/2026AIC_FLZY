@@ -1,0 +1,18 @@
+[2026-10-29T00:30:26+08:00] A: waiting for round-2 re-verify
+[2026-10-29T00:30:31+08:00]   gpu_clean used=0MiB
+[2026-10-29T00:30:31+08:00] GPU think808 base (main + 8 samples, temp 0.6, max 2048 tok, full raws)
+apply: n=5690 flagged=1112 replaced=154
+apply: n=5691 flagged=1083 replaced=158
+sub wrote output/vpatch/sub_V2/submission.json n=5691 missing=0
+V2 zip entries=['submission.json'] queries=5691 all_bbox4=True
+[2026-10-29T00:37:56+08:00] A DONE
+[2026-10-29T00:37:56+08:00] B: waiting for init verify
+[2026-10-29T02:01:20+08:00]   think808_base rows=808
+[2026-10-29T02:01:25+08:00]   gpu_clean used=0MiB
+[2026-10-29T02:01:25+08:00] GPU think808 r3 (main + 8 samples, temp 0.6, max 2048 tok, full raws)
+[2026-10-29T03:32:15+08:00]   think808_r3 rows=808
+[2026-10-29T03:32:20+08:00]   gpu_clean used=0MiB
+[2026-10-29T03:32:20+08:00] GPU DONE
+[2026-10-29T05:13:33+08:00]   v1_init rows=8351
+[2026-10-29T05:13:34+08:00] B DONE (r4 training intentionally skipped)
+[2026-10-29T05:13:34+08:00] ALL DONE

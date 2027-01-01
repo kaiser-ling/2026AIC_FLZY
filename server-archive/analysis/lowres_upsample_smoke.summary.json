@@ -1,0 +1,65 @@
+{
+  "adapters": [
+    "query"
+  ],
+  "overall": {
+    "original": {
+      "count": 4,
+      "acc_05": 0.25,
+      "mean_iou": 0.39136122876489177,
+      "valid_rate": 1.0
+    },
+    "lowres": {
+      "count": 4,
+      "acc_05": 1.0,
+      "mean_iou": 0.9056535126705174,
+      "valid_rate": 1.0
+    },
+    "upsampled": {
+      "count": 4,
+      "acc_05": 0.25,
+      "mean_iou": 0.2882711197350217,
+      "valid_rate": 1.0
+    }
+  },
+  "small_targets": {
+    "original": {
+      "count": 0,
+      "acc_05": 0.0,
+      "mean_iou": 0.0,
+      "valid_rate": 0.0
+    },
+    "lowres": {
+      "count": 0,
+      "acc_05": 0.0,
+      "mean_iou": 0.0,
+      "valid_rate": 0.0
+    },
+    "upsampled": {
+      "count": 0,
+      "acc_05": 0.0,
+      "mean_iou": 0.0,
+      "valid_rate": 0.0
+    }
+  },
+  "upsampled_vs_lowres": {
+    "acc_delta": -0.75,
+    "mean_iou_delta": -0.6173823929354958,
+    "small_acc_delta": 0.0,
+    "small_mean_iou_delta": 0.0,
+    "rescued_count": 0,
+    "harmed_count": 3,
+    "rescued_ids": [],
+    "harmed_ids": [
+      "003_001",
+      "003_002",
+      "003_003"
+    ],
+    "sequences_improved": 0,
+    "sequences_worsened": 1,
+    "sequences_unchanged": 0,
+    "sequence_mean_deltas": {
+      "003": -0.6173823929354958
+    }
+  }
+}
